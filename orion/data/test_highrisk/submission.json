@@ -1,0 +1,54 @@
+{
+  "submission_id": "ORION-2024-00892",
+  "applicant_name": "Vortex Digital Assets Ltd",
+  "applicant_legal_entity_type": "BVI Business Company",
+  "jurisdiction": "RegZone Alpha",
+  "declared_activities": [
+    "crypto_asset_exchange",
+    "token_issuance_platform",
+    "cross_border_remittance",
+    "privacy_coin_services",
+    "anonymized_wallet_services"
+  ],
+  "estimated_annual_revenue_usd": 1800000,
+  "num_employees": 6,
+  "existing_licenses": [],
+  "principal_officers": [
+    {
+      "name": "Viktor Petrov",
+      "role": "CEO / Sole Director / Compliance Officer",
+      "nationality": "Russian",
+      "years_in_fintech": 4
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "DOC-001",
+      "filename": "vortex_business_plan.txt",
+      "storage_path": "test_highrisk/vortex_business_plan.txt",
+      "doc_type": "txt",
+      "description": "Business plan and financial projections"
+    },
+    {
+      "doc_id": "DOC-002",
+      "filename": "vortex_aml_policy.txt",
+      "storage_path": "test_highrisk/vortex_aml_policy.txt",
+      "doc_type": "txt",
+      "description": "AML/CFT Policy (draft)"
+    },
+    {
+      "doc_id": "DOC-003",
+      "filename": "vortex_governance.txt",
+      "storage_path": "test_highrisk/vortex_governance.txt",
+      "doc_type": "txt",
+      "description": "Corporate governance and ownership structure"
+    }
+  ],
+  "submitted_at": "2024-11-15T14:30:00Z",
+  "additional_metadata": {
+    "submission_channel": "ORION_PORTAL",
+    "application_type": "NEW_AUTHORIZATION",
+    "application_fee_paid": true,
+    "preferred_review_timeline": "expedited"
+  }
+}

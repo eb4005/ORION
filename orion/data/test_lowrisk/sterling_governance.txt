@@ -1,0 +1,71 @@
+STERLING TRUST PAYMENTS PLC
+CORPORATE GOVERNANCE FRAMEWORK AND OWNERSHIP STRUCTURE
+October 2024
+
+1. CORPORATE STRUCTURE
+Sterling Trust Payments PLC is incorporated in England and Wales.
+Company registration number: 09876543
+FCA Firm Reference Number: 789012
+Listed on AIM (London Stock Exchange) since 2020.
+
+Ultimate Beneficial Owners (>10% shareholding):
+ - Institutional shareholders via public market: 62%
+   (Largest: Fidelity International 8.2%, BlackRock 6.1%, Baillie Gifford 5.4%)
+ - Sterling Management Holdings Trust: 18% (employee benefit trust)
+ - Founding shareholders: 20% (subject to 3-year lock-in, expires 2026)
+
+Full shareholder register publicly available via Companies House and AIM disclosures.
+All UBOs verified through Kroll background checks (2024).
+
+2. BOARD COMPOSITION
+ - Sir Michael Thompson — Independent Non-Executive Chairman (former FCA Director)
+ - Catherine Wu — CEO (15 years in payments, previously COO at Worldpay)
+ - Robert Okafor — CFO (Chartered Accountant, ex-PwC partner)
+ - Dr. Sarah Chen — CRO (20 years risk management, FRM, PRM)
+ - Dame Patricia Hughes — Independent NED (former Bank of England Deputy Governor)
+ - Professor Ahmed Al-Rashid — Independent NED (fintech academic, board diversity champion)
+ - Eleanor Vance — Independent NED (cybersecurity expert, former NCSC Director)
+ - Jonathan Clarke — MLRO (attends board by invitation)
+
+Board independence: 4 of 7 directors are independent (57%)
+Board diversity: 43% female, multinational representation
+Board committees: Audit, Risk, Remuneration, Nomination, Financial Crime — all chaired by INEDs
+Board meetings: Monthly, plus annual strategy day. Attendance rate: 98% (2024).
+External board effectiveness review conducted biennially (last: March 2024 by Lintstock).
+
+3. FIT AND PROPER
+All directors and senior managers assessed under FCA SM&CR.
+Enhanced background checks by Kroll Associates (renewed annually).
+No adverse findings for any current board member or senior manager.
+Declarations of interests reviewed at every board meeting.
+
+4. CONFLICTS OF INTEREST
+Comprehensive Conflicts of Interest Policy reviewed annually.
+Board Conflicts Register maintained by Company Secretary, reviewed quarterly.
+All related party transactions require Audit Committee pre-approval.
+Annual declarations from all directors and prescribed responsibility holders.
+
+5. REMUNERATION
+Remuneration Committee chaired by Independent NED (Dame Patricia Hughes).
+Executive remuneration aligned with long-term shareholder value and risk management.
+Variable pay: max 150% of base, 50% deferred over 3 years in shares.
+Malus and clawback provisions apply for 7 years.
+Remuneration policy subject to triennial shareholder vote (last approved: AGM 2023, 94% approval).
+
+6. REGULATORY HISTORY
+Sterling has been FCA-authorized since 2016.
+No enforcement actions, fines, or censures in any jurisdiction.
+No material regulatory findings in any supervisory review.
+Annual ICAAP submission: no capital add-ons imposed.
+Most recent FCA periodic review (2023): "Sterling demonstrates a strong culture of compliance."
+
+7. OUTSOURCING
+Outsourcing policy aligned with EBA Guidelines on Outsourcing (EBA/GL/2019/02).
+Critical outsourced functions:
+ - Cloud infrastructure: IBM Cloud (contract reviewed by General Counsel)
+ - Payment processing: Mastercard Payment Gateway Services
+ - AML screening: Dow Jones and Refinitiv (dual provider for redundancy)
+ - External audit: Ernst & Young LLP
+All material outsourcing subject to Board Risk Committee approval.
+Exit plans documented for all critical vendors.
+Business Continuity tested annually; last test: October 2024 (successful).

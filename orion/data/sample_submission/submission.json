@@ -1,0 +1,69 @@
+{
+  "submission_id": "ORION-2024-00417",
+  "applicant_name": "NovaPay Financial Technologies Ltd",
+  "applicant_legal_entity_type": "Private Limited Company",
+  "jurisdiction": "RegZone Alpha",
+  "declared_activities": [
+    "payment_processing",
+    "e-money_issuance",
+    "crypto_asset_exchange",
+    "digital_wallet_services"
+  ],
+  "estimated_annual_revenue_usd": 4200000,
+  "num_employees": 38,
+  "existing_licenses": [
+    "RegZone Alpha EMI Provisional (expires 2024-12)",
+    "UK FCA Registered (crypto) - ref XXXXXXXXXXX"
+  ],
+  "principal_officers": [
+    {
+      "name": "Alexandra Mercer",
+      "role": "CEO",
+      "nationality": "British",
+      "years_in_fintech": 12
+    },
+    {
+      "name": "Dmitri Volkov",
+      "role": "CTO",
+      "nationality": "Latvian",
+      "years_in_fintech": 8
+    },
+    {
+      "name": "Sunita Patel",
+      "role": "MLRO",
+      "nationality": "British",
+      "years_in_fintech": 15,
+      "certifications": ["CAMS", "ICA Diploma in AML"]
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "DOC-001",
+      "filename": "novapay_business_plan.txt",
+      "storage_path": "sample_submission/novapay_business_plan.txt",
+      "doc_type": "txt",
+      "description": "3-year business plan and financial projections"
+    },
+    {
+      "doc_id": "DOC-002",
+      "filename": "novapay_aml_policy.txt",
+      "storage_path": "sample_submission/novapay_aml_policy.txt",
+      "doc_type": "txt",
+      "description": "AML/CFT Policy and Procedures Manual"
+    },
+    {
+      "doc_id": "DOC-003",
+      "filename": "novapay_governance.txt",
+      "storage_path": "sample_submission/novapay_governance.txt",
+      "doc_type": "txt",
+      "description": "Corporate governance framework and ownership structure"
+    }
+  ],
+  "submitted_at": "2024-11-01T09:00:00Z",
+  "additional_metadata": {
+    "submission_channel": "ORION_PORTAL",
+    "application_type": "NEW_AUTHORIZATION",
+    "application_fee_paid": true,
+    "preferred_review_timeline": "standard"
+  }
+}

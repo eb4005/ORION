@@ -1,0 +1,103 @@
+{
+  "assessment_id": "21d00c86-1c79-47a1-84ef-62350865a614",
+  "submission_id": "ORION-2024-00892",
+  "applicant_name": "Vortex Digital Assets Ltd",
+  "assessed_at": "2026-06-05T10:19:36.474266+00:00",
+  "pipeline_version": "1.0.0",
+  "dimension_ratings": [
+    {
+      "dimension": "financial_stability",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "aml_cft_compliance",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "governance_integrity",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "operational_resilience",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "regulatory_track_record",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "data_privacy",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "market_conduct",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    }
+  ],
+  "composite_score": 7.5,
+  "composite_method": "weighted_mean",
+  "recommended_authorization": "REFUSED",
+  "authorization_rationale": "Composite risk score 7.5/10 exceeds refusal threshold (7.0). Significant concerns across multiple dimensions.",
+  "clarification_questions": [],
+  "blocking_questions_count": 0,
+  "extracted_facts": {
+    "capital_adequacy_notes": "Current shareholder equity: $0.4M, Client funds held in company operating account: $2.8M, Capital adequacy ratio: 3.1% (below 8% minimum requirement), Outstanding convertible notes: $1.5M",
+    "aml_controls_described": "Draft AML/CFT policy, Compliance Officer: Viktor Petrov, Manual customer due diligence, No automated transaction monitoring, No formal AML training program",
+    "governance_structure": "Sole Director and CEO: Viktor Petrov, No independent directors, No board committees, No formal remuneration policy",
+    "beneficial_owners": [
+      "Viktor Petrov (25%)",
+      "CryptoVentures Holdings Ltd (55%) - UBO unknown"
+    ],
+    "it_security_measures": "Single VPS server hosted in Seychelles, No disaster recovery site, No formal liquidity policy, No penetration test conducted, Source code stored on personal GitHub repositories",
+    "prior_regulatory_actions": "Viktor Petrov was involved with QuickCoin Exchange, which was shut down by regulators in 2021 for operating without authorization and failure to maintain adequate AML controls",
+    "data_handling_practices": "Customer records retained on CEO's personal laptop, No formal retention policy, Weekly manual backup to external USB drive",
+    "customer_complaint_process": null,
+    "key_risks_self_declared": [
+      "Regulatory uncertainty",
+      "Market volatility",
+      "Key-person dependency"
+    ],
+    "missing_information": [
+      "Formal AML training program",
+      "Automated transaction monitoring system",
+      "Formal liquidity policy",
+      "Disaster recovery site",
+      "ISO certifications",
+      "Customer complaint process"
+    ],
+    "raw_llm_response": "{\"capital_adequacy_notes\": \"Current shareholder equity: $0.4M, Client funds held in company operating account: $2.8M, Capital adequacy ratio: 3.1% (below 8% minimum requirement), Outstanding convertible notes: $1.5M\", \"aml_controls_described\": \"Draft AML/CFT policy, Compliance Officer: Viktor Petrov, Manual customer due diligence, No automated transaction monitoring, No formal AML training program\", \"governance_structure\": \"Sole Director and CEO: Viktor Petrov, No independent directors, No board committees, No formal remuneration policy\", \"beneficial_owners\": [\"Viktor Petrov (25%)\", \"CryptoVentures Holdings Ltd (55%) - UBO unknown\"], \"it_security_measures\": \"Single VPS server hosted in Seychelles, No disaster recovery site, No formal liquidity policy, No penetration test conducted, Source code stored on personal GitHub repositories\", \"prior_regulatory_actions\": \"Viktor Petrov was involved with QuickCoin Exchange, which was shut down by regulators in 2021 for operating without authorization and failure to maintain adequate AML controls\", \"data_handling_practices\": \"Customer records retained on CEO's personal laptop, No formal retention policy, Weekly manual backup to external USB drive\", \"customer_complaint_process\": null, \"key_risks_self_declared\": [\"Regulatory uncertainty\", \"Market volatility\", \"Key-person dependency\"], \"missing_information\": [\"Formal AML training program\", \"Automated transaction monitoring system\", \"Formal liquidity policy\", \"Disaster recovery site\", \"ISO certifications\", \"Customer complaint process\"]}"
+  },
+  "input_hash": "568009d16563cb4ed247d97e7544c101c3afbc536c9f5202b0d18e55f8d0ff56",
+  "documents_processed": [
+    "DOC-001",
+    "DOC-002",
+    "DOC-003"
+  ],
+  "llm_calls_made": 1,
+  "warnings": [],
+  "reviewer_id": null,
+  "reviewer_override_level": null,
+  "reviewer_notes": null,
+  "reviewed_at": null
+}

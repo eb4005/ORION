@@ -1,0 +1,2928 @@
+GlobalTrade Infrastructure Holdings PLC
+CORPORATE GOVERNANCE FRAMEWORK, OWNERSHIP STRUCTURE, AND BOARD MANUAL
+October 2024 | Version 6.2
+
+================================================================================
+1. CORPORATE STRUCTURE
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC is incorporated in England and Wales.
+Company registration number: 07654321
+FCA Firm Reference Number: 567890
+Listed on London Stock Exchange Main Market since 2018 (Ticker: GTIH)
+Market capitalisation (October 2024): £2.4 billion
+
+Ultimate Beneficial Owners (>3% shareholding per LSE disclosure rules):
+ - BlackRock Inc: 8.7% (passive, index fund)
+ - Vanguard Group: 6.2% (passive, index fund)
+ - Capital Group: 5.1% (active manager)
+ - Fidelity International: 4.8% (active manager)
+ - Wellington Management: 4.3% (active manager)
+ - Norges Bank Investment Management: 3.9% (sovereign wealth fund)
+ - Founder shareholders (locked in until 2026): 3.1%
+ - Free float: 63.9%
+
+Full shareholder register publicly available via Companies House and LSE RNS.
+All significant shareholders verified through annual KYC refresh by Kroll.
+
+
+================================================================================
+2. BOARD COMPOSITION AND BIOGRAPHIES
+================================================================================
+
+Board size: 9 directors
+Independent directors: 6 (67%)
+Female representation: 4 of 9 (44%)
+Average tenure: 4.2 years
+Average age: 56 years
+Nationalities represented: 7
+
+
+Sir Richard Blackwell — Independent Non-Executive Chairman (Independent)
+────────────────────────────────────────────────────────────
+Former Deputy Governor of the Bank of England. Previously Group CEO of Barclays International. Fellow of the Chartered Institute of Bankers. Serves on HM Treasury's Financial Services Trade Advisory Group. Knight Commander of the Order of the British Empire (KBE) for services to financial regulation. PhD in Economics from LSE.
+
+Committee memberships: Audit Committee (Chair), Nomination Committee
+Appointed: July 2018
+Shares held: 28788 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Catherine Zhang — Group CEO (Executive)
+────────────────────────────────────────────────────────────
+25 years in payments and financial infrastructure. Previously COO at Mastercard Europe, VP at JPMorgan Chase Treasury Services. MBA from Wharton Business School. Named 'Top 50 Women in FinTech' by Financial Times (2022, 2023). Fluent in English, Mandarin, and French.
+
+Committee memberships: Executive Committee
+Appointed: July 2022
+Shares held: 1074 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+David Okafor — Group CFO (Executive)
+────────────────────────────────────────────────────────────
+Chartered Accountant (ICAEW). Previously Partner at PwC Financial Services practice, CFO at Worldpay Group. 22 years in financial services audit and finance. CFA charterholder.
+
+Committee memberships: Executive Committee
+Appointed: January 2022
+Shares held: 45074 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Maria Santos — Group CRO (Executive)
+────────────────────────────────────────────────────────────
+PhD in Quantitative Risk Management, Imperial College London. FRM, PRM certified. 18 years in enterprise risk management. Previously Head of Operational Risk at Deutsche Bank. Published author on systemic risk.
+
+Committee memberships: Risk Committee, Executive Committee
+Appointed: January 2019
+Shares held: 15006 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dame Eleanor Vance — Senior Independent Director (Independent)
+────────────────────────────────────────────────────────────
+Former Director of NCSC (National Cyber Security Centre). Dame Commander of the Order of the British Empire for services to cybersecurity. Previously CISO at HSBC Holdings. Board member of Darktrace PLC.
+
+Committee memberships: Remuneration Committee, Nomination Committee
+Appointed: July 2022
+Shares held: 38498 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Professor Ahmed Al-Rashid — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Professor of Financial Technology, Oxford University. Board diversity champion. Previously non-executive at the Dubai Financial Services Authority. Author of 'The Future of Payments' (Oxford University Press).
+
+Committee memberships: Nomination Committee
+Appointed: January 2020
+Shares held: 45521 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Sarah McKinnon — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former CEO of the Irish Payment Services Organisation. Previously Deputy Head of Financial Regulation, Central Bank of Ireland. 30 years in payments regulation and policy.
+
+Committee memberships: Nomination Committee
+Appointed: January 2018
+Shares held: 19685 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+James Chen — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former Managing Director at Goldman Sachs, Head of Asia-Pacific Technology Division. Currently venture partner at Sequoia Capital. BSc Computer Science, Stanford University.
+
+Committee memberships: Nomination Committee
+Appointed: January 2019
+Shares held: 31634 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Hans Weber — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former President of BaFin (German Federal Financial Supervisory Authority). Professor of Banking Law, University of Frankfurt. Member of the European Systemic Risk Board Scientific Advisory Committee.
+
+Committee memberships: Nomination Committee
+Appointed: January 2023
+Shares held: 20501 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q3 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+================================================================================
+3. BOARD COMMITTEES
+================================================================================
+
+
+Audit Committee
+────────────────────────────────────────
+Chair: Dame Eleanor Vance (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 100%
+
+Key responsibilities:
+
+  • Financial reporting
+  • External audit
+  • Internal audit
+  • Risk management framework
+  • Whistleblowing
+  • Fraud prevention
+  • Tax strategy
+
+Key decisions (2024):
+  • Reviewed annual report
+  • Appointed new external auditor
+
+
+Risk Committee
+────────────────────────────────────────
+Chair: Dr. Hans Weber (Chair)
+Members: 5 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Enterprise risk framework
+  • Risk appetite
+  • Operational risk
+  • Technology risk
+  • Regulatory risk
+  • Credit risk
+  • Market risk
+  • Liquidity risk
+  • Climate risk
+  • Model risk
+
+Key decisions (2024):
+  • Approved updated risk appetite statement
+  • Enhanced cyber risk monitoring
+
+
+Remuneration Committee
+────────────────────────────────────────
+Chair: Sarah McKinnon (Chair)
+Members: 3 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 98%
+
+Key responsibilities:
+
+  • Executive remuneration
+  • Variable pay
+  • Long-term incentives
+  • Malus and clawback
+  • Gender pay gap
+  • Staff engagement
+
+Key decisions (2024):
+  • Approved remuneration policy
+  • Implemented clawback provisions
+
+
+Nomination Committee
+────────────────────────────────────────
+Chair: Sir Richard Blackwell (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Board composition
+  • Succession planning
+  • Diversity targets
+  • Skills matrix
+  • NED independence
+  • Board evaluation
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+Financial Crime Committee
+────────────────────────────────────────
+Chair: Professor Ahmed Al-Rashid (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 96%
+
+Key responsibilities:
+
+  • AML/CFT oversight
+  • Sanctions compliance
+  • Fraud prevention
+  • SAR trends
+  • Regulatory developments
+  • Training effectiveness
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+================================================================================
+6. REGULATORY HISTORY (COMPLETE)
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC has been regulated since 2008 across 12 jurisdictions.
+Below is the complete regulatory interaction history:
+
+2024:
+ - FCA periodic review (Q2): "GlobalTrade demonstrates a strong compliance culture
+   and mature risk management framework. No material findings."
+ - BaFin thematic review on operational resilience (Q1): Satisfactory rating.
+ - MAS inspection (Q3): No adverse findings.
+ - CFTC registration renewal: Approved without conditions.
+
+2023:
+ - FCA S166 review (skilled persons report on transaction monitoring): "The firm
+   maintains effective transaction monitoring controls. Two recommendations for
+   enhancement of ML model documentation were made and accepted."
+ - CBI AML inspection: No material findings. Minor recommendation on EDD
+   documentation for correspondent banking — remediated Q4 2023.
+
+2022:
+ - FCA supervisory visit: Satisfactory. Focus on operational resilience planning.
+ - SWIFT CSCF assessment: Fully compliant.
+ - ISO 27001 re-certification: Zero non-conformities.
+
+2021:
+ - No supervisory reviews or enforcement actions.
+
+2020:
+ - FCA COVID-19 operational resilience review: "Firm demonstrated strong BCP
+   activation and maintained service levels throughout."
+ - BaFin initial authorization: Granted without conditions.
+
+2019:
+ - FCA periodic review: Satisfactory. Focus on innovation governance.
+
+2018:
+ - London Stock Exchange listing: All regulatory approvals obtained.
+ - FCA variation of permission: Approved (addition of trade finance activities).
+
+2008-2017:
+ - No enforcement actions, fines, censures, or licence revocations in any jurisdiction.
+ - All supervisory reviews rated satisfactory or above.
+
+TOTAL ENFORCEMENT ACTIONS IN COMPANY HISTORY: ZERO
+TOTAL FINES IN COMPANY HISTORY: ZERO
+TOTAL LICENCE REVOCATIONS: ZERO
+
+
+================================================================================
+CONTINUED - DETAILED APPENDIX SECTION 2
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC
+CORPORATE GOVERNANCE FRAMEWORK, OWNERSHIP STRUCTURE, AND BOARD MANUAL
+October 2024 | Version 6.2
+
+================================================================================
+1. CORPORATE STRUCTURE
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC is incorporated in England and Wales.
+Company registration number: 07654321
+FCA Firm Reference Number: 567890
+Listed on London Stock Exchange Main Market since 2018 (Ticker: GTIH)
+Market capitalisation (October 2024): £2.4 billion
+
+Ultimate Beneficial Owners (>3% shareholding per LSE disclosure rules):
+ - BlackRock Inc: 8.7% (passive, index fund)
+ - Vanguard Group: 6.2% (passive, index fund)
+ - Capital Group: 5.1% (active manager)
+ - Fidelity International: 4.8% (active manager)
+ - Wellington Management: 4.3% (active manager)
+ - Norges Bank Investment Management: 3.9% (sovereign wealth fund)
+ - Founder shareholders (locked in until 2026): 3.1%
+ - Free float: 63.9%
+
+Full shareholder register publicly available via Companies House and LSE RNS.
+All significant shareholders verified through annual KYC refresh by Kroll.
+
+
+================================================================================
+2. BOARD COMPOSITION AND BIOGRAPHIES
+================================================================================
+
+Board size: 9 directors
+Independent directors: 6 (67%)
+Female representation: 4 of 9 (44%)
+Average tenure: 4.2 years
+Average age: 56 years
+Nationalities represented: 7
+
+
+Sir Richard Blackwell — Independent Non-Executive Chairman (Independent)
+────────────────────────────────────────────────────────────
+Former Deputy Governor of the Bank of England. Previously Group CEO of Barclays International. Fellow of the Chartered Institute of Bankers. Serves on HM Treasury's Financial Services Trade Advisory Group. Knight Commander of the Order of the British Empire (KBE) for services to financial regulation. PhD in Economics from LSE.
+
+Committee memberships: Audit Committee (Chair), Nomination Committee
+Appointed: July 2018
+Shares held: 28788 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Catherine Zhang — Group CEO (Executive)
+────────────────────────────────────────────────────────────
+25 years in payments and financial infrastructure. Previously COO at Mastercard Europe, VP at JPMorgan Chase Treasury Services. MBA from Wharton Business School. Named 'Top 50 Women in FinTech' by Financial Times (2022, 2023). Fluent in English, Mandarin, and French.
+
+Committee memberships: Executive Committee
+Appointed: July 2022
+Shares held: 1074 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+David Okafor — Group CFO (Executive)
+────────────────────────────────────────────────────────────
+Chartered Accountant (ICAEW). Previously Partner at PwC Financial Services practice, CFO at Worldpay Group. 22 years in financial services audit and finance. CFA charterholder.
+
+Committee memberships: Executive Committee
+Appointed: January 2022
+Shares held: 45074 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Maria Santos — Group CRO (Executive)
+────────────────────────────────────────────────────────────
+PhD in Quantitative Risk Management, Imperial College London. FRM, PRM certified. 18 years in enterprise risk management. Previously Head of Operational Risk at Deutsche Bank. Published author on systemic risk.
+
+Committee memberships: Risk Committee, Executive Committee
+Appointed: January 2019
+Shares held: 15006 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dame Eleanor Vance — Senior Independent Director (Independent)
+────────────────────────────────────────────────────────────
+Former Director of NCSC (National Cyber Security Centre). Dame Commander of the Order of the British Empire for services to cybersecurity. Previously CISO at HSBC Holdings. Board member of Darktrace PLC.
+
+Committee memberships: Remuneration Committee, Nomination Committee
+Appointed: July 2022
+Shares held: 38498 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Professor Ahmed Al-Rashid — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Professor of Financial Technology, Oxford University. Board diversity champion. Previously non-executive at the Dubai Financial Services Authority. Author of 'The Future of Payments' (Oxford University Press).
+
+Committee memberships: Nomination Committee
+Appointed: January 2020
+Shares held: 45521 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Sarah McKinnon — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former CEO of the Irish Payment Services Organisation. Previously Deputy Head of Financial Regulation, Central Bank of Ireland. 30 years in payments regulation and policy.
+
+Committee memberships: Nomination Committee
+Appointed: January 2018
+Shares held: 19685 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+James Chen — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former Managing Director at Goldman Sachs, Head of Asia-Pacific Technology Division. Currently venture partner at Sequoia Capital. BSc Computer Science, Stanford University.
+
+Committee memberships: Nomination Committee
+Appointed: January 2019
+Shares held: 31634 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Hans Weber — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former President of BaFin (German Federal Financial Supervisory Authority). Professor of Banking Law, University of Frankfurt. Member of the European Systemic Risk Board Scientific Advisory Committee.
+
+Committee memberships: Nomination Committee
+Appointed: January 2023
+Shares held: 20501 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q3 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+================================================================================
+3. BOARD COMMITTEES
+================================================================================
+
+
+Audit Committee
+────────────────────────────────────────
+Chair: Dame Eleanor Vance (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 100%
+
+Key responsibilities:
+
+  • Financial reporting
+  • External audit
+  • Internal audit
+  • Risk management framework
+  • Whistleblowing
+  • Fraud prevention
+  • Tax strategy
+
+Key decisions (2024):
+  • Reviewed annual report
+  • Appointed new external auditor
+
+
+Risk Committee
+────────────────────────────────────────
+Chair: Dr. Hans Weber (Chair)
+Members: 5 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Enterprise risk framework
+  • Risk appetite
+  • Operational risk
+  • Technology risk
+  • Regulatory risk
+  • Credit risk
+  • Market risk
+  • Liquidity risk
+  • Climate risk
+  • Model risk
+
+Key decisions (2024):
+  • Approved updated risk appetite statement
+  • Enhanced cyber risk monitoring
+
+
+Remuneration Committee
+────────────────────────────────────────
+Chair: Sarah McKinnon (Chair)
+Members: 3 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 98%
+
+Key responsibilities:
+
+  • Executive remuneration
+  • Variable pay
+  • Long-term incentives
+  • Malus and clawback
+  • Gender pay gap
+  • Staff engagement
+
+Key decisions (2024):
+  • Approved remuneration policy
+  • Implemented clawback provisions
+
+
+Nomination Committee
+────────────────────────────────────────
+Chair: Sir Richard Blackwell (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Board composition
+  • Succession planning
+  • Diversity targets
+  • Skills matrix
+  • NED independence
+  • Board evaluation
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+Financial Crime Committee
+────────────────────────────────────────
+Chair: Professor Ahmed Al-Rashid (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 96%
+
+Key responsibilities:
+
+  • AML/CFT oversight
+  • Sanctions compliance
+  • Fraud prevention
+  • SAR trends
+  • Regulatory developments
+  • Training effectiveness
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+================================================================================
+6. REGULATORY HISTORY (COMPLETE)
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC has been regulated since 2008 across 12 jurisdictions.
+Below is the complete regulatory interaction history:
+
+2024:
+ - FCA periodic review (Q2): "GlobalTrade demonstrates a strong compliance culture
+   and mature risk management framework. No material findings."
+ - BaFin thematic review on operational resilience (Q1): Satisfactory rating.
+ - MAS inspection (Q3): No adverse findings.
+ - CFTC registration renewal: Approved without conditions.
+
+2023:
+ - FCA S166 review (skilled persons report on transaction monitoring): "The firm
+   maintains effective transaction monitoring controls. Two recommendations for
+   enhancement of ML model documentation were made and accepted."
+ - CBI AML inspection: No material findings. Minor recommendation on EDD
+   documentation for correspondent banking — remediated Q4 2023.
+
+2022:
+ - FCA supervisory visit: Satisfactory. Focus on operational resilience planning.
+ - SWIFT CSCF assessment: Fully compliant.
+ - ISO 27001 re-certification: Zero non-conformities.
+
+2021:
+ - No supervisory reviews or enforcement actions.
+
+2020:
+ - FCA COVID-19 operational resilience review: "Firm demonstrated strong BCP
+   activation and maintained service levels throughout."
+ - BaFin initial authorization: Granted without conditions.
+
+2019:
+ - FCA periodic review: Satisfactory. Focus on innovation governance.
+
+2018:
+ - London Stock Exchange listing: All regulatory approvals obtained.
+ - FCA variation of permission: Approved (addition of trade finance activities).
+
+2008-2017:
+ - No enforcement actions, fines, censures, or licence revocations in any jurisdiction.
+ - All supervisory reviews rated satisfactory or above.
+
+TOTAL ENFORCEMENT ACTIONS IN COMPANY HISTORY: ZERO
+TOTAL FINES IN COMPANY HISTORY: ZERO
+TOTAL LICENCE REVOCATIONS: ZERO
+
+
+================================================================================
+CONTINUED - DETAILED APPENDIX SECTION 3
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC
+CORPORATE GOVERNANCE FRAMEWORK, OWNERSHIP STRUCTURE, AND BOARD MANUAL
+October 2024 | Version 6.2
+
+================================================================================
+1. CORPORATE STRUCTURE
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC is incorporated in England and Wales.
+Company registration number: 07654321
+FCA Firm Reference Number: 567890
+Listed on London Stock Exchange Main Market since 2018 (Ticker: GTIH)
+Market capitalisation (October 2024): £2.4 billion
+
+Ultimate Beneficial Owners (>3% shareholding per LSE disclosure rules):
+ - BlackRock Inc: 8.7% (passive, index fund)
+ - Vanguard Group: 6.2% (passive, index fund)
+ - Capital Group: 5.1% (active manager)
+ - Fidelity International: 4.8% (active manager)
+ - Wellington Management: 4.3% (active manager)
+ - Norges Bank Investment Management: 3.9% (sovereign wealth fund)
+ - Founder shareholders (locked in until 2026): 3.1%
+ - Free float: 63.9%
+
+Full shareholder register publicly available via Companies House and LSE RNS.
+All significant shareholders verified through annual KYC refresh by Kroll.
+
+
+================================================================================
+2. BOARD COMPOSITION AND BIOGRAPHIES
+================================================================================
+
+Board size: 9 directors
+Independent directors: 6 (67%)
+Female representation: 4 of 9 (44%)
+Average tenure: 4.2 years
+Average age: 56 years
+Nationalities represented: 7
+
+
+Sir Richard Blackwell — Independent Non-Executive Chairman (Independent)
+────────────────────────────────────────────────────────────
+Former Deputy Governor of the Bank of England. Previously Group CEO of Barclays International. Fellow of the Chartered Institute of Bankers. Serves on HM Treasury's Financial Services Trade Advisory Group. Knight Commander of the Order of the British Empire (KBE) for services to financial regulation. PhD in Economics from LSE.
+
+Committee memberships: Audit Committee (Chair), Nomination Committee
+Appointed: July 2018
+Shares held: 28788 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Catherine Zhang — Group CEO (Executive)
+────────────────────────────────────────────────────────────
+25 years in payments and financial infrastructure. Previously COO at Mastercard Europe, VP at JPMorgan Chase Treasury Services. MBA from Wharton Business School. Named 'Top 50 Women in FinTech' by Financial Times (2022, 2023). Fluent in English, Mandarin, and French.
+
+Committee memberships: Executive Committee
+Appointed: July 2022
+Shares held: 1074 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+David Okafor — Group CFO (Executive)
+────────────────────────────────────────────────────────────
+Chartered Accountant (ICAEW). Previously Partner at PwC Financial Services practice, CFO at Worldpay Group. 22 years in financial services audit and finance. CFA charterholder.
+
+Committee memberships: Executive Committee
+Appointed: January 2022
+Shares held: 45074 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Maria Santos — Group CRO (Executive)
+────────────────────────────────────────────────────────────
+PhD in Quantitative Risk Management, Imperial College London. FRM, PRM certified. 18 years in enterprise risk management. Previously Head of Operational Risk at Deutsche Bank. Published author on systemic risk.
+
+Committee memberships: Risk Committee, Executive Committee
+Appointed: January 2019
+Shares held: 15006 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dame Eleanor Vance — Senior Independent Director (Independent)
+────────────────────────────────────────────────────────────
+Former Director of NCSC (National Cyber Security Centre). Dame Commander of the Order of the British Empire for services to cybersecurity. Previously CISO at HSBC Holdings. Board member of Darktrace PLC.
+
+Committee memberships: Remuneration Committee, Nomination Committee
+Appointed: July 2022
+Shares held: 38498 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Professor Ahmed Al-Rashid — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Professor of Financial Technology, Oxford University. Board diversity champion. Previously non-executive at the Dubai Financial Services Authority. Author of 'The Future of Payments' (Oxford University Press).
+
+Committee memberships: Nomination Committee
+Appointed: January 2020
+Shares held: 45521 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Sarah McKinnon — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former CEO of the Irish Payment Services Organisation. Previously Deputy Head of Financial Regulation, Central Bank of Ireland. 30 years in payments regulation and policy.
+
+Committee memberships: Nomination Committee
+Appointed: January 2018
+Shares held: 19685 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+James Chen — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former Managing Director at Goldman Sachs, Head of Asia-Pacific Technology Division. Currently venture partner at Sequoia Capital. BSc Computer Science, Stanford University.
+
+Committee memberships: Nomination Committee
+Appointed: January 2019
+Shares held: 31634 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Hans Weber — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former President of BaFin (German Federal Financial Supervisory Authority). Professor of Banking Law, University of Frankfurt. Member of the European Systemic Risk Board Scientific Advisory Committee.
+
+Committee memberships: Nomination Committee
+Appointed: January 2023
+Shares held: 20501 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q3 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+================================================================================
+3. BOARD COMMITTEES
+================================================================================
+
+
+Audit Committee
+────────────────────────────────────────
+Chair: Dame Eleanor Vance (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 100%
+
+Key responsibilities:
+
+  • Financial reporting
+  • External audit
+  • Internal audit
+  • Risk management framework
+  • Whistleblowing
+  • Fraud prevention
+  • Tax strategy
+
+Key decisions (2024):
+  • Reviewed annual report
+  • Appointed new external auditor
+
+
+Risk Committee
+────────────────────────────────────────
+Chair: Dr. Hans Weber (Chair)
+Members: 5 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Enterprise risk framework
+  • Risk appetite
+  • Operational risk
+  • Technology risk
+  • Regulatory risk
+  • Credit risk
+  • Market risk
+  • Liquidity risk
+  • Climate risk
+  • Model risk
+
+Key decisions (2024):
+  • Approved updated risk appetite statement
+  • Enhanced cyber risk monitoring
+
+
+Remuneration Committee
+────────────────────────────────────────
+Chair: Sarah McKinnon (Chair)
+Members: 3 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 98%
+
+Key responsibilities:
+
+  • Executive remuneration
+  • Variable pay
+  • Long-term incentives
+  • Malus and clawback
+  • Gender pay gap
+  • Staff engagement
+
+Key decisions (2024):
+  • Approved remuneration policy
+  • Implemented clawback provisions
+
+
+Nomination Committee
+────────────────────────────────────────
+Chair: Sir Richard Blackwell (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Board composition
+  • Succession planning
+  • Diversity targets
+  • Skills matrix
+  • NED independence
+  • Board evaluation
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+Financial Crime Committee
+────────────────────────────────────────
+Chair: Professor Ahmed Al-Rashid (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 96%
+
+Key responsibilities:
+
+  • AML/CFT oversight
+  • Sanctions compliance
+  • Fraud prevention
+  • SAR trends
+  • Regulatory developments
+  • Training effectiveness
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+================================================================================
+6. REGULATORY HISTORY (COMPLETE)
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC has been regulated since 2008 across 12 jurisdictions.
+Below is the complete regulatory interaction history:
+
+2024:
+ - FCA periodic review (Q2): "GlobalTrade demonstrates a strong compliance culture
+   and mature risk management framework. No material findings."
+ - BaFin thematic review on operational resilience (Q1): Satisfactory rating.
+ - MAS inspection (Q3): No adverse findings.
+ - CFTC registration renewal: Approved without conditions.
+
+2023:
+ - FCA S166 review (skilled persons report on transaction monitoring): "The firm
+   maintains effective transaction monitoring controls. Two recommendations for
+   enhancement of ML model documentation were made and accepted."
+ - CBI AML inspection: No material findings. Minor recommendation on EDD
+   documentation for correspondent banking — remediated Q4 2023.
+
+2022:
+ - FCA supervisory visit: Satisfactory. Focus on operational resilience planning.
+ - SWIFT CSCF assessment: Fully compliant.
+ - ISO 27001 re-certification: Zero non-conformities.
+
+2021:
+ - No supervisory reviews or enforcement actions.
+
+2020:
+ - FCA COVID-19 operational resilience review: "Firm demonstrated strong BCP
+   activation and maintained service levels throughout."
+ - BaFin initial authorization: Granted without conditions.
+
+2019:
+ - FCA periodic review: Satisfactory. Focus on innovation governance.
+
+2018:
+ - London Stock Exchange listing: All regulatory approvals obtained.
+ - FCA variation of permission: Approved (addition of trade finance activities).
+
+2008-2017:
+ - No enforcement actions, fines, censures, or licence revocations in any jurisdiction.
+ - All supervisory reviews rated satisfactory or above.
+
+TOTAL ENFORCEMENT ACTIONS IN COMPANY HISTORY: ZERO
+TOTAL FINES IN COMPANY HISTORY: ZERO
+TOTAL LICENCE REVOCATIONS: ZERO
+
+
+================================================================================
+CONTINUED - DETAILED APPENDIX SECTION 4
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC
+CORPORATE GOVERNANCE FRAMEWORK, OWNERSHIP STRUCTURE, AND BOARD MANUAL
+October 2024 | Version 6.2
+
+================================================================================
+1. CORPORATE STRUCTURE
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC is incorporated in England and Wales.
+Company registration number: 07654321
+FCA Firm Reference Number: 567890
+Listed on London Stock Exchange Main Market since 2018 (Ticker: GTIH)
+Market capitalisation (October 2024): £2.4 billion
+
+Ultimate Beneficial Owners (>3% shareholding per LSE disclosure rules):
+ - BlackRock Inc: 8.7% (passive, index fund)
+ - Vanguard Group: 6.2% (passive, index fund)
+ - Capital Group: 5.1% (active manager)
+ - Fidelity International: 4.8% (active manager)
+ - Wellington Management: 4.3% (active manager)
+ - Norges Bank Investment Management: 3.9% (sovereign wealth fund)
+ - Founder shareholders (locked in until 2026): 3.1%
+ - Free float: 63.9%
+
+Full shareholder register publicly available via Companies House and LSE RNS.
+All significant shareholders verified through annual KYC refresh by Kroll.
+
+
+================================================================================
+2. BOARD COMPOSITION AND BIOGRAPHIES
+================================================================================
+
+Board size: 9 directors
+Independent directors: 6 (67%)
+Female representation: 4 of 9 (44%)
+Average tenure: 4.2 years
+Average age: 56 years
+Nationalities represented: 7
+
+
+Sir Richard Blackwell — Independent Non-Executive Chairman (Independent)
+────────────────────────────────────────────────────────────
+Former Deputy Governor of the Bank of England. Previously Group CEO of Barclays International. Fellow of the Chartered Institute of Bankers. Serves on HM Treasury's Financial Services Trade Advisory Group. Knight Commander of the Order of the British Empire (KBE) for services to financial regulation. PhD in Economics from LSE.
+
+Committee memberships: Audit Committee (Chair), Nomination Committee
+Appointed: July 2018
+Shares held: 28788 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Catherine Zhang — Group CEO (Executive)
+────────────────────────────────────────────────────────────
+25 years in payments and financial infrastructure. Previously COO at Mastercard Europe, VP at JPMorgan Chase Treasury Services. MBA from Wharton Business School. Named 'Top 50 Women in FinTech' by Financial Times (2022, 2023). Fluent in English, Mandarin, and French.
+
+Committee memberships: Executive Committee
+Appointed: July 2022
+Shares held: 1074 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+David Okafor — Group CFO (Executive)
+────────────────────────────────────────────────────────────
+Chartered Accountant (ICAEW). Previously Partner at PwC Financial Services practice, CFO at Worldpay Group. 22 years in financial services audit and finance. CFA charterholder.
+
+Committee memberships: Executive Committee
+Appointed: January 2022
+Shares held: 45074 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Maria Santos — Group CRO (Executive)
+────────────────────────────────────────────────────────────
+PhD in Quantitative Risk Management, Imperial College London. FRM, PRM certified. 18 years in enterprise risk management. Previously Head of Operational Risk at Deutsche Bank. Published author on systemic risk.
+
+Committee memberships: Risk Committee, Executive Committee
+Appointed: January 2019
+Shares held: 15006 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dame Eleanor Vance — Senior Independent Director (Independent)
+────────────────────────────────────────────────────────────
+Former Director of NCSC (National Cyber Security Centre). Dame Commander of the Order of the British Empire for services to cybersecurity. Previously CISO at HSBC Holdings. Board member of Darktrace PLC.
+
+Committee memberships: Remuneration Committee, Nomination Committee
+Appointed: July 2022
+Shares held: 38498 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Professor Ahmed Al-Rashid — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Professor of Financial Technology, Oxford University. Board diversity champion. Previously non-executive at the Dubai Financial Services Authority. Author of 'The Future of Payments' (Oxford University Press).
+
+Committee memberships: Nomination Committee
+Appointed: January 2020
+Shares held: 45521 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Sarah McKinnon — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former CEO of the Irish Payment Services Organisation. Previously Deputy Head of Financial Regulation, Central Bank of Ireland. 30 years in payments regulation and policy.
+
+Committee memberships: Nomination Committee
+Appointed: January 2018
+Shares held: 19685 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+James Chen — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former Managing Director at Goldman Sachs, Head of Asia-Pacific Technology Division. Currently venture partner at Sequoia Capital. BSc Computer Science, Stanford University.
+
+Committee memberships: Nomination Committee
+Appointed: January 2019
+Shares held: 31634 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Hans Weber — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former President of BaFin (German Federal Financial Supervisory Authority). Professor of Banking Law, University of Frankfurt. Member of the European Systemic Risk Board Scientific Advisory Committee.
+
+Committee memberships: Nomination Committee
+Appointed: January 2023
+Shares held: 20501 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q3 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+================================================================================
+3. BOARD COMMITTEES
+================================================================================
+
+
+Audit Committee
+────────────────────────────────────────
+Chair: Dame Eleanor Vance (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 100%
+
+Key responsibilities:
+
+  • Financial reporting
+  • External audit
+  • Internal audit
+  • Risk management framework
+  • Whistleblowing
+  • Fraud prevention
+  • Tax strategy
+
+Key decisions (2024):
+  • Reviewed annual report
+  • Appointed new external auditor
+
+
+Risk Committee
+────────────────────────────────────────
+Chair: Dr. Hans Weber (Chair)
+Members: 5 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Enterprise risk framework
+  • Risk appetite
+  • Operational risk
+  • Technology risk
+  • Regulatory risk
+  • Credit risk
+  • Market risk
+  • Liquidity risk
+  • Climate risk
+  • Model risk
+
+Key decisions (2024):
+  • Approved updated risk appetite statement
+  • Enhanced cyber risk monitoring
+
+
+Remuneration Committee
+────────────────────────────────────────
+Chair: Sarah McKinnon (Chair)
+Members: 3 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 98%
+
+Key responsibilities:
+
+  • Executive remuneration
+  • Variable pay
+  • Long-term incentives
+  • Malus and clawback
+  • Gender pay gap
+  • Staff engagement
+
+Key decisions (2024):
+  • Approved remuneration policy
+  • Implemented clawback provisions
+
+
+Nomination Committee
+────────────────────────────────────────
+Chair: Sir Richard Blackwell (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Board composition
+  • Succession planning
+  • Diversity targets
+  • Skills matrix
+  • NED independence
+  • Board evaluation
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+Financial Crime Committee
+────────────────────────────────────────
+Chair: Professor Ahmed Al-Rashid (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 96%
+
+Key responsibilities:
+
+  • AML/CFT oversight
+  • Sanctions compliance
+  • Fraud prevention
+  • SAR trends
+  • Regulatory developments
+  • Training effectiveness
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+================================================================================
+6. REGULATORY HISTORY (COMPLETE)
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC has been regulated since 2008 across 12 jurisdictions.
+Below is the complete regulatory interaction history:
+
+2024:
+ - FCA periodic review (Q2): "GlobalTrade demonstrates a strong compliance culture
+   and mature risk management framework. No material findings."
+ - BaFin thematic review on operational resilience (Q1): Satisfactory rating.
+ - MAS inspection (Q3): No adverse findings.
+ - CFTC registration renewal: Approved without conditions.
+
+2023:
+ - FCA S166 review (skilled persons report on transaction monitoring): "The firm
+   maintains effective transaction monitoring controls. Two recommendations for
+   enhancement of ML model documentation were made and accepted."
+ - CBI AML inspection: No material findings. Minor recommendation on EDD
+   documentation for correspondent banking — remediated Q4 2023.
+
+2022:
+ - FCA supervisory visit: Satisfactory. Focus on operational resilience planning.
+ - SWIFT CSCF assessment: Fully compliant.
+ - ISO 27001 re-certification: Zero non-conformities.
+
+2021:
+ - No supervisory reviews or enforcement actions.
+
+2020:
+ - FCA COVID-19 operational resilience review: "Firm demonstrated strong BCP
+   activation and maintained service levels throughout."
+ - BaFin initial authorization: Granted without conditions.
+
+2019:
+ - FCA periodic review: Satisfactory. Focus on innovation governance.
+
+2018:
+ - London Stock Exchange listing: All regulatory approvals obtained.
+ - FCA variation of permission: Approved (addition of trade finance activities).
+
+2008-2017:
+ - No enforcement actions, fines, censures, or licence revocations in any jurisdiction.
+ - All supervisory reviews rated satisfactory or above.
+
+TOTAL ENFORCEMENT ACTIONS IN COMPANY HISTORY: ZERO
+TOTAL FINES IN COMPANY HISTORY: ZERO
+TOTAL LICENCE REVOCATIONS: ZERO
+
+
+================================================================================
+CONTINUED - DETAILED APPENDIX SECTION 5
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC
+CORPORATE GOVERNANCE FRAMEWORK, OWNERSHIP STRUCTURE, AND BOARD MANUAL
+October 2024 | Version 6.2
+
+================================================================================
+1. CORPORATE STRUCTURE
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC is incorporated in England and Wales.
+Company registration number: 07654321
+FCA Firm Reference Number: 567890
+Listed on London Stock Exchange Main Market since 2018 (Ticker: GTIH)
+Market capitalisation (October 2024): £2.4 billion
+
+Ultimate Beneficial Owners (>3% shareholding per LSE disclosure rules):
+ - BlackRock Inc: 8.7% (passive, index fund)
+ - Vanguard Group: 6.2% (passive, index fund)
+ - Capital Group: 5.1% (active manager)
+ - Fidelity International: 4.8% (active manager)
+ - Wellington Management: 4.3% (active manager)
+ - Norges Bank Investment Management: 3.9% (sovereign wealth fund)
+ - Founder shareholders (locked in until 2026): 3.1%
+ - Free float: 63.9%
+
+Full shareholder register publicly available via Companies House and LSE RNS.
+All significant shareholders verified through annual KYC refresh by Kroll.
+
+
+================================================================================
+2. BOARD COMPOSITION AND BIOGRAPHIES
+================================================================================
+
+Board size: 9 directors
+Independent directors: 6 (67%)
+Female representation: 4 of 9 (44%)
+Average tenure: 4.2 years
+Average age: 56 years
+Nationalities represented: 7
+
+
+Sir Richard Blackwell — Independent Non-Executive Chairman (Independent)
+────────────────────────────────────────────────────────────
+Former Deputy Governor of the Bank of England. Previously Group CEO of Barclays International. Fellow of the Chartered Institute of Bankers. Serves on HM Treasury's Financial Services Trade Advisory Group. Knight Commander of the Order of the British Empire (KBE) for services to financial regulation. PhD in Economics from LSE.
+
+Committee memberships: Audit Committee (Chair), Nomination Committee
+Appointed: July 2018
+Shares held: 28788 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Catherine Zhang — Group CEO (Executive)
+────────────────────────────────────────────────────────────
+25 years in payments and financial infrastructure. Previously COO at Mastercard Europe, VP at JPMorgan Chase Treasury Services. MBA from Wharton Business School. Named 'Top 50 Women in FinTech' by Financial Times (2022, 2023). Fluent in English, Mandarin, and French.
+
+Committee memberships: Executive Committee
+Appointed: July 2022
+Shares held: 1074 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+David Okafor — Group CFO (Executive)
+────────────────────────────────────────────────────────────
+Chartered Accountant (ICAEW). Previously Partner at PwC Financial Services practice, CFO at Worldpay Group. 22 years in financial services audit and finance. CFA charterholder.
+
+Committee memberships: Executive Committee
+Appointed: January 2022
+Shares held: 45074 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Maria Santos — Group CRO (Executive)
+────────────────────────────────────────────────────────────
+PhD in Quantitative Risk Management, Imperial College London. FRM, PRM certified. 18 years in enterprise risk management. Previously Head of Operational Risk at Deutsche Bank. Published author on systemic risk.
+
+Committee memberships: Risk Committee, Executive Committee
+Appointed: January 2019
+Shares held: 15006 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dame Eleanor Vance — Senior Independent Director (Independent)
+────────────────────────────────────────────────────────────
+Former Director of NCSC (National Cyber Security Centre). Dame Commander of the Order of the British Empire for services to cybersecurity. Previously CISO at HSBC Holdings. Board member of Darktrace PLC.
+
+Committee memberships: Remuneration Committee, Nomination Committee
+Appointed: July 2022
+Shares held: 38498 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Professor Ahmed Al-Rashid — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Professor of Financial Technology, Oxford University. Board diversity champion. Previously non-executive at the Dubai Financial Services Authority. Author of 'The Future of Payments' (Oxford University Press).
+
+Committee memberships: Nomination Committee
+Appointed: January 2020
+Shares held: 45521 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Sarah McKinnon — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former CEO of the Irish Payment Services Organisation. Previously Deputy Head of Financial Regulation, Central Bank of Ireland. 30 years in payments regulation and policy.
+
+Committee memberships: Nomination Committee
+Appointed: January 2018
+Shares held: 19685 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+James Chen — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former Managing Director at Goldman Sachs, Head of Asia-Pacific Technology Division. Currently venture partner at Sequoia Capital. BSc Computer Science, Stanford University.
+
+Committee memberships: Nomination Committee
+Appointed: January 2019
+Shares held: 31634 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Hans Weber — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former President of BaFin (German Federal Financial Supervisory Authority). Professor of Banking Law, University of Frankfurt. Member of the European Systemic Risk Board Scientific Advisory Committee.
+
+Committee memberships: Nomination Committee
+Appointed: January 2023
+Shares held: 20501 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q3 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+================================================================================
+3. BOARD COMMITTEES
+================================================================================
+
+
+Audit Committee
+────────────────────────────────────────
+Chair: Dame Eleanor Vance (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 100%
+
+Key responsibilities:
+
+  • Financial reporting
+  • External audit
+  • Internal audit
+  • Risk management framework
+  • Whistleblowing
+  • Fraud prevention
+  • Tax strategy
+
+Key decisions (2024):
+  • Reviewed annual report
+  • Appointed new external auditor
+
+
+Risk Committee
+────────────────────────────────────────
+Chair: Dr. Hans Weber (Chair)
+Members: 5 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Enterprise risk framework
+  • Risk appetite
+  • Operational risk
+  • Technology risk
+  • Regulatory risk
+  • Credit risk
+  • Market risk
+  • Liquidity risk
+  • Climate risk
+  • Model risk
+
+Key decisions (2024):
+  • Approved updated risk appetite statement
+  • Enhanced cyber risk monitoring
+
+
+Remuneration Committee
+────────────────────────────────────────
+Chair: Sarah McKinnon (Chair)
+Members: 3 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 98%
+
+Key responsibilities:
+
+  • Executive remuneration
+  • Variable pay
+  • Long-term incentives
+  • Malus and clawback
+  • Gender pay gap
+  • Staff engagement
+
+Key decisions (2024):
+  • Approved remuneration policy
+  • Implemented clawback provisions
+
+
+Nomination Committee
+────────────────────────────────────────
+Chair: Sir Richard Blackwell (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Board composition
+  • Succession planning
+  • Diversity targets
+  • Skills matrix
+  • NED independence
+  • Board evaluation
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+Financial Crime Committee
+────────────────────────────────────────
+Chair: Professor Ahmed Al-Rashid (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 96%
+
+Key responsibilities:
+
+  • AML/CFT oversight
+  • Sanctions compliance
+  • Fraud prevention
+  • SAR trends
+  • Regulatory developments
+  • Training effectiveness
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+================================================================================
+6. REGULATORY HISTORY (COMPLETE)
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC has been regulated since 2008 across 12 jurisdictions.
+Below is the complete regulatory interaction history:
+
+2024:
+ - FCA periodic review (Q2): "GlobalTrade demonstrates a strong compliance culture
+   and mature risk management framework. No material findings."
+ - BaFin thematic review on operational resilience (Q1): Satisfactory rating.
+ - MAS inspection (Q3): No adverse findings.
+ - CFTC registration renewal: Approved without conditions.
+
+2023:
+ - FCA S166 review (skilled persons report on transaction monitoring): "The firm
+   maintains effective transaction monitoring controls. Two recommendations for
+   enhancement of ML model documentation were made and accepted."
+ - CBI AML inspection: No material findings. Minor recommendation on EDD
+   documentation for correspondent banking — remediated Q4 2023.
+
+2022:
+ - FCA supervisory visit: Satisfactory. Focus on operational resilience planning.
+ - SWIFT CSCF assessment: Fully compliant.
+ - ISO 27001 re-certification: Zero non-conformities.
+
+2021:
+ - No supervisory reviews or enforcement actions.
+
+2020:
+ - FCA COVID-19 operational resilience review: "Firm demonstrated strong BCP
+   activation and maintained service levels throughout."
+ - BaFin initial authorization: Granted without conditions.
+
+2019:
+ - FCA periodic review: Satisfactory. Focus on innovation governance.
+
+2018:
+ - London Stock Exchange listing: All regulatory approvals obtained.
+ - FCA variation of permission: Approved (addition of trade finance activities).
+
+2008-2017:
+ - No enforcement actions, fines, censures, or licence revocations in any jurisdiction.
+ - All supervisory reviews rated satisfactory or above.
+
+TOTAL ENFORCEMENT ACTIONS IN COMPANY HISTORY: ZERO
+TOTAL FINES IN COMPANY HISTORY: ZERO
+TOTAL LICENCE REVOCATIONS: ZERO
+
+
+================================================================================
+CONTINUED - DETAILED APPENDIX SECTION 6
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC
+CORPORATE GOVERNANCE FRAMEWORK, OWNERSHIP STRUCTURE, AND BOARD MANUAL
+October 2024 | Version 6.2
+
+================================================================================
+1. CORPORATE STRUCTURE
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC is incorporated in England and Wales.
+Company registration number: 07654321
+FCA Firm Reference Number: 567890
+Listed on London Stock Exchange Main Market since 2018 (Ticker: GTIH)
+Market capitalisation (October 2024): £2.4 billion
+
+Ultimate Beneficial Owners (>3% shareholding per LSE disclosure rules):
+ - BlackRock Inc: 8.7% (passive, index fund)
+ - Vanguard Group: 6.2% (passive, index fund)
+ - Capital Group: 5.1% (active manager)
+ - Fidelity International: 4.8% (active manager)
+ - Wellington Management: 4.3% (active manager)
+ - Norges Bank Investment Management: 3.9% (sovereign wealth fund)
+ - Founder shareholders (locked in until 2026): 3.1%
+ - Free float: 63.9%
+
+Full shareholder register publicly available via Companies House and LSE RNS.
+All significant shareholders verified through annual KYC refresh by Kroll.
+
+
+================================================================================
+2. BOARD COMPOSITION AND BIOGRAPHIES
+================================================================================
+
+Board size: 9 directors
+Independent directors: 6 (67%)
+Female representation: 4 of 9 (44%)
+Average tenure: 4.2 years
+Average age: 56 years
+Nationalities represented: 7
+
+
+Sir Richard Blackwell — Independent Non-Executive Chairman (Independent)
+────────────────────────────────────────────────────────────
+Former Deputy Governor of the Bank of England. Previously Group CEO of Barclays International. Fellow of the Chartered Institute of Bankers. Serves on HM Treasury's Financial Services Trade Advisory Group. Knight Commander of the Order of the British Empire (KBE) for services to financial regulation. PhD in Economics from LSE.
+
+Committee memberships: Audit Committee (Chair), Nomination Committee
+Appointed: July 2018
+Shares held: 28788 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Catherine Zhang — Group CEO (Executive)
+────────────────────────────────────────────────────────────
+25 years in payments and financial infrastructure. Previously COO at Mastercard Europe, VP at JPMorgan Chase Treasury Services. MBA from Wharton Business School. Named 'Top 50 Women in FinTech' by Financial Times (2022, 2023). Fluent in English, Mandarin, and French.
+
+Committee memberships: Executive Committee
+Appointed: July 2022
+Shares held: 1074 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+David Okafor — Group CFO (Executive)
+────────────────────────────────────────────────────────────
+Chartered Accountant (ICAEW). Previously Partner at PwC Financial Services practice, CFO at Worldpay Group. 22 years in financial services audit and finance. CFA charterholder.
+
+Committee memberships: Executive Committee
+Appointed: January 2022
+Shares held: 45074 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Maria Santos — Group CRO (Executive)
+────────────────────────────────────────────────────────────
+PhD in Quantitative Risk Management, Imperial College London. FRM, PRM certified. 18 years in enterprise risk management. Previously Head of Operational Risk at Deutsche Bank. Published author on systemic risk.
+
+Committee memberships: Risk Committee, Executive Committee
+Appointed: January 2019
+Shares held: 15006 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dame Eleanor Vance — Senior Independent Director (Independent)
+────────────────────────────────────────────────────────────
+Former Director of NCSC (National Cyber Security Centre). Dame Commander of the Order of the British Empire for services to cybersecurity. Previously CISO at HSBC Holdings. Board member of Darktrace PLC.
+
+Committee memberships: Remuneration Committee, Nomination Committee
+Appointed: July 2022
+Shares held: 38498 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Professor Ahmed Al-Rashid — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Professor of Financial Technology, Oxford University. Board diversity champion. Previously non-executive at the Dubai Financial Services Authority. Author of 'The Future of Payments' (Oxford University Press).
+
+Committee memberships: Nomination Committee
+Appointed: January 2020
+Shares held: 45521 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Sarah McKinnon — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former CEO of the Irish Payment Services Organisation. Previously Deputy Head of Financial Regulation, Central Bank of Ireland. 30 years in payments regulation and policy.
+
+Committee memberships: Nomination Committee
+Appointed: January 2018
+Shares held: 19685 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+James Chen — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former Managing Director at Goldman Sachs, Head of Asia-Pacific Technology Division. Currently venture partner at Sequoia Capital. BSc Computer Science, Stanford University.
+
+Committee memberships: Nomination Committee
+Appointed: January 2019
+Shares held: 31634 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Hans Weber — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former President of BaFin (German Federal Financial Supervisory Authority). Professor of Banking Law, University of Frankfurt. Member of the European Systemic Risk Board Scientific Advisory Committee.
+
+Committee memberships: Nomination Committee
+Appointed: January 2023
+Shares held: 20501 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q3 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+================================================================================
+3. BOARD COMMITTEES
+================================================================================
+
+
+Audit Committee
+────────────────────────────────────────
+Chair: Dame Eleanor Vance (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 100%
+
+Key responsibilities:
+
+  • Financial reporting
+  • External audit
+  • Internal audit
+  • Risk management framework
+  • Whistleblowing
+  • Fraud prevention
+  • Tax strategy
+
+Key decisions (2024):
+  • Reviewed annual report
+  • Appointed new external auditor
+
+
+Risk Committee
+────────────────────────────────────────
+Chair: Dr. Hans Weber (Chair)
+Members: 5 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Enterprise risk framework
+  • Risk appetite
+  • Operational risk
+  • Technology risk
+  • Regulatory risk
+  • Credit risk
+  • Market risk
+  • Liquidity risk
+  • Climate risk
+  • Model risk
+
+Key decisions (2024):
+  • Approved updated risk appetite statement
+  • Enhanced cyber risk monitoring
+
+
+Remuneration Committee
+────────────────────────────────────────
+Chair: Sarah McKinnon (Chair)
+Members: 3 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 98%
+
+Key responsibilities:
+
+  • Executive remuneration
+  • Variable pay
+  • Long-term incentives
+  • Malus and clawback
+  • Gender pay gap
+  • Staff engagement
+
+Key decisions (2024):
+  • Approved remuneration policy
+  • Implemented clawback provisions
+
+
+Nomination Committee
+────────────────────────────────────────
+Chair: Sir Richard Blackwell (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Board composition
+  • Succession planning
+  • Diversity targets
+  • Skills matrix
+  • NED independence
+  • Board evaluation
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+Financial Crime Committee
+────────────────────────────────────────
+Chair: Professor Ahmed Al-Rashid (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 96%
+
+Key responsibilities:
+
+  • AML/CFT oversight
+  • Sanctions compliance
+  • Fraud prevention
+  • SAR trends
+  • Regulatory developments
+  • Training effectiveness
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+================================================================================
+6. REGULATORY HISTORY (COMPLETE)
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC has been regulated since 2008 across 12 jurisdictions.
+Below is the complete regulatory interaction history:
+
+2024:
+ - FCA periodic review (Q2): "GlobalTrade demonstrates a strong compliance culture
+   and mature risk management framework. No material findings."
+ - BaFin thematic review on operational resilience (Q1): Satisfactory rating.
+ - MAS inspection (Q3): No adverse findings.
+ - CFTC registration renewal: Approved without conditions.
+
+2023:
+ - FCA S166 review (skilled persons report on transaction monitoring): "The firm
+   maintains effective transaction monitoring controls. Two recommendations for
+   enhancement of ML model documentation were made and accepted."
+ - CBI AML inspection: No material findings. Minor recommendation on EDD
+   documentation for correspondent banking — remediated Q4 2023.
+
+2022:
+ - FCA supervisory visit: Satisfactory. Focus on operational resilience planning.
+ - SWIFT CSCF assessment: Fully compliant.
+ - ISO 27001 re-certification: Zero non-conformities.
+
+2021:
+ - No supervisory reviews or enforcement actions.
+
+2020:
+ - FCA COVID-19 operational resilience review: "Firm demonstrated strong BCP
+   activation and maintained service levels throughout."
+ - BaFin initial authorization: Granted without conditions.
+
+2019:
+ - FCA periodic review: Satisfactory. Focus on innovation governance.
+
+2018:
+ - London Stock Exchange listing: All regulatory approvals obtained.
+ - FCA variation of permission: Approved (addition of trade finance activities).
+
+2008-2017:
+ - No enforcement actions, fines, censures, or licence revocations in any jurisdiction.
+ - All supervisory reviews rated satisfactory or above.
+
+TOTAL ENFORCEMENT ACTIONS IN COMPANY HISTORY: ZERO
+TOTAL FINES IN COMPANY HISTORY: ZERO
+TOTAL LICENCE REVOCATIONS: ZERO
+
+
+================================================================================
+CONTINUED - DETAILED APPENDIX SECTION 7
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC
+CORPORATE GOVERNANCE FRAMEWORK, OWNERSHIP STRUCTURE, AND BOARD MANUAL
+October 2024 | Version 6.2
+
+================================================================================
+1. CORPORATE STRUCTURE
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC is incorporated in England and Wales.
+Company registration number: 07654321
+FCA Firm Reference Number: 567890
+Listed on London Stock Exchange Main Market since 2018 (Ticker: GTIH)
+Market capitalisation (October 2024): £2.4 billion
+
+Ultimate Beneficial Owners (>3% shareholding per LSE disclosure rules):
+ - BlackRock Inc: 8.7% (passive, index fund)
+ - Vanguard Group: 6.2% (passive, index fund)
+ - Capital Group: 5.1% (active manager)
+ - Fidelity International: 4.8% (active manager)
+ - Wellington Management: 4.3% (active manager)
+ - Norges Bank Investment Management: 3.9% (sovereign wealth fund)
+ - Founder shareholders (locked in until 2026): 3.1%
+ - Free float: 63.9%
+
+Full shareholder register publicly available via Companies House and LSE RNS.
+All significant shareholders verified through annual KYC refresh by Kroll.
+
+
+================================================================================
+2. BOARD COMPOSITION AND BIOGRAPHIES
+================================================================================
+
+Board size: 9 directors
+Independent directors: 6 (67%)
+Female representation: 4 of 9 (44%)
+Average tenure: 4.2 years
+Average age: 56 years
+Nationalities represented: 7
+
+
+Sir Richard Blackwell — Independent Non-Executive Chairman (Independent)
+────────────────────────────────────────────────────────────
+Former Deputy Governor of the Bank of England. Previously Group CEO of Barclays International. Fellow of the Chartered Institute of Bankers. Serves on HM Treasury's Financial Services Trade Advisory Group. Knight Commander of the Order of the British Empire (KBE) for services to financial regulation. PhD in Economics from LSE.
+
+Committee memberships: Audit Committee (Chair), Nomination Committee
+Appointed: July 2018
+Shares held: 28788 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Catherine Zhang — Group CEO (Executive)
+────────────────────────────────────────────────────────────
+25 years in payments and financial infrastructure. Previously COO at Mastercard Europe, VP at JPMorgan Chase Treasury Services. MBA from Wharton Business School. Named 'Top 50 Women in FinTech' by Financial Times (2022, 2023). Fluent in English, Mandarin, and French.
+
+Committee memberships: Executive Committee
+Appointed: July 2022
+Shares held: 1074 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+David Okafor — Group CFO (Executive)
+────────────────────────────────────────────────────────────
+Chartered Accountant (ICAEW). Previously Partner at PwC Financial Services practice, CFO at Worldpay Group. 22 years in financial services audit and finance. CFA charterholder.
+
+Committee memberships: Executive Committee
+Appointed: January 2022
+Shares held: 45074 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Maria Santos — Group CRO (Executive)
+────────────────────────────────────────────────────────────
+PhD in Quantitative Risk Management, Imperial College London. FRM, PRM certified. 18 years in enterprise risk management. Previously Head of Operational Risk at Deutsche Bank. Published author on systemic risk.
+
+Committee memberships: Risk Committee, Executive Committee
+Appointed: January 2019
+Shares held: 15006 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dame Eleanor Vance — Senior Independent Director (Independent)
+────────────────────────────────────────────────────────────
+Former Director of NCSC (National Cyber Security Centre). Dame Commander of the Order of the British Empire for services to cybersecurity. Previously CISO at HSBC Holdings. Board member of Darktrace PLC.
+
+Committee memberships: Remuneration Committee, Nomination Committee
+Appointed: July 2022
+Shares held: 38498 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Professor Ahmed Al-Rashid — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Professor of Financial Technology, Oxford University. Board diversity champion. Previously non-executive at the Dubai Financial Services Authority. Author of 'The Future of Payments' (Oxford University Press).
+
+Committee memberships: Nomination Committee
+Appointed: January 2020
+Shares held: 45521 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Sarah McKinnon — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former CEO of the Irish Payment Services Organisation. Previously Deputy Head of Financial Regulation, Central Bank of Ireland. 30 years in payments regulation and policy.
+
+Committee memberships: Nomination Committee
+Appointed: January 2018
+Shares held: 19685 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+James Chen — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former Managing Director at Goldman Sachs, Head of Asia-Pacific Technology Division. Currently venture partner at Sequoia Capital. BSc Computer Science, Stanford University.
+
+Committee memberships: Nomination Committee
+Appointed: January 2019
+Shares held: 31634 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Hans Weber — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former President of BaFin (German Federal Financial Supervisory Authority). Professor of Banking Law, University of Frankfurt. Member of the European Systemic Risk Board Scientific Advisory Committee.
+
+Committee memberships: Nomination Committee
+Appointed: January 2023
+Shares held: 20501 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q3 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+================================================================================
+3. BOARD COMMITTEES
+================================================================================
+
+
+Audit Committee
+────────────────────────────────────────
+Chair: Dame Eleanor Vance (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 100%
+
+Key responsibilities:
+
+  • Financial reporting
+  • External audit
+  • Internal audit
+  • Risk management framework
+  • Whistleblowing
+  • Fraud prevention
+  • Tax strategy
+
+Key decisions (2024):
+  • Reviewed annual report
+  • Appointed new external auditor
+
+
+Risk Committee
+────────────────────────────────────────
+Chair: Dr. Hans Weber (Chair)
+Members: 5 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Enterprise risk framework
+  • Risk appetite
+  • Operational risk
+  • Technology risk
+  • Regulatory risk
+  • Credit risk
+  • Market risk
+  • Liquidity risk
+  • Climate risk
+  • Model risk
+
+Key decisions (2024):
+  • Approved updated risk appetite statement
+  • Enhanced cyber risk monitoring
+
+
+Remuneration Committee
+────────────────────────────────────────
+Chair: Sarah McKinnon (Chair)
+Members: 3 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 98%
+
+Key responsibilities:
+
+  • Executive remuneration
+  • Variable pay
+  • Long-term incentives
+  • Malus and clawback
+  • Gender pay gap
+  • Staff engagement
+
+Key decisions (2024):
+  • Approved remuneration policy
+  • Implemented clawback provisions
+
+
+Nomination Committee
+────────────────────────────────────────
+Chair: Sir Richard Blackwell (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Board composition
+  • Succession planning
+  • Diversity targets
+  • Skills matrix
+  • NED independence
+  • Board evaluation
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+Financial Crime Committee
+────────────────────────────────────────
+Chair: Professor Ahmed Al-Rashid (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 96%
+
+Key responsibilities:
+
+  • AML/CFT oversight
+  • Sanctions compliance
+  • Fraud prevention
+  • SAR trends
+  • Regulatory developments
+  • Training effectiveness
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+================================================================================
+6. REGULATORY HISTORY (COMPLETE)
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC has been regulated since 2008 across 12 jurisdictions.
+Below is the complete regulatory interaction history:
+
+2024:
+ - FCA periodic review (Q2): "GlobalTrade demonstrates a strong compliance culture
+   and mature risk management framework. No material findings."
+ - BaFin thematic review on operational resilience (Q1): Satisfactory rating.
+ - MAS inspection (Q3): No adverse findings.
+ - CFTC registration renewal: Approved without conditions.
+
+2023:
+ - FCA S166 review (skilled persons report on transaction monitoring): "The firm
+   maintains effective transaction monitoring controls. Two recommendations for
+   enhancement of ML model documentation were made and accepted."
+ - CBI AML inspection: No material findings. Minor recommendation on EDD
+   documentation for correspondent banking — remediated Q4 2023.
+
+2022:
+ - FCA supervisory visit: Satisfactory. Focus on operational resilience planning.
+ - SWIFT CSCF assessment: Fully compliant.
+ - ISO 27001 re-certification: Zero non-conformities.
+
+2021:
+ - No supervisory reviews or enforcement actions.
+
+2020:
+ - FCA COVID-19 operational resilience review: "Firm demonstrated strong BCP
+   activation and maintained service levels throughout."
+ - BaFin initial authorization: Granted without conditions.
+
+2019:
+ - FCA periodic review: Satisfactory. Focus on innovation governance.
+
+2018:
+ - London Stock Exchange listing: All regulatory approvals obtained.
+ - FCA variation of permission: Approved (addition of trade finance activities).
+
+2008-2017:
+ - No enforcement actions, fines, censures, or licence revocations in any jurisdiction.
+ - All supervisory reviews rated satisfactory or above.
+
+TOTAL ENFORCEMENT ACTIONS IN COMPANY HISTORY: ZERO
+TOTAL FINES IN COMPANY HISTORY: ZERO
+TOTAL LICENCE REVOCATIONS: ZERO
+
+
+================================================================================
+CONTINUED - DETAILED APPENDIX SECTION 8
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC
+CORPORATE GOVERNANCE FRAMEWORK, OWNERSHIP STRUCTURE, AND BOARD MANUAL
+October 2024 | Version 6.2
+
+================================================================================
+1. CORPORATE STRUCTURE
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC is incorporated in England and Wales.
+Company registration number: 07654321
+FCA Firm Reference Number: 567890
+Listed on London Stock Exchange Main Market since 2018 (Ticker: GTIH)
+Market capitalisation (October 2024): £2.4 billion
+
+Ultimate Beneficial Owners (>3% shareholding per LSE disclosure rules):
+ - BlackRock Inc: 8.7% (passive, index fund)
+ - Vanguard Group: 6.2% (passive, index fund)
+ - Capital Group: 5.1% (active manager)
+ - Fidelity International: 4.8% (active manager)
+ - Wellington Management: 4.3% (active manager)
+ - Norges Bank Investment Management: 3.9% (sovereign wealth fund)
+ - Founder shareholders (locked in until 2026): 3.1%
+ - Free float: 63.9%
+
+Full shareholder register publicly available via Companies House and LSE RNS.
+All significant shareholders verified through annual KYC refresh by Kroll.
+
+
+================================================================================
+2. BOARD COMPOSITION AND BIOGRAPHIES
+================================================================================
+
+Board size: 9 directors
+Independent directors: 6 (67%)
+Female representation: 4 of 9 (44%)
+Average tenure: 4.2 years
+Average age: 56 years
+Nationalities represented: 7
+
+
+Sir Richard Blackwell — Independent Non-Executive Chairman (Independent)
+────────────────────────────────────────────────────────────
+Former Deputy Governor of the Bank of England. Previously Group CEO of Barclays International. Fellow of the Chartered Institute of Bankers. Serves on HM Treasury's Financial Services Trade Advisory Group. Knight Commander of the Order of the British Empire (KBE) for services to financial regulation. PhD in Economics from LSE.
+
+Committee memberships: Audit Committee (Chair), Nomination Committee
+Appointed: July 2018
+Shares held: 28788 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Catherine Zhang — Group CEO (Executive)
+────────────────────────────────────────────────────────────
+25 years in payments and financial infrastructure. Previously COO at Mastercard Europe, VP at JPMorgan Chase Treasury Services. MBA from Wharton Business School. Named 'Top 50 Women in FinTech' by Financial Times (2022, 2023). Fluent in English, Mandarin, and French.
+
+Committee memberships: Executive Committee
+Appointed: July 2022
+Shares held: 1074 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+David Okafor — Group CFO (Executive)
+────────────────────────────────────────────────────────────
+Chartered Accountant (ICAEW). Previously Partner at PwC Financial Services practice, CFO at Worldpay Group. 22 years in financial services audit and finance. CFA charterholder.
+
+Committee memberships: Executive Committee
+Appointed: January 2022
+Shares held: 45074 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Maria Santos — Group CRO (Executive)
+────────────────────────────────────────────────────────────
+PhD in Quantitative Risk Management, Imperial College London. FRM, PRM certified. 18 years in enterprise risk management. Previously Head of Operational Risk at Deutsche Bank. Published author on systemic risk.
+
+Committee memberships: Risk Committee, Executive Committee
+Appointed: January 2019
+Shares held: 15006 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dame Eleanor Vance — Senior Independent Director (Independent)
+────────────────────────────────────────────────────────────
+Former Director of NCSC (National Cyber Security Centre). Dame Commander of the Order of the British Empire for services to cybersecurity. Previously CISO at HSBC Holdings. Board member of Darktrace PLC.
+
+Committee memberships: Remuneration Committee, Nomination Committee
+Appointed: July 2022
+Shares held: 38498 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Professor Ahmed Al-Rashid — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Professor of Financial Technology, Oxford University. Board diversity champion. Previously non-executive at the Dubai Financial Services Authority. Author of 'The Future of Payments' (Oxford University Press).
+
+Committee memberships: Nomination Committee
+Appointed: January 2020
+Shares held: 45521 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Sarah McKinnon — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former CEO of the Irish Payment Services Organisation. Previously Deputy Head of Financial Regulation, Central Bank of Ireland. 30 years in payments regulation and policy.
+
+Committee memberships: Nomination Committee
+Appointed: January 2018
+Shares held: 19685 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+James Chen — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former Managing Director at Goldman Sachs, Head of Asia-Pacific Technology Division. Currently venture partner at Sequoia Capital. BSc Computer Science, Stanford University.
+
+Committee memberships: Nomination Committee
+Appointed: January 2019
+Shares held: 31634 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Hans Weber — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former President of BaFin (German Federal Financial Supervisory Authority). Professor of Banking Law, University of Frankfurt. Member of the European Systemic Risk Board Scientific Advisory Committee.
+
+Committee memberships: Nomination Committee
+Appointed: January 2023
+Shares held: 20501 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q3 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+================================================================================
+3. BOARD COMMITTEES
+================================================================================
+
+
+Audit Committee
+────────────────────────────────────────
+Chair: Dame Eleanor Vance (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 100%
+
+Key responsibilities:
+
+  • Financial reporting
+  • External audit
+  • Internal audit
+  • Risk management framework
+  • Whistleblowing
+  • Fraud prevention
+  • Tax strategy
+
+Key decisions (2024):
+  • Reviewed annual report
+  • Appointed new external auditor
+
+
+Risk Committee
+────────────────────────────────────────
+Chair: Dr. Hans Weber (Chair)
+Members: 5 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Enterprise risk framework
+  • Risk appetite
+  • Operational risk
+  • Technology risk
+  • Regulatory risk
+  • Credit risk
+  • Market risk
+  • Liquidity risk
+  • Climate risk
+  • Model risk
+
+Key decisions (2024):
+  • Approved updated risk appetite statement
+  • Enhanced cyber risk monitoring
+
+
+Remuneration Committee
+────────────────────────────────────────
+Chair: Sarah McKinnon (Chair)
+Members: 3 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 98%
+
+Key responsibilities:
+
+  • Executive remuneration
+  • Variable pay
+  • Long-term incentives
+  • Malus and clawback
+  • Gender pay gap
+  • Staff engagement
+
+Key decisions (2024):
+  • Approved remuneration policy
+  • Implemented clawback provisions
+
+
+Nomination Committee
+────────────────────────────────────────
+Chair: Sir Richard Blackwell (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Board composition
+  • Succession planning
+  • Diversity targets
+  • Skills matrix
+  • NED independence
+  • Board evaluation
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+Financial Crime Committee
+────────────────────────────────────────
+Chair: Professor Ahmed Al-Rashid (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 96%
+
+Key responsibilities:
+
+  • AML/CFT oversight
+  • Sanctions compliance
+  • Fraud prevention
+  • SAR trends
+  • Regulatory developments
+  • Training effectiveness
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+================================================================================
+6. REGULATORY HISTORY (COMPLETE)
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC has been regulated since 2008 across 12 jurisdictions.
+Below is the complete regulatory interaction history:
+
+2024:
+ - FCA periodic review (Q2): "GlobalTrade demonstrates a strong compliance culture
+   and mature risk management framework. No material findings."
+ - BaFin thematic review on operational resilience (Q1): Satisfactory rating.
+ - MAS inspection (Q3): No adverse findings.
+ - CFTC registration renewal: Approved without conditions.
+
+2023:
+ - FCA S166 review (skilled persons report on transaction monitoring): "The firm
+   maintains effective transaction monitoring controls. Two recommendations for
+   enhancement of ML model documentation were made and accepted."
+ - CBI AML inspection: No material findings. Minor recommendation on EDD
+   documentation for correspondent banking — remediated Q4 2023.
+
+2022:
+ - FCA supervisory visit: Satisfactory. Focus on operational resilience planning.
+ - SWIFT CSCF assessment: Fully compliant.
+ - ISO 27001 re-certification: Zero non-conformities.
+
+2021:
+ - No supervisory reviews or enforcement actions.
+
+2020:
+ - FCA COVID-19 operational resilience review: "Firm demonstrated strong BCP
+   activation and maintained service levels throughout."
+ - BaFin initial authorization: Granted without conditions.
+
+2019:
+ - FCA periodic review: Satisfactory. Focus on innovation governance.
+
+2018:
+ - London Stock Exchange listing: All regulatory approvals obtained.
+ - FCA variation of permission: Approved (addition of trade finance activities).
+
+2008-2017:
+ - No enforcement actions, fines, censures, or licence revocations in any jurisdiction.
+ - All supervisory reviews rated satisfactory or above.
+
+TOTAL ENFORCEMENT ACTIONS IN COMPANY HISTORY: ZERO
+TOTAL FINES IN COMPANY HISTORY: ZERO
+TOTAL LICENCE REVOCATIONS: ZERO
+
+
+================================================================================
+CONTINUED - DETAILED APPENDIX SECTION 9
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC
+CORPORATE GOVERNANCE FRAMEWORK, OWNERSHIP STRUCTURE, AND BOARD MANUAL
+October 2024 | Version 6.2
+
+================================================================================
+1. CORPORATE STRUCTURE
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC is incorporated in England and Wales.
+Company registration number: 07654321
+FCA Firm Reference Number: 567890
+Listed on London Stock Exchange Main Market since 2018 (Ticker: GTIH)
+Market capitalisation (October 2024): £2.4 billion
+
+Ultimate Beneficial Owners (>3% shareholding per LSE disclosure rules):
+ - BlackRock Inc: 8.7% (passive, index fund)
+ - Vanguard Group: 6.2% (passive, index fund)
+ - Capital Group: 5.1% (active manager)
+ - Fidelity International: 4.8% (active manager)
+ - Wellington Management: 4.3% (active manager)
+ - Norges Bank Investment Management: 3.9% (sovereign wealth fund)
+ - Founder shareholders (locked in until 2026): 3.1%
+ - Free float: 63.9%
+
+Full shareholder register publicly available via Companies House and LSE RNS.
+All significant shareholders verified through annual KYC refresh by Kroll.
+
+
+================================================================================
+2. BOARD COMPOSITION AND BIOGRAPHIES
+================================================================================
+
+Board size: 9 directors
+Independent directors: 6 (67%)
+Female representation: 4 of 9 (44%)
+Average tenure: 4.2 years
+Average age: 56 years
+Nationalities represented: 7
+
+
+Sir Richard Blackwell — Independent Non-Executive Chairman (Independent)
+────────────────────────────────────────────────────────────
+Former Deputy Governor of the Bank of England. Previously Group CEO of Barclays International. Fellow of the Chartered Institute of Bankers. Serves on HM Treasury's Financial Services Trade Advisory Group. Knight Commander of the Order of the British Empire (KBE) for services to financial regulation. PhD in Economics from LSE.
+
+Committee memberships: Audit Committee (Chair), Nomination Committee
+Appointed: July 2018
+Shares held: 28788 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Catherine Zhang — Group CEO (Executive)
+────────────────────────────────────────────────────────────
+25 years in payments and financial infrastructure. Previously COO at Mastercard Europe, VP at JPMorgan Chase Treasury Services. MBA from Wharton Business School. Named 'Top 50 Women in FinTech' by Financial Times (2022, 2023). Fluent in English, Mandarin, and French.
+
+Committee memberships: Executive Committee
+Appointed: July 2022
+Shares held: 1074 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+David Okafor — Group CFO (Executive)
+────────────────────────────────────────────────────────────
+Chartered Accountant (ICAEW). Previously Partner at PwC Financial Services practice, CFO at Worldpay Group. 22 years in financial services audit and finance. CFA charterholder.
+
+Committee memberships: Executive Committee
+Appointed: January 2022
+Shares held: 45074 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q1 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Maria Santos — Group CRO (Executive)
+────────────────────────────────────────────────────────────
+PhD in Quantitative Risk Management, Imperial College London. FRM, PRM certified. 18 years in enterprise risk management. Previously Head of Operational Risk at Deutsche Bank. Published author on systemic risk.
+
+Committee memberships: Risk Committee, Executive Committee
+Appointed: January 2019
+Shares held: 15006 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 100%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dame Eleanor Vance — Senior Independent Director (Independent)
+────────────────────────────────────────────────────────────
+Former Director of NCSC (National Cyber Security Centre). Dame Commander of the Order of the British Empire for services to cybersecurity. Previously CISO at HSBC Holdings. Board member of Darktrace PLC.
+
+Committee memberships: Remuneration Committee, Nomination Committee
+Appointed: July 2022
+Shares held: 38498 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Professor Ahmed Al-Rashid — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Professor of Financial Technology, Oxford University. Board diversity champion. Previously non-executive at the Dubai Financial Services Authority. Author of 'The Future of Payments' (Oxford University Press).
+
+Committee memberships: Nomination Committee
+Appointed: January 2020
+Shares held: 45521 ordinary shares
+External appointments: 3 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Sarah McKinnon — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former CEO of the Irish Payment Services Organisation. Previously Deputy Head of Financial Regulation, Central Bank of Ireland. 30 years in payments regulation and policy.
+
+Committee memberships: Nomination Committee
+Appointed: January 2018
+Shares held: 19685 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q2 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+James Chen — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former Managing Director at Goldman Sachs, Head of Asia-Pacific Technology Division. Currently venture partner at Sequoia Capital. BSc Computer Science, Stanford University.
+
+Committee memberships: Nomination Committee
+Appointed: January 2019
+Shares held: 31634 ordinary shares
+External appointments: 4 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q4 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+Dr. Hans Weber — Independent NED (Independent)
+────────────────────────────────────────────────────────────
+Former President of BaFin (German Federal Financial Supervisory Authority). Professor of Banking Law, University of Frankfurt. Member of the European Systemic Risk Board Scientific Advisory Committee.
+
+Committee memberships: Nomination Committee
+Appointed: January 2023
+Shares held: 20501 ordinary shares
+External appointments: 2 (all disclosed and approved by Nomination Committee)
+Time commitment: 60%
+Last fit-and-proper assessment: Q3 2024 (Kroll Associates)
+Result: No adverse findings
+
+
+================================================================================
+3. BOARD COMMITTEES
+================================================================================
+
+
+Audit Committee
+────────────────────────────────────────
+Chair: Dame Eleanor Vance (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 100%
+
+Key responsibilities:
+
+  • Financial reporting
+  • External audit
+  • Internal audit
+  • Risk management framework
+  • Whistleblowing
+  • Fraud prevention
+  • Tax strategy
+
+Key decisions (2024):
+  • Reviewed annual report
+  • Appointed new external auditor
+
+
+Risk Committee
+────────────────────────────────────────
+Chair: Dr. Hans Weber (Chair)
+Members: 5 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Enterprise risk framework
+  • Risk appetite
+  • Operational risk
+  • Technology risk
+  • Regulatory risk
+  • Credit risk
+  • Market risk
+  • Liquidity risk
+  • Climate risk
+  • Model risk
+
+Key decisions (2024):
+  • Approved updated risk appetite statement
+  • Enhanced cyber risk monitoring
+
+
+Remuneration Committee
+────────────────────────────────────────
+Chair: Sarah McKinnon (Chair)
+Members: 3 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 98%
+
+Key responsibilities:
+
+  • Executive remuneration
+  • Variable pay
+  • Long-term incentives
+  • Malus and clawback
+  • Gender pay gap
+  • Staff engagement
+
+Key decisions (2024):
+  • Approved remuneration policy
+  • Implemented clawback provisions
+
+
+Nomination Committee
+────────────────────────────────────────
+Chair: Sir Richard Blackwell (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Quarterly
+Attendance rate (2024): 99%
+
+Key responsibilities:
+
+  • Board composition
+  • Succession planning
+  • Diversity targets
+  • Skills matrix
+  • NED independence
+  • Board evaluation
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+Financial Crime Committee
+────────────────────────────────────────
+Chair: Professor Ahmed Al-Rashid (Chair)
+Members: 4 independent NEDs
+Meeting frequency: Monthly
+Attendance rate (2024): 96%
+
+Key responsibilities:
+
+  • AML/CFT oversight
+  • Sanctions compliance
+  • Fraud prevention
+  • SAR trends
+  • Regulatory developments
+  • Training effectiveness
+
+Key decisions (2024):
+  • Reviewed board skills matrix
+  • Initiated NED succession plan
+
+
+================================================================================
+6. REGULATORY HISTORY (COMPLETE)
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC has been regulated since 2008 across 12 jurisdictions.
+Below is the complete regulatory interaction history:
+
+2024:
+ - FCA periodic review (Q2): "GlobalTrade demonstrates a strong compliance culture
+   and mature risk management framework. No material findings."
+ - BaFin thematic review on operational resilience (Q1): Satisfactory rating.
+ - MAS inspection (Q3): No adverse findings.
+ - CFTC registration renewal: Approved without conditions.
+
+2023:
+ - FCA S166 review (skilled persons report on transaction monitoring): "The firm
+   maintains effective transaction monitoring controls. Two recommendations for
+   enhancement of ML model documentation were made and accepted."
+ - CBI AML inspection: No material findings. Minor recommendation on EDD
+   documentation for correspondent banking — remediated Q4 2023.
+
+2022:
+ - FCA supervisory visit: Satisfactory. Focus on operational resilience planning.
+ - SWIFT CSCF assessment: Fully compliant.
+ - ISO 27001 re-certification: Zero non-conformities.
+
+2021:
+ - No supervisory reviews or enforcement actions.
+
+2020:
+ - FCA COVID-19 operational resilience review: "Firm demonstrated strong BCP
+   activation and maintained service levels throughout."
+ - BaFin initial authorization: Granted without conditions.
+
+2019:
+ - FCA periodic review: Satisfactory. Focus on innovation governance.
+
+2018:
+ - London Stock Exchange listing: All regulatory approvals obtained.
+ - FCA variation of permission: Approved (addition of trade finance activities).
+
+2008-2017:
+ - No enforcement actions, fines, censures, or licence revocations in any jurisdiction.
+ - All supervisory reviews rated satisfactory or above.
+
+TOTAL ENFORCEMENT ACTIONS IN COMPANY HISTORY: ZERO
+TOTAL FINES IN COMPANY HISTORY: ZERO
+TOTAL LICENCE REVOCATIONS: ZERO

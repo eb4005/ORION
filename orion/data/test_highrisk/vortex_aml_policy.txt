@@ -1,0 +1,48 @@
+VORTEX DIGITAL ASSETS LTD
+AML/CFT POLICY v1.0 (DRAFT)
+Created: September 2024 | Status: Not yet approved by board
+
+1. POLICY STATEMENT
+Vortex acknowledges that AML regulations may apply to its operations and intends
+to develop a compliance framework in due course.
+
+2. GOVERNANCE
+Compliance Officer: Viktor Petrov (CEO) — acting in dual capacity
+No dedicated MLRO appointed.
+No board AML oversight committee established.
+
+3. CUSTOMER DUE DILIGENCE (CDD)
+Standard CDD: Email verification and self-declared identity.
+ - No document verification required for transactions under $5,000
+ - Phone number verification for transactions over $5,000
+ - No automated sanctions screening in place
+ - PEP screening: not currently implemented
+
+Enhanced Due Diligence (EDD): Not yet implemented.
+The company plans to introduce EDD procedures "when resources allow."
+
+4. TRANSACTION MONITORING
+System: Manual review by CEO on weekly basis
+No automated transaction monitoring system.
+Alert volumes: N/A — no formal alert system exists.
+SAR filing: No SARs filed to date. The company states it has not identified
+any suspicious activity, though monitoring is limited.
+
+5. RECORD KEEPING
+Customer records retained on CEO's personal laptop.
+No formal retention policy.
+Backup: Weekly manual backup to external USB drive.
+
+6. TRAINING
+No formal AML training program in place.
+Staff informed of AML obligations verbally during onboarding.
+
+7. WEAKNESSES ACKNOWLEDGED
+The company acknowledges its AML framework is "in early stages" and plans to
+hire a dedicated compliance officer "by mid-2025." The company supports
+privacy coins and anonymized wallets, which it considers a feature for customers.
+
+8. SANCTIONS COMPLIANCE
+No real-time sanctions screening.
+The company relies on third-party exchange partners for sanctions compliance
+on fiat on/off ramps.

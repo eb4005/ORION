@@ -1,0 +1,58 @@
+VORTEX DIGITAL ASSETS LTD
+CORPORATE GOVERNANCE AND OWNERSHIP STRUCTURE
+October 2024
+
+1. CORPORATE STRUCTURE
+Vortex Digital Assets Ltd is incorporated in the British Virgin Islands.
+Company registration number: BVI-2022-88291
+
+Ultimate Beneficial Owners (>10% shareholding):
+ - CryptoVentures Holdings Ltd (registered Seychelles): 55% — UBO unknown, nominee directors
+ - Viktor Petrov (Russian national, resident Dubai): 25% — CEO and sole director
+ - Undisclosed investors via convertible notes: 20%
+
+NOTE: CryptoVentures Holdings Ltd has declined to provide full LP/UBO information,
+citing "privacy concerns." The company has stated that full disclosure will be made
+"at an appropriate time following authorization."
+
+2. BOARD COMPOSITION
+ - Viktor Petrov — Sole Director, CEO, and Compliance Officer
+ - No independent directors
+ - No non-executive directors
+ - No board committees (audit, risk, remuneration)
+
+Board meetings: "As needed" — no scheduled meetings.
+No board meeting minutes have been maintained.
+
+3. FIT AND PROPER
+Viktor Petrov has provided a self-declaration of fitness and propriety.
+No independent background check has been conducted.
+Mr. Petrov was previously involved with QuickCoin Exchange, which was shut down
+by regulators in 2021 for operating without authorization and failure to maintain
+adequate AML controls. Mr. Petrov states his role was "advisory only."
+
+4. CONFLICTS OF INTEREST
+No conflicts of interest register maintained.
+Viktor Petrov holds directorships in 7 other companies, including three in
+jurisdictions classified as non-cooperative by FATF.
+No conflict management procedures in place.
+
+5. REMUNERATION
+No formal remuneration policy.
+Viktor Petrov's compensation is set by himself.
+No variable pay deferral or clawback provisions.
+
+6. REGULATORY HISTORY
+QuickCoin Exchange (related party — Viktor Petrov advisory role):
+ - Shut down by Malta Financial Services Authority (2021)
+ - Fined €250,000 for operating without authorization
+ - Fined €150,000 for AML deficiencies
+ - Customer fund shortfall of €1.2M identified during wind-down
+
+Vortex itself has no direct regulatory history as it has not previously been authorized.
+
+7. OUTSOURCING
+No formal outsourcing arrangements documented.
+Technology development outsourced to freelance developers (Upwork/Fiverr).
+No written contracts for critical service providers.
+No business continuity plans.

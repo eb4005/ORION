@@ -1,0 +1,131 @@
+{
+  "assessment_id": "e71b71b3-49e0-4fdc-891d-e127618c1cd3",
+  "submission_id": "ORION-2024-01567",
+  "applicant_name": "ArcFinance Solutions GmbH",
+  "assessed_at": "2026-06-05T09:55:22.267711+00:00",
+  "pipeline_version": "1.0.0",
+  "dimension_ratings": [
+    {
+      "dimension": "financial_stability",
+      "score": 8.0,
+      "confidence": 0.2,
+      "rationale": "The applicant's revenue and employee count suggest a certain level of financial stability, but the lack of information on capital adequacy and key risks is concerning. Without explicit details on financial health, it's challenging to assess stability accurately.",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "aml_cft_compliance",
+      "score": 9.0,
+      "confidence": 0.1,
+      "rationale": "There is no information provided on AML/CFT controls, which raises significant concerns about the applicant's ability to comply with relevant regulations. The absence of this critical information indicates a high risk.",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "governance_integrity",
+      "score": 8.0,
+      "confidence": 0.1,
+      "rationale": "The lack of information on governance structure and beneficial owners makes it difficult to assess the integrity of the applicant's governance. This gap in information suggests potential risks.",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "operational_resilience",
+      "score": 7.0,
+      "confidence": 0.2,
+      "rationale": "While the applicant holds an ISO 27001 certification, which indicates some level of operational resilience, the absence of detailed information on IT security measures and other operational aspects raises concerns.",
+      "evidence_refs": [
+        "ISO 27001 Certified (since 2022)"
+      ]
+    },
+    {
+      "dimension": "regulatory_track_record",
+      "score": 4.0,
+      "confidence": 0.5,
+      "rationale": "The applicant has a BaFin Payment Institution License since 2020, which suggests a relatively good regulatory track record. However, the lack of information on prior regulatory actions or any disciplinary measures is noted.",
+      "evidence_refs": [
+        "BaFin Payment Institution License (since 2020)"
+      ]
+    },
+    {
+      "dimension": "data_privacy",
+      "score": 8.0,
+      "confidence": 0.1,
+      "rationale": "There is no information provided on data handling practices, which raises concerns about the applicant's ability to protect customer data and comply with data privacy regulations.",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "market_conduct",
+      "score": 6.0,
+      "confidence": 0.2,
+      "rationale": "While the applicant's activities suggest engagement with customers, the lack of information on customer complaint processes and market conduct practices introduces some uncertainty about their market conduct.",
+      "evidence_refs": []
+    }
+  ],
+  "composite_score": 7.6,
+  "composite_method": "weighted_mean",
+  "recommended_authorization": "PROVISIONAL",
+  "authorization_rationale": "Blocking clarifications required before full assessment: Can you provide detailed information on your capital adequacy and key financial ...; What AML/CFT controls do you have in place, and how do you ensure compliance wit...; Can you describe your governance structure and provide information on your benef...",
+  "clarification_questions": [
+    {
+      "question_id": "8b977741",
+      "dimension": "financial_stability",
+      "question": "Can you provide detailed information on your capital adequacy and key financial risks?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "558c6ae1",
+      "dimension": "aml_cft_compliance",
+      "question": "What AML/CFT controls do you have in place, and how do you ensure compliance with relevant regulations?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "cba2106a",
+      "dimension": "governance_integrity",
+      "question": "Can you describe your governance structure and provide information on your beneficial owners?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "a1d66e02",
+      "dimension": "data_privacy",
+      "question": "What data handling practices do you have in place to ensure compliance with data privacy regulations?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "06c8220b",
+      "dimension": "operational_resilience",
+      "question": "Can you provide more details on your IT security measures and operational resilience practices?",
+      "priority": "MEDIUM",
+      "blocking": false
+    }
+  ],
+  "blocking_questions_count": 4,
+  "extracted_facts": {
+    "capital_adequacy_notes": null,
+    "aml_controls_described": null,
+    "governance_structure": null,
+    "beneficial_owners": null,
+    "it_security_measures": null,
+    "prior_regulatory_actions": null,
+    "data_handling_practices": null,
+    "customer_complaint_process": null,
+    "key_risks_self_declared": null,
+    "missing_information": [
+      "EXTRACTION FAILED \u2014 manual review required"
+    ],
+    "raw_llm_response": "1 validation error for ExtractedFacts\nmissing_information\n  Input should be a valid list [type=list_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.10/v/list_type"
+  },
+  "input_hash": "1d8f9660e79d7564a48af85257f17db2786d2fed31ac6aa711b0e0c6d6c40ec8",
+  "documents_processed": [
+    "DOC-001",
+    "DOC-002",
+    "DOC-003"
+  ],
+  "llm_calls_made": 2,
+  "warnings": [],
+  "reviewer_id": null,
+  "reviewer_override_level": null,
+  "reviewer_notes": null,
+  "reviewed_at": null
+}

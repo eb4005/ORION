@@ -1,0 +1,45 @@
+services:
+  # ──────────────────────────────────────────────
+  # Run ALL:        docker compose up --build
+  # Run ONE:        docker compose run --rm novapay
+  # ──────────────────────────────────────────────
+
+  novapay:
+    build: .
+    env_file: .env
+    volumes:
+      - ./data:/data
+      - ./output:/output
+    command: ["run", "--submission", "/data/sample_submission/submission.json", "--storage-path", "/data", "--output", "/output"]
+
+  vortex:
+    build: .
+    env_file: .env
+    volumes:
+      - ./data:/data
+      - ./output:/output
+    command: ["run", "--submission", "/data/test_highrisk/submission.json", "--storage-path", "/data", "--output", "/output"]
+
+  sterling:
+    build: .
+    env_file: .env
+    volumes:
+      - ./data:/data
+      - ./output:/output
+    command: ["run", "--submission", "/data/test_lowrisk/submission.json", "--storage-path", "/data", "--output", "/output"]
+
+  arcfinance:
+    build: .
+    env_file: .env
+    volumes:
+      - ./data:/data
+      - ./output:/output
+    command: ["run", "--submission", "/data/test_multiformat/submission.json", "--storage-path", "/data", "--output", "/output"]
+
+  globaltrade:
+    build: .
+    env_file: .env
+    volumes:
+      - ./data:/data
+      - ./output:/output
+    command: ["run", "--submission", "/data/test_longdoc/submission.json", "--storage-path", "/data", "--output", "/output"]

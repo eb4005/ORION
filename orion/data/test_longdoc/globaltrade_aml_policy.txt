@@ -1,0 +1,2820 @@
+GlobalTrade Infrastructure Holdings PLC
+GROUP AML/CFT POLICY AND PROCEDURES MANUAL
+Version 12.4 | Approved by Board: September 2024
+Classification: CONFIDENTIAL
+Next Review Date: March 2025
+
+================================================================================
+TABLE OF CONTENTS
+================================================================================
+
+1. Policy Statement and Scope
+2. Legal and Regulatory Framework
+3. Governance and Organizational Structure
+4. Risk Assessment Methodology
+5. Customer Due Diligence (CDD)
+6. Enhanced Due Diligence (EDD)
+7. Transaction Monitoring
+8. Suspicious Activity Reporting
+9. Sanctions Compliance
+10. Record Keeping
+11. Training and Awareness
+12. Independent Testing
+13. Correspondent Banking
+14. New Products and Services
+15. Whistleblowing
+Appendix A: Country Risk Classifications
+Appendix B: Red Flag Indicators
+Appendix C: SAR Filing Procedures
+
+
+================================================================================
+2. LEGAL AND REGULATORY FRAMEWORK
+================================================================================
+
+GlobalTrade operates across 12 regulated jurisdictions and is subject to the
+following AML/CFT legislation and regulatory guidance:
+
+
+2.1 United Kingdom
+Applicable legislation: Money Laundering Regulations 2017 (as amended), Proceeds of Crime Act 2002, Terrorism Act 2000, FCA Handbook SYSC 6.3
+
+Supervisory authority: FCA
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 2 business days of determination
+Record retention: Minimum 10 years from end of business relationship
+Last supervisory review: Q1 2023
+Findings: No material findings
+
+
+2.2 European Union
+Applicable legislation: AMLD6 (Directive 2024/1640), EU Regulation 2023/1113 (Travel Rule), EU Sanctions Regulations
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 3 business days of determination
+Record retention: Minimum 9 years from end of business relationship
+Last supervisory review: Q1 2024
+Findings: No material findings
+
+
+2.3 United States
+Applicable legislation: Bank Secrecy Act, USA PATRIOT Act, FinCEN regulations, OFAC compliance
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 3 business days of determination
+Record retention: Minimum 9 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: Minor documentation recommendation — remediated
+
+
+2.4 Singapore
+Applicable legislation: Corruption, Drug Trafficking and Other Serious Crimes Act, MAS Notice 626
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 2 business days of determination
+Record retention: Minimum 10 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: No material findings
+
+
+2.5 Hong Kong
+Applicable legislation: Anti-Money Laundering and Counter-Terrorist Financing Ordinance, HKMA guidelines
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 1 business days of determination
+Record retention: Minimum 5 years from end of business relationship
+Last supervisory review: Q1 2023
+Findings: No material findings
+
+
+2.6 UAE
+Applicable legislation: Federal Decree-Law No. 20 of 2018, CBUAE Guidance
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 5 business days of determination
+Record retention: Minimum 9 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: No material findings
+
+
+2.7 Germany
+Applicable legislation: Geldwäschegesetz (GwG), BaFin interpretive guidance
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 2 business days of determination
+Record retention: Minimum 7 years from end of business relationship
+Last supervisory review: Q4 2023
+Findings: No material findings
+
+
+2.8 France
+Applicable legislation: Code monétaire et financier, ACPR guidelines, TRACFIN procedures
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 3 business days of determination
+Record retention: Minimum 7 years from end of business relationship
+Last supervisory review: Q4 2024
+Findings: Minor documentation recommendation — remediated
+
+
+2.9 Ireland
+Applicable legislation: Criminal Justice (Money Laundering and Terrorist Financing) Act 2010 (as amended)
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 1 business days of determination
+Record retention: Minimum 9 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: No material findings
+
+
+2.10 Switzerland
+Applicable legislation: Anti-Money Laundering Act (AMLA), FINMA circulars
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 1 business days of determination
+Record retention: Minimum 10 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: No material findings
+
+
+================================================================================
+4. RISK ASSESSMENT METHODOLOGY
+================================================================================
+
+GlobalTrade employs a comprehensive, multi-factor risk assessment methodology
+that evaluates each customer relationship across 12 risk dimensions:
+
+
+4.1 Country/geographic risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.05
+Assessment frequency: Continuous
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.2 Customer risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.14
+Assessment frequency: Continuous
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.3 Product/service risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.11
+Assessment frequency: Continuous
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.4 Delivery channel risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.05
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.5 Transaction risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.13
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.6 Industry/sector risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.15
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.7 Beneficial ownership complexity
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.06
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.8 PEP association
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.09
+Assessment frequency: At onboarding and trigger events
+Data sources: World-Check, Dow Jones
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.9 Adverse media
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.14
+Assessment frequency: At onboarding and trigger events
+Data sources: World-Check, Dow Jones
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.10 Source of wealth clarity
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.15
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.11 Purpose of relationship
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.10
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.12 Expected transaction patterns
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.07
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+
+================================================================================
+5. CUSTOMER DUE DILIGENCE (CDD)
+================================================================================
+
+5.1 Standard CDD Requirements
+All customers must undergo standard CDD at onboarding. The following verification
+steps are mandatory:
+
+5.1.1 Individual Customers (Natural Persons)
+ a) Identity Verification
+    - Government-issued photo ID (passport, national ID card, driving licence)
+    - ID must be current (not expired)
+    - Verification method: Electronic (Onfido) or certified copy
+    - Liveness check required for remote onboarding
+    - Biometric matching threshold: 95% confidence minimum
+
+ b) Address Verification
+    - Utility bill, bank statement, or government correspondence (< 3 months old)
+    - Digital address verification accepted (Experian, Equifax)
+
+ c) Sanctions and PEP Screening
+    - Real-time screening against consolidated list:
+      UN Security Council, OFAC SDN, EU Consolidated, HMT, DFAT, SECO
+    - PEP screening: Dow Jones Risk & Compliance (primary), Refinitiv World-Check (secondary)
+    - Adverse media screening: Factiva, LexisNexis
+    - Screening at: onboarding, daily batch, trigger events, annual review
+
+ d) Source of Funds (for transactions > $10,000)
+    - Self-declaration with supporting documentation
+    - Acceptable evidence: employment contract, tax return, sale proceeds, inheritance
+
+5.1.2 Corporate Customers (Legal Entities)
+ a) Entity Verification
+    - Certificate of incorporation / registration
+    - Articles of association / memorandum
+    - Register of directors and shareholders
+    - Good standing certificate (if applicable)
+    - LEI (Legal Entity Identifier) — mandatory for entities with > $1M annual volume
+
+ b) Beneficial Ownership Identification
+    - All UBOs with ≥ 10% ownership must be identified and verified
+    - Complex structures: full ownership chain diagram required
+    - Nominee arrangements: must identify and verify underlying beneficial owner
+    - Bearer shares: not accepted — must be immobilised or converted
+    - Trusts: settlor, trustee, beneficiaries, and protector must be identified
+
+ c) Corporate Resolution
+    - Board resolution or equivalent authorizing the business relationship
+    - Signatory list with specimen signatures
+    - Power of attorney (if applicable)
+
+
+================================================================================
+7. TRANSACTION MONITORING
+================================================================================
+
+7.1 System Overview
+Primary system: NICE Actimize X-Sight (enterprise license)
+Secondary system: SAS Anti-Money Laundering (validation)
+Model validation: Annual independent review by Deloitte
+
+7.2 Monitoring Rules (Selection — 847 rules total)
+
+Rule Category: Structuring Detection
+
+
+Rule Category: Structuring Detection
+  Rule STR-001: Multiple transactions just below reporting threshold within 24 hours
+    Threshold: Static: 8 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 41.7%
+
+  Rule STR-002: Round-number transactions in rapid succession
+    Threshold: Static: 3 events
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 57.8%
+
+  Rule STR-003: Splitting of single large transaction into multiple smaller ones
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 59.9%
+
+  Rule STR-004: Use of multiple accounts to aggregate below threshold
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 52.7%
+
+
+Rule Category: Velocity Alerts
+  Rule VEL-001: Transaction count exceeds 3x historical average in 24-hour period
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 24.6%
+
+  Rule VEL-002: Transaction volume exceeds 5x historical average in 7-day period
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 35.7%
+
+  Rule VEL-003: New payee activity spike (>10 new payees in 30 days)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 51.2%
+
+  Rule VEL-004: Cross-border transaction frequency exceeds profile baseline
+    Threshold: Static: 15 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 70.0%
+
+
+Rule Category: Geographic Risk
+  Rule GEO-001: Transactions to/from FATF grey/black list countries
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: Yes — to MLRO after 48 hours
+    False positive rate (2024): 52.8%
+
+  Rule GEO-002: Transactions to/from countries with US sanctions programs
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 38.4%
+
+  Rule GEO-003: Unusual geographic patterns (e.g., payments to countries with no business nexus)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 41.7%
+
+  Rule GEO-004: Transit through high-risk jurisdictions without apparent purpose
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 42.2%
+
+
+Rule Category: Behavioral Analytics
+  Rule BEH-001: Sudden change in transaction patterns after dormancy period
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 68.0%
+
+  Rule BEH-002: Transactions inconsistent with customer's stated business profile
+    Threshold: Static: 12 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 41.4%
+
+  Rule BEH-003: High-value transactions by recently onboarded customers
+    Threshold: Static: 4 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 32.3%
+
+  Rule BEH-004: Rapid movement of funds through account (pass-through activity)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 45.4%
+
+
+Rule Category: Network Analysis
+  Rule NET-001: Common counterparties across unrelated customer accounts
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 59.5%
+
+  Rule NET-002: Circular payment patterns (A→B→C→A)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 41.4%
+
+  Rule NET-003: Payments to/from shell company indicators
+    Threshold: Static: 18 events
+    Alert priority: Medium
+    Auto-escalation: Yes — to MLRO after 48 hours
+    False positive rate (2024): 46.6%
+
+  Rule NET-004: Connections to known suspicious entities (2nd/3rd degree)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: Yes — to MLRO after 48 hours
+    False positive rate (2024): 34.0%
+
+
+Rule Category: Trade Finance Specific
+  Rule TRA-001: Over/under invoicing relative to commodity benchmark prices
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 30.8%
+
+  Rule TRA-002: Duplicate invoicing across multiple trade finance facilities
+    Threshold: Static: 12 events
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 19.9%
+
+  Rule TRA-003: Goods description inconsistent with Harmonized System codes
+    Threshold: Static: 11 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 70.4%
+
+  Rule TRA-004: Shipment routing through sanctioned or high-risk ports
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 52.1%
+
+  Rule TRA-005: Letters of credit with unusual amendments or extensions
+    Threshold: Static: 4 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 47.0%
+
+  Rule TRA-006: Multiple parties in same trade finance chain with common beneficial ownership
+    Threshold: Static: 5 events
+    Alert priority: High
+    Auto-escalation: Yes — to MLRO after 48 hours
+    False positive rate (2024): 64.1%
+
+
+7.3 Alert Statistics (2024 YTD — Q1-Q3)
+
+Month-by-month alert volumes:
+
+  January 2024:
+    Alerts generated: 4306
+    Alerts closed (false positive): 2635
+    Alerts escalated to investigation: 341
+    SARs filed: 50
+    Average alert-to-disposition time: 5.3 hours
+
+  February 2024:
+    Alerts generated: 3136
+    Alerts closed (false positive): 2439
+    Alerts escalated to investigation: 367
+    SARs filed: 39
+    Average alert-to-disposition time: 5.4 hours
+
+  March 2024:
+    Alerts generated: 4393
+    Alerts closed (false positive): 3209
+    Alerts escalated to investigation: 324
+    SARs filed: 36
+    Average alert-to-disposition time: 4.3 hours
+
+  April 2024:
+    Alerts generated: 3712
+    Alerts closed (false positive): 2681
+    Alerts escalated to investigation: 556
+    SARs filed: 67
+    Average alert-to-disposition time: 3.8 hours
+
+  May 2024:
+    Alerts generated: 3689
+    Alerts closed (false positive): 2670
+    Alerts escalated to investigation: 401
+    SARs filed: 37
+    Average alert-to-disposition time: 2.8 hours
+
+  June 2024:
+    Alerts generated: 3536
+    Alerts closed (false positive): 2332
+    Alerts escalated to investigation: 354
+    SARs filed: 30
+    Average alert-to-disposition time: 7.2 hours
+
+  July 2024:
+    Alerts generated: 4218
+    Alerts closed (false positive): 3097
+    Alerts escalated to investigation: 267
+    SARs filed: 54
+    Average alert-to-disposition time: 2.9 hours
+
+  August 2024:
+    Alerts generated: 3864
+    Alerts closed (false positive): 2482
+    Alerts escalated to investigation: 261
+    SARs filed: 46
+    Average alert-to-disposition time: 4.3 hours
+
+  September 2024:
+    Alerts generated: 2081
+    Alerts closed (false positive): 1259
+    Alerts escalated to investigation: 259
+    SARs filed: 32
+    Average alert-to-disposition time: 3.4 hours
+
+
+================================================================================
+APPENDIX A: COUNTRY RISK CLASSIFICATIONS
+================================================================================
+
+GlobalTrade classifies all countries into four risk tiers based on a composite
+score incorporating FATF evaluations, Transparency International CPI, Basel AML
+Index, and internal intelligence.
+
+
+Tier: Low Risk
+  United Kingdom: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Germany: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  France: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Netherlands: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Sweden: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Norway: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Denmark: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Finland: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Canada: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Australia: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  New Zealand: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Japan: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Singapore: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Switzerland: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Austria: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Belgium: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Ireland: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Luxembourg: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  United States: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Portugal: CDD level = Standard, Review frequency = Annual, Senior approval = No
+
+Tier: Medium Risk
+  Italy: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Spain: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Greece: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Poland: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Czech Republic: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Hungary: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Romania: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Brazil: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Mexico: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  India: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  South Korea: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Taiwan: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Thailand: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Malaysia: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Chile: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Colombia: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  South Africa: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Kenya: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Morocco: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Turkey: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+
+Tier: High Risk
+  Nigeria: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Pakistan: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Bangladesh: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Philippines: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Vietnam: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Indonesia: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Egypt: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Algeria: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Ukraine: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Russia: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  China: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  UAE: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Saudi Arabia: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Qatar: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Kuwait: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Bahrain: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+
+Tier: Prohibited
+  North Korea: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Iran: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Syria: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Cuba: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Crimea region: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Donetsk region: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Luhansk region: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Myanmar (military entities): CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+
+================================================================================
+APPENDIX B: RED FLAG INDICATORS
+================================================================================
+
+The following red flag indicators must be considered during customer onboarding,
+ongoing monitoring, and transaction analysis. Staff must escalate any identified
+red flags to the Compliance team within 24 hours.
+
+  RF-001: Customer reluctant to provide required identification documents
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-002: Discrepancies between information provided and publicly available data
+    Category: Customer Behaviour
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-003: Customer has no apparent business reason for using the company's services
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-004: Unusual complexity in ownership structure with no clear business rationale
+    Category: Customer Behaviour
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-005: Customer attempts to conduct transactions just below reporting thresholds
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-006: Frequent changes to account details or beneficial ownership information
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-007: Transactions inconsistent with customer's stated business or personal profile
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Immediate escalation to MLRO
+
+  RF-008: Customer shows unusual knowledge of reporting thresholds or compliance procedures
+    Category: Customer Behaviour
+    Risk level: High
+    Required action: Immediate escalation to MLRO
+
+  RF-009: Use of nominees, shell companies, or trusts with no apparent legitimate purpose
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-010: Customer or beneficial owner is from or has connections to high-risk jurisdictions
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Immediate escalation to MLRO
+
+  RF-011: Large cash transactions or requests to structure transactions in unusual ways
+    Category: Transaction Pattern
+    Risk level: High
+    Required action: Immediate escalation to MLRO
+
+  RF-012: Customer declines to provide source of funds/wealth information when requested
+    Category: Transaction Pattern
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-013: Rapid movement of funds through the account with no apparent business purpose
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-014: Transactions with counterparties in sanctioned or high-risk countries
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-015: Customer's transaction patterns suddenly change without explanation
+    Category: Transaction Pattern
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-016: Multiple accounts opened in quick succession with similar characteristics
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Immediate escalation to MLRO
+
+  RF-017: Customer uses intermediaries or power of attorney unnecessarily
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-018: Trade finance documents contain inconsistencies or appear fabricated
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-019: Customer associated with adverse media or negative news reports
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-020: Customer previously rejected or exited by other financial institutions
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-021: Unusual interest in the company's compliance and monitoring procedures
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-022: Transactions involving cryptocurrency with privacy-enhancing features
+    Category: Structural Concern
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-023: Customer attempts to rush the onboarding process or bypass normal checks
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-024: Bearer shares or instruments identified in ownership structure
+    Category: Structural Concern
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-025: Customer or UBO is a PEP with no enhanced due diligence justification
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Immediate escalation to MLRO
+
+
+================================================================================
+CONTINUED - DETAILED APPENDIX SECTION 2
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC
+GROUP AML/CFT POLICY AND PROCEDURES MANUAL
+Version 12.4 | Approved by Board: September 2024
+Classification: CONFIDENTIAL
+Next Review Date: March 2025
+
+================================================================================
+TABLE OF CONTENTS
+================================================================================
+
+1. Policy Statement and Scope
+2. Legal and Regulatory Framework
+3. Governance and Organizational Structure
+4. Risk Assessment Methodology
+5. Customer Due Diligence (CDD)
+6. Enhanced Due Diligence (EDD)
+7. Transaction Monitoring
+8. Suspicious Activity Reporting
+9. Sanctions Compliance
+10. Record Keeping
+11. Training and Awareness
+12. Independent Testing
+13. Correspondent Banking
+14. New Products and Services
+15. Whistleblowing
+Appendix A: Country Risk Classifications
+Appendix B: Red Flag Indicators
+Appendix C: SAR Filing Procedures
+
+
+================================================================================
+2. LEGAL AND REGULATORY FRAMEWORK
+================================================================================
+
+GlobalTrade operates across 12 regulated jurisdictions and is subject to the
+following AML/CFT legislation and regulatory guidance:
+
+
+2.1 United Kingdom
+Applicable legislation: Money Laundering Regulations 2017 (as amended), Proceeds of Crime Act 2002, Terrorism Act 2000, FCA Handbook SYSC 6.3
+
+Supervisory authority: FCA
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 2 business days of determination
+Record retention: Minimum 10 years from end of business relationship
+Last supervisory review: Q1 2023
+Findings: No material findings
+
+
+2.2 European Union
+Applicable legislation: AMLD6 (Directive 2024/1640), EU Regulation 2023/1113 (Travel Rule), EU Sanctions Regulations
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 3 business days of determination
+Record retention: Minimum 9 years from end of business relationship
+Last supervisory review: Q1 2024
+Findings: No material findings
+
+
+2.3 United States
+Applicable legislation: Bank Secrecy Act, USA PATRIOT Act, FinCEN regulations, OFAC compliance
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 3 business days of determination
+Record retention: Minimum 9 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: Minor documentation recommendation — remediated
+
+
+2.4 Singapore
+Applicable legislation: Corruption, Drug Trafficking and Other Serious Crimes Act, MAS Notice 626
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 2 business days of determination
+Record retention: Minimum 10 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: No material findings
+
+
+2.5 Hong Kong
+Applicable legislation: Anti-Money Laundering and Counter-Terrorist Financing Ordinance, HKMA guidelines
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 1 business days of determination
+Record retention: Minimum 5 years from end of business relationship
+Last supervisory review: Q1 2023
+Findings: No material findings
+
+
+2.6 UAE
+Applicable legislation: Federal Decree-Law No. 20 of 2018, CBUAE Guidance
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 5 business days of determination
+Record retention: Minimum 9 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: No material findings
+
+
+2.7 Germany
+Applicable legislation: Geldwäschegesetz (GwG), BaFin interpretive guidance
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 2 business days of determination
+Record retention: Minimum 7 years from end of business relationship
+Last supervisory review: Q4 2023
+Findings: No material findings
+
+
+2.8 France
+Applicable legislation: Code monétaire et financier, ACPR guidelines, TRACFIN procedures
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 3 business days of determination
+Record retention: Minimum 7 years from end of business relationship
+Last supervisory review: Q4 2024
+Findings: Minor documentation recommendation — remediated
+
+
+2.9 Ireland
+Applicable legislation: Criminal Justice (Money Laundering and Terrorist Financing) Act 2010 (as amended)
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 1 business days of determination
+Record retention: Minimum 9 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: No material findings
+
+
+2.10 Switzerland
+Applicable legislation: Anti-Money Laundering Act (AMLA), FINMA circulars
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 1 business days of determination
+Record retention: Minimum 10 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: No material findings
+
+
+================================================================================
+4. RISK ASSESSMENT METHODOLOGY
+================================================================================
+
+GlobalTrade employs a comprehensive, multi-factor risk assessment methodology
+that evaluates each customer relationship across 12 risk dimensions:
+
+
+4.1 Country/geographic risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.05
+Assessment frequency: Continuous
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.2 Customer risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.14
+Assessment frequency: Continuous
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.3 Product/service risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.11
+Assessment frequency: Continuous
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.4 Delivery channel risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.05
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.5 Transaction risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.13
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.6 Industry/sector risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.15
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.7 Beneficial ownership complexity
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.06
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.8 PEP association
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.09
+Assessment frequency: At onboarding and trigger events
+Data sources: World-Check, Dow Jones
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.9 Adverse media
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.14
+Assessment frequency: At onboarding and trigger events
+Data sources: World-Check, Dow Jones
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.10 Source of wealth clarity
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.15
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.11 Purpose of relationship
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.10
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.12 Expected transaction patterns
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.07
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+
+================================================================================
+5. CUSTOMER DUE DILIGENCE (CDD)
+================================================================================
+
+5.1 Standard CDD Requirements
+All customers must undergo standard CDD at onboarding. The following verification
+steps are mandatory:
+
+5.1.1 Individual Customers (Natural Persons)
+ a) Identity Verification
+    - Government-issued photo ID (passport, national ID card, driving licence)
+    - ID must be current (not expired)
+    - Verification method: Electronic (Onfido) or certified copy
+    - Liveness check required for remote onboarding
+    - Biometric matching threshold: 95% confidence minimum
+
+ b) Address Verification
+    - Utility bill, bank statement, or government correspondence (< 3 months old)
+    - Digital address verification accepted (Experian, Equifax)
+
+ c) Sanctions and PEP Screening
+    - Real-time screening against consolidated list:
+      UN Security Council, OFAC SDN, EU Consolidated, HMT, DFAT, SECO
+    - PEP screening: Dow Jones Risk & Compliance (primary), Refinitiv World-Check (secondary)
+    - Adverse media screening: Factiva, LexisNexis
+    - Screening at: onboarding, daily batch, trigger events, annual review
+
+ d) Source of Funds (for transactions > $10,000)
+    - Self-declaration with supporting documentation
+    - Acceptable evidence: employment contract, tax return, sale proceeds, inheritance
+
+5.1.2 Corporate Customers (Legal Entities)
+ a) Entity Verification
+    - Certificate of incorporation / registration
+    - Articles of association / memorandum
+    - Register of directors and shareholders
+    - Good standing certificate (if applicable)
+    - LEI (Legal Entity Identifier) — mandatory for entities with > $1M annual volume
+
+ b) Beneficial Ownership Identification
+    - All UBOs with ≥ 10% ownership must be identified and verified
+    - Complex structures: full ownership chain diagram required
+    - Nominee arrangements: must identify and verify underlying beneficial owner
+    - Bearer shares: not accepted — must be immobilised or converted
+    - Trusts: settlor, trustee, beneficiaries, and protector must be identified
+
+ c) Corporate Resolution
+    - Board resolution or equivalent authorizing the business relationship
+    - Signatory list with specimen signatures
+    - Power of attorney (if applicable)
+
+
+================================================================================
+7. TRANSACTION MONITORING
+================================================================================
+
+7.1 System Overview
+Primary system: NICE Actimize X-Sight (enterprise license)
+Secondary system: SAS Anti-Money Laundering (validation)
+Model validation: Annual independent review by Deloitte
+
+7.2 Monitoring Rules (Selection — 847 rules total)
+
+Rule Category: Structuring Detection
+
+
+Rule Category: Structuring Detection
+  Rule STR-001: Multiple transactions just below reporting threshold within 24 hours
+    Threshold: Static: 8 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 41.7%
+
+  Rule STR-002: Round-number transactions in rapid succession
+    Threshold: Static: 3 events
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 57.8%
+
+  Rule STR-003: Splitting of single large transaction into multiple smaller ones
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 59.9%
+
+  Rule STR-004: Use of multiple accounts to aggregate below threshold
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 52.7%
+
+
+Rule Category: Velocity Alerts
+  Rule VEL-001: Transaction count exceeds 3x historical average in 24-hour period
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 24.6%
+
+  Rule VEL-002: Transaction volume exceeds 5x historical average in 7-day period
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 35.7%
+
+  Rule VEL-003: New payee activity spike (>10 new payees in 30 days)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 51.2%
+
+  Rule VEL-004: Cross-border transaction frequency exceeds profile baseline
+    Threshold: Static: 15 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 70.0%
+
+
+Rule Category: Geographic Risk
+  Rule GEO-001: Transactions to/from FATF grey/black list countries
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: Yes — to MLRO after 48 hours
+    False positive rate (2024): 52.8%
+
+  Rule GEO-002: Transactions to/from countries with US sanctions programs
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 38.4%
+
+  Rule GEO-003: Unusual geographic patterns (e.g., payments to countries with no business nexus)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 41.7%
+
+  Rule GEO-004: Transit through high-risk jurisdictions without apparent purpose
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 42.2%
+
+
+Rule Category: Behavioral Analytics
+  Rule BEH-001: Sudden change in transaction patterns after dormancy period
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 68.0%
+
+  Rule BEH-002: Transactions inconsistent with customer's stated business profile
+    Threshold: Static: 12 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 41.4%
+
+  Rule BEH-003: High-value transactions by recently onboarded customers
+    Threshold: Static: 4 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 32.3%
+
+  Rule BEH-004: Rapid movement of funds through account (pass-through activity)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 45.4%
+
+
+Rule Category: Network Analysis
+  Rule NET-001: Common counterparties across unrelated customer accounts
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 59.5%
+
+  Rule NET-002: Circular payment patterns (A→B→C→A)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 41.4%
+
+  Rule NET-003: Payments to/from shell company indicators
+    Threshold: Static: 18 events
+    Alert priority: Medium
+    Auto-escalation: Yes — to MLRO after 48 hours
+    False positive rate (2024): 46.6%
+
+  Rule NET-004: Connections to known suspicious entities (2nd/3rd degree)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: Yes — to MLRO after 48 hours
+    False positive rate (2024): 34.0%
+
+
+Rule Category: Trade Finance Specific
+  Rule TRA-001: Over/under invoicing relative to commodity benchmark prices
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 30.8%
+
+  Rule TRA-002: Duplicate invoicing across multiple trade finance facilities
+    Threshold: Static: 12 events
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 19.9%
+
+  Rule TRA-003: Goods description inconsistent with Harmonized System codes
+    Threshold: Static: 11 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 70.4%
+
+  Rule TRA-004: Shipment routing through sanctioned or high-risk ports
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 52.1%
+
+  Rule TRA-005: Letters of credit with unusual amendments or extensions
+    Threshold: Static: 4 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 47.0%
+
+  Rule TRA-006: Multiple parties in same trade finance chain with common beneficial ownership
+    Threshold: Static: 5 events
+    Alert priority: High
+    Auto-escalation: Yes — to MLRO after 48 hours
+    False positive rate (2024): 64.1%
+
+
+7.3 Alert Statistics (2024 YTD — Q1-Q3)
+
+Month-by-month alert volumes:
+
+  January 2024:
+    Alerts generated: 4306
+    Alerts closed (false positive): 2635
+    Alerts escalated to investigation: 341
+    SARs filed: 50
+    Average alert-to-disposition time: 5.3 hours
+
+  February 2024:
+    Alerts generated: 3136
+    Alerts closed (false positive): 2439
+    Alerts escalated to investigation: 367
+    SARs filed: 39
+    Average alert-to-disposition time: 5.4 hours
+
+  March 2024:
+    Alerts generated: 4393
+    Alerts closed (false positive): 3209
+    Alerts escalated to investigation: 324
+    SARs filed: 36
+    Average alert-to-disposition time: 4.3 hours
+
+  April 2024:
+    Alerts generated: 3712
+    Alerts closed (false positive): 2681
+    Alerts escalated to investigation: 556
+    SARs filed: 67
+    Average alert-to-disposition time: 3.8 hours
+
+  May 2024:
+    Alerts generated: 3689
+    Alerts closed (false positive): 2670
+    Alerts escalated to investigation: 401
+    SARs filed: 37
+    Average alert-to-disposition time: 2.8 hours
+
+  June 2024:
+    Alerts generated: 3536
+    Alerts closed (false positive): 2332
+    Alerts escalated to investigation: 354
+    SARs filed: 30
+    Average alert-to-disposition time: 7.2 hours
+
+  July 2024:
+    Alerts generated: 4218
+    Alerts closed (false positive): 3097
+    Alerts escalated to investigation: 267
+    SARs filed: 54
+    Average alert-to-disposition time: 2.9 hours
+
+  August 2024:
+    Alerts generated: 3864
+    Alerts closed (false positive): 2482
+    Alerts escalated to investigation: 261
+    SARs filed: 46
+    Average alert-to-disposition time: 4.3 hours
+
+  September 2024:
+    Alerts generated: 2081
+    Alerts closed (false positive): 1259
+    Alerts escalated to investigation: 259
+    SARs filed: 32
+    Average alert-to-disposition time: 3.4 hours
+
+
+================================================================================
+APPENDIX A: COUNTRY RISK CLASSIFICATIONS
+================================================================================
+
+GlobalTrade classifies all countries into four risk tiers based on a composite
+score incorporating FATF evaluations, Transparency International CPI, Basel AML
+Index, and internal intelligence.
+
+
+Tier: Low Risk
+  United Kingdom: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Germany: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  France: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Netherlands: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Sweden: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Norway: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Denmark: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Finland: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Canada: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Australia: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  New Zealand: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Japan: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Singapore: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Switzerland: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Austria: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Belgium: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Ireland: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Luxembourg: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  United States: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Portugal: CDD level = Standard, Review frequency = Annual, Senior approval = No
+
+Tier: Medium Risk
+  Italy: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Spain: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Greece: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Poland: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Czech Republic: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Hungary: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Romania: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Brazil: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Mexico: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  India: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  South Korea: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Taiwan: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Thailand: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Malaysia: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Chile: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Colombia: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  South Africa: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Kenya: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Morocco: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Turkey: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+
+Tier: High Risk
+  Nigeria: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Pakistan: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Bangladesh: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Philippines: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Vietnam: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Indonesia: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Egypt: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Algeria: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Ukraine: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Russia: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  China: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  UAE: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Saudi Arabia: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Qatar: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Kuwait: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Bahrain: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+
+Tier: Prohibited
+  North Korea: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Iran: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Syria: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Cuba: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Crimea region: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Donetsk region: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Luhansk region: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Myanmar (military entities): CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+
+================================================================================
+APPENDIX B: RED FLAG INDICATORS
+================================================================================
+
+The following red flag indicators must be considered during customer onboarding,
+ongoing monitoring, and transaction analysis. Staff must escalate any identified
+red flags to the Compliance team within 24 hours.
+
+  RF-001: Customer reluctant to provide required identification documents
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-002: Discrepancies between information provided and publicly available data
+    Category: Customer Behaviour
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-003: Customer has no apparent business reason for using the company's services
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-004: Unusual complexity in ownership structure with no clear business rationale
+    Category: Customer Behaviour
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-005: Customer attempts to conduct transactions just below reporting thresholds
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-006: Frequent changes to account details or beneficial ownership information
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-007: Transactions inconsistent with customer's stated business or personal profile
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Immediate escalation to MLRO
+
+  RF-008: Customer shows unusual knowledge of reporting thresholds or compliance procedures
+    Category: Customer Behaviour
+    Risk level: High
+    Required action: Immediate escalation to MLRO
+
+  RF-009: Use of nominees, shell companies, or trusts with no apparent legitimate purpose
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-010: Customer or beneficial owner is from or has connections to high-risk jurisdictions
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Immediate escalation to MLRO
+
+  RF-011: Large cash transactions or requests to structure transactions in unusual ways
+    Category: Transaction Pattern
+    Risk level: High
+    Required action: Immediate escalation to MLRO
+
+  RF-012: Customer declines to provide source of funds/wealth information when requested
+    Category: Transaction Pattern
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-013: Rapid movement of funds through the account with no apparent business purpose
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-014: Transactions with counterparties in sanctioned or high-risk countries
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-015: Customer's transaction patterns suddenly change without explanation
+    Category: Transaction Pattern
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-016: Multiple accounts opened in quick succession with similar characteristics
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Immediate escalation to MLRO
+
+  RF-017: Customer uses intermediaries or power of attorney unnecessarily
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-018: Trade finance documents contain inconsistencies or appear fabricated
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-019: Customer associated with adverse media or negative news reports
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-020: Customer previously rejected or exited by other financial institutions
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-021: Unusual interest in the company's compliance and monitoring procedures
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-022: Transactions involving cryptocurrency with privacy-enhancing features
+    Category: Structural Concern
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-023: Customer attempts to rush the onboarding process or bypass normal checks
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-024: Bearer shares or instruments identified in ownership structure
+    Category: Structural Concern
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-025: Customer or UBO is a PEP with no enhanced due diligence justification
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Immediate escalation to MLRO
+
+
+================================================================================
+CONTINUED - DETAILED APPENDIX SECTION 3
+================================================================================
+
+GlobalTrade Infrastructure Holdings PLC
+GROUP AML/CFT POLICY AND PROCEDURES MANUAL
+Version 12.4 | Approved by Board: September 2024
+Classification: CONFIDENTIAL
+Next Review Date: March 2025
+
+================================================================================
+TABLE OF CONTENTS
+================================================================================
+
+1. Policy Statement and Scope
+2. Legal and Regulatory Framework
+3. Governance and Organizational Structure
+4. Risk Assessment Methodology
+5. Customer Due Diligence (CDD)
+6. Enhanced Due Diligence (EDD)
+7. Transaction Monitoring
+8. Suspicious Activity Reporting
+9. Sanctions Compliance
+10. Record Keeping
+11. Training and Awareness
+12. Independent Testing
+13. Correspondent Banking
+14. New Products and Services
+15. Whistleblowing
+Appendix A: Country Risk Classifications
+Appendix B: Red Flag Indicators
+Appendix C: SAR Filing Procedures
+
+
+================================================================================
+2. LEGAL AND REGULATORY FRAMEWORK
+================================================================================
+
+GlobalTrade operates across 12 regulated jurisdictions and is subject to the
+following AML/CFT legislation and regulatory guidance:
+
+
+2.1 United Kingdom
+Applicable legislation: Money Laundering Regulations 2017 (as amended), Proceeds of Crime Act 2002, Terrorism Act 2000, FCA Handbook SYSC 6.3
+
+Supervisory authority: FCA
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 2 business days of determination
+Record retention: Minimum 10 years from end of business relationship
+Last supervisory review: Q1 2023
+Findings: No material findings
+
+
+2.2 European Union
+Applicable legislation: AMLD6 (Directive 2024/1640), EU Regulation 2023/1113 (Travel Rule), EU Sanctions Regulations
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 3 business days of determination
+Record retention: Minimum 9 years from end of business relationship
+Last supervisory review: Q1 2024
+Findings: No material findings
+
+
+2.3 United States
+Applicable legislation: Bank Secrecy Act, USA PATRIOT Act, FinCEN regulations, OFAC compliance
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 3 business days of determination
+Record retention: Minimum 9 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: Minor documentation recommendation — remediated
+
+
+2.4 Singapore
+Applicable legislation: Corruption, Drug Trafficking and Other Serious Crimes Act, MAS Notice 626
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 2 business days of determination
+Record retention: Minimum 10 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: No material findings
+
+
+2.5 Hong Kong
+Applicable legislation: Anti-Money Laundering and Counter-Terrorist Financing Ordinance, HKMA guidelines
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 1 business days of determination
+Record retention: Minimum 5 years from end of business relationship
+Last supervisory review: Q1 2023
+Findings: No material findings
+
+
+2.6 UAE
+Applicable legislation: Federal Decree-Law No. 20 of 2018, CBUAE Guidance
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 5 business days of determination
+Record retention: Minimum 9 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: No material findings
+
+
+2.7 Germany
+Applicable legislation: Geldwäschegesetz (GwG), BaFin interpretive guidance
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 2 business days of determination
+Record retention: Minimum 7 years from end of business relationship
+Last supervisory review: Q4 2023
+Findings: No material findings
+
+
+2.8 France
+Applicable legislation: Code monétaire et financier, ACPR guidelines, TRACFIN procedures
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 3 business days of determination
+Record retention: Minimum 7 years from end of business relationship
+Last supervisory review: Q4 2024
+Findings: Minor documentation recommendation — remediated
+
+
+2.9 Ireland
+Applicable legislation: Criminal Justice (Money Laundering and Terrorist Financing) Act 2010 (as amended)
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 1 business days of determination
+Record retention: Minimum 9 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: No material findings
+
+
+2.10 Switzerland
+Applicable legislation: Anti-Money Laundering Act (AMLA), FINMA circulars
+
+Supervisory authority: Local regulator
+Reporting entity type: Payment Institution / Trade Finance Provider
+SAR filing obligation: Yes — within 1 business days of determination
+Record retention: Minimum 10 years from end of business relationship
+Last supervisory review: Q2 2024
+Findings: No material findings
+
+
+================================================================================
+4. RISK ASSESSMENT METHODOLOGY
+================================================================================
+
+GlobalTrade employs a comprehensive, multi-factor risk assessment methodology
+that evaluates each customer relationship across 12 risk dimensions:
+
+
+4.1 Country/geographic risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.05
+Assessment frequency: Continuous
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.2 Customer risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.14
+Assessment frequency: Continuous
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.3 Product/service risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.11
+Assessment frequency: Continuous
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.4 Delivery channel risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.05
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.5 Transaction risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.13
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.6 Industry/sector risk
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.15
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.7 Beneficial ownership complexity
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.06
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.8 PEP association
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.09
+Assessment frequency: At onboarding and trigger events
+Data sources: World-Check, Dow Jones
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.9 Adverse media
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.14
+Assessment frequency: At onboarding and trigger events
+Data sources: World-Check, Dow Jones
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.10 Source of wealth clarity
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.15
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.11 Purpose of relationship
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.10
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 3 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+4.12 Expected transaction patterns
+Scoring: 1 (Low) to 5 (Critical)
+Weight: 0.07
+Assessment frequency: At onboarding and trigger events
+Data sources: Internal data, third-party providers
+Escalation threshold: Score ≥ 4 triggers EDD
+Override authority: MLRO (score ≥ 4), Board Committee (score = 5)
+
+Detailed scoring criteria:
+ Score 1: No indicators of elevated risk. Standard controls sufficient.
+          Example: Regulated entity in low-risk jurisdiction with simple ownership.
+ Score 2: Minor indicators present but mitigated by existing controls.
+          Example: Customer in medium-risk country with clear source of funds.
+ Score 3: Moderate risk requiring enhanced monitoring.
+          Example: Complex ownership structure with PEP association (non-direct).
+ Score 4: High risk requiring senior management approval and enhanced controls.
+          Example: High-risk country, unclear source of wealth, complex structure.
+ Score 5: Critical risk — relationship should be declined or exited unless
+          compelling justification approved by Board AML Committee.
+          Example: Direct PEP in sanctioned jurisdiction with adverse media.
+
+
+
+================================================================================
+5. CUSTOMER DUE DILIGENCE (CDD)
+================================================================================
+
+5.1 Standard CDD Requirements
+All customers must undergo standard CDD at onboarding. The following verification
+steps are mandatory:
+
+5.1.1 Individual Customers (Natural Persons)
+ a) Identity Verification
+    - Government-issued photo ID (passport, national ID card, driving licence)
+    - ID must be current (not expired)
+    - Verification method: Electronic (Onfido) or certified copy
+    - Liveness check required for remote onboarding
+    - Biometric matching threshold: 95% confidence minimum
+
+ b) Address Verification
+    - Utility bill, bank statement, or government correspondence (< 3 months old)
+    - Digital address verification accepted (Experian, Equifax)
+
+ c) Sanctions and PEP Screening
+    - Real-time screening against consolidated list:
+      UN Security Council, OFAC SDN, EU Consolidated, HMT, DFAT, SECO
+    - PEP screening: Dow Jones Risk & Compliance (primary), Refinitiv World-Check (secondary)
+    - Adverse media screening: Factiva, LexisNexis
+    - Screening at: onboarding, daily batch, trigger events, annual review
+
+ d) Source of Funds (for transactions > $10,000)
+    - Self-declaration with supporting documentation
+    - Acceptable evidence: employment contract, tax return, sale proceeds, inheritance
+
+5.1.2 Corporate Customers (Legal Entities)
+ a) Entity Verification
+    - Certificate of incorporation / registration
+    - Articles of association / memorandum
+    - Register of directors and shareholders
+    - Good standing certificate (if applicable)
+    - LEI (Legal Entity Identifier) — mandatory for entities with > $1M annual volume
+
+ b) Beneficial Ownership Identification
+    - All UBOs with ≥ 10% ownership must be identified and verified
+    - Complex structures: full ownership chain diagram required
+    - Nominee arrangements: must identify and verify underlying beneficial owner
+    - Bearer shares: not accepted — must be immobilised or converted
+    - Trusts: settlor, trustee, beneficiaries, and protector must be identified
+
+ c) Corporate Resolution
+    - Board resolution or equivalent authorizing the business relationship
+    - Signatory list with specimen signatures
+    - Power of attorney (if applicable)
+
+
+================================================================================
+7. TRANSACTION MONITORING
+================================================================================
+
+7.1 System Overview
+Primary system: NICE Actimize X-Sight (enterprise license)
+Secondary system: SAS Anti-Money Laundering (validation)
+Model validation: Annual independent review by Deloitte
+
+7.2 Monitoring Rules (Selection — 847 rules total)
+
+Rule Category: Structuring Detection
+
+
+Rule Category: Structuring Detection
+  Rule STR-001: Multiple transactions just below reporting threshold within 24 hours
+    Threshold: Static: 8 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 41.7%
+
+  Rule STR-002: Round-number transactions in rapid succession
+    Threshold: Static: 3 events
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 57.8%
+
+  Rule STR-003: Splitting of single large transaction into multiple smaller ones
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 59.9%
+
+  Rule STR-004: Use of multiple accounts to aggregate below threshold
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 52.7%
+
+
+Rule Category: Velocity Alerts
+  Rule VEL-001: Transaction count exceeds 3x historical average in 24-hour period
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 24.6%
+
+  Rule VEL-002: Transaction volume exceeds 5x historical average in 7-day period
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 35.7%
+
+  Rule VEL-003: New payee activity spike (>10 new payees in 30 days)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 51.2%
+
+  Rule VEL-004: Cross-border transaction frequency exceeds profile baseline
+    Threshold: Static: 15 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 70.0%
+
+
+Rule Category: Geographic Risk
+  Rule GEO-001: Transactions to/from FATF grey/black list countries
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: Yes — to MLRO after 48 hours
+    False positive rate (2024): 52.8%
+
+  Rule GEO-002: Transactions to/from countries with US sanctions programs
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 38.4%
+
+  Rule GEO-003: Unusual geographic patterns (e.g., payments to countries with no business nexus)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 41.7%
+
+  Rule GEO-004: Transit through high-risk jurisdictions without apparent purpose
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 42.2%
+
+
+Rule Category: Behavioral Analytics
+  Rule BEH-001: Sudden change in transaction patterns after dormancy period
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 68.0%
+
+  Rule BEH-002: Transactions inconsistent with customer's stated business profile
+    Threshold: Static: 12 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 41.4%
+
+  Rule BEH-003: High-value transactions by recently onboarded customers
+    Threshold: Static: 4 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 32.3%
+
+  Rule BEH-004: Rapid movement of funds through account (pass-through activity)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 45.4%
+
+
+Rule Category: Network Analysis
+  Rule NET-001: Common counterparties across unrelated customer accounts
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 59.5%
+
+  Rule NET-002: Circular payment patterns (A→B→C→A)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 41.4%
+
+  Rule NET-003: Payments to/from shell company indicators
+    Threshold: Static: 18 events
+    Alert priority: Medium
+    Auto-escalation: Yes — to MLRO after 48 hours
+    False positive rate (2024): 46.6%
+
+  Rule NET-004: Connections to known suspicious entities (2nd/3rd degree)
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: Yes — to MLRO after 48 hours
+    False positive rate (2024): 34.0%
+
+
+Rule Category: Trade Finance Specific
+  Rule TRA-001: Over/under invoicing relative to commodity benchmark prices
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 30.8%
+
+  Rule TRA-002: Duplicate invoicing across multiple trade finance facilities
+    Threshold: Static: 12 events
+    Alert priority: High
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 19.9%
+
+  Rule TRA-003: Goods description inconsistent with Harmonized System codes
+    Threshold: Static: 11 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 70.4%
+
+  Rule TRA-004: Shipment routing through sanctioned or high-risk ports
+    Threshold: Dynamic (ML-adjusted)
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 52.1%
+
+  Rule TRA-005: Letters of credit with unusual amendments or extensions
+    Threshold: Static: 4 events
+    Alert priority: Medium
+    Auto-escalation: No — analyst triage
+    False positive rate (2024): 47.0%
+
+  Rule TRA-006: Multiple parties in same trade finance chain with common beneficial ownership
+    Threshold: Static: 5 events
+    Alert priority: High
+    Auto-escalation: Yes — to MLRO after 48 hours
+    False positive rate (2024): 64.1%
+
+
+7.3 Alert Statistics (2024 YTD — Q1-Q3)
+
+Month-by-month alert volumes:
+
+  January 2024:
+    Alerts generated: 4306
+    Alerts closed (false positive): 2635
+    Alerts escalated to investigation: 341
+    SARs filed: 50
+    Average alert-to-disposition time: 5.3 hours
+
+  February 2024:
+    Alerts generated: 3136
+    Alerts closed (false positive): 2439
+    Alerts escalated to investigation: 367
+    SARs filed: 39
+    Average alert-to-disposition time: 5.4 hours
+
+  March 2024:
+    Alerts generated: 4393
+    Alerts closed (false positive): 3209
+    Alerts escalated to investigation: 324
+    SARs filed: 36
+    Average alert-to-disposition time: 4.3 hours
+
+  April 2024:
+    Alerts generated: 3712
+    Alerts closed (false positive): 2681
+    Alerts escalated to investigation: 556
+    SARs filed: 67
+    Average alert-to-disposition time: 3.8 hours
+
+  May 2024:
+    Alerts generated: 3689
+    Alerts closed (false positive): 2670
+    Alerts escalated to investigation: 401
+    SARs filed: 37
+    Average alert-to-disposition time: 2.8 hours
+
+  June 2024:
+    Alerts generated: 3536
+    Alerts closed (false positive): 2332
+    Alerts escalated to investigation: 354
+    SARs filed: 30
+    Average alert-to-disposition time: 7.2 hours
+
+  July 2024:
+    Alerts generated: 4218
+    Alerts closed (false positive): 3097
+    Alerts escalated to investigation: 267
+    SARs filed: 54
+    Average alert-to-disposition time: 2.9 hours
+
+  August 2024:
+    Alerts generated: 3864
+    Alerts closed (false positive): 2482
+    Alerts escalated to investigation: 261
+    SARs filed: 46
+    Average alert-to-disposition time: 4.3 hours
+
+  September 2024:
+    Alerts generated: 2081
+    Alerts closed (false positive): 1259
+    Alerts escalated to investigation: 259
+    SARs filed: 32
+    Average alert-to-disposition time: 3.4 hours
+
+
+================================================================================
+APPENDIX A: COUNTRY RISK CLASSIFICATIONS
+================================================================================
+
+GlobalTrade classifies all countries into four risk tiers based on a composite
+score incorporating FATF evaluations, Transparency International CPI, Basel AML
+Index, and internal intelligence.
+
+
+Tier: Low Risk
+  United Kingdom: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Germany: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  France: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Netherlands: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Sweden: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Norway: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Denmark: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Finland: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Canada: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Australia: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  New Zealand: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Japan: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Singapore: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Switzerland: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Austria: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Belgium: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Ireland: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Luxembourg: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  United States: CDD level = Standard, Review frequency = Annual, Senior approval = No
+  Portugal: CDD level = Standard, Review frequency = Annual, Senior approval = No
+
+Tier: Medium Risk
+  Italy: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Spain: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Greece: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Poland: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Czech Republic: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Hungary: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Romania: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Brazil: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Mexico: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  India: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  South Korea: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Taiwan: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Thailand: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Malaysia: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Chile: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Colombia: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  South Africa: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Kenya: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Morocco: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+  Turkey: CDD level = Enhanced, Review frequency = Semi-annual, Senior approval = MLRO
+
+Tier: High Risk
+  Nigeria: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Pakistan: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Bangladesh: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Philippines: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Vietnam: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Indonesia: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Egypt: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Algeria: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Ukraine: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Russia: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  China: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  UAE: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Saudi Arabia: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Qatar: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Kuwait: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+  Bahrain: CDD level = Enhanced, Review frequency = Quarterly, Senior approval = Board
+
+Tier: Prohibited
+  North Korea: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Iran: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Syria: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Cuba: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Crimea region: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Donetsk region: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Luhansk region: CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+  Myanmar (military entities): CDD level = PROHIBITED, Review frequency = N/A, Senior approval = PROHIBITED
+
+================================================================================
+APPENDIX B: RED FLAG INDICATORS
+================================================================================
+
+The following red flag indicators must be considered during customer onboarding,
+ongoing monitoring, and transaction analysis. Staff must escalate any identified
+red flags to the Compliance team within 24 hours.
+
+  RF-001: Customer reluctant to provide required identification documents
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-002: Discrepancies between information provided and publicly available data
+    Category: Customer Behaviour
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-003: Customer has no apparent business reason for using the company's services
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-004: Unusual complexity in ownership structure with no clear business rationale
+    Category: Customer Behaviour
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-005: Customer attempts to conduct transactions just below reporting thresholds
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-006: Frequent changes to account details or beneficial ownership information
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-007: Transactions inconsistent with customer's stated business or personal profile
+    Category: Customer Behaviour
+    Risk level: Medium
+    Required action: Immediate escalation to MLRO
+
+  RF-008: Customer shows unusual knowledge of reporting thresholds or compliance procedures
+    Category: Customer Behaviour
+    Risk level: High
+    Required action: Immediate escalation to MLRO
+
+  RF-009: Use of nominees, shell companies, or trusts with no apparent legitimate purpose
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-010: Customer or beneficial owner is from or has connections to high-risk jurisdictions
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Immediate escalation to MLRO
+
+  RF-011: Large cash transactions or requests to structure transactions in unusual ways
+    Category: Transaction Pattern
+    Risk level: High
+    Required action: Immediate escalation to MLRO
+
+  RF-012: Customer declines to provide source of funds/wealth information when requested
+    Category: Transaction Pattern
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-013: Rapid movement of funds through the account with no apparent business purpose
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-014: Transactions with counterparties in sanctioned or high-risk countries
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-015: Customer's transaction patterns suddenly change without explanation
+    Category: Transaction Pattern
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-016: Multiple accounts opened in quick succession with similar characteristics
+    Category: Transaction Pattern
+    Risk level: Medium
+    Required action: Immediate escalation to MLRO
+
+  RF-017: Customer uses intermediaries or power of attorney unnecessarily
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-018: Trade finance documents contain inconsistencies or appear fabricated
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-019: Customer associated with adverse media or negative news reports
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-020: Customer previously rejected or exited by other financial institutions
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-021: Unusual interest in the company's compliance and monitoring procedures
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-022: Transactions involving cryptocurrency with privacy-enhancing features
+    Category: Structural Concern
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-023: Customer attempts to rush the onboarding process or bypass normal checks
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-024: Bearer shares or instruments identified in ownership structure
+    Category: Structural Concern
+    Risk level: High
+    Required action: Document and monitor, escalate if pattern continues
+
+  RF-025: Customer or UBO is a PEP with no enhanced due diligence justification
+    Category: Structural Concern
+    Risk level: Medium
+    Required action: Immediate escalation to MLRO

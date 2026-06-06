@@ -1,0 +1,65 @@
+STERLING TRUST PAYMENTS PLC
+BUSINESS PLAN AND FINANCIAL PROJECTIONS 2024–2027
+Confidential – Submitted to ORION for Authorization Review
+
+EXECUTIVE SUMMARY
+Sterling Trust Payments PLC ("Sterling") is a UK-incorporated, FCA-authorized payment
+institution seeking additional authorization in RegZone Alpha. Founded in 2015, Sterling
+has 9 years of continuous regulatory compliance and serves over 12,000 business clients.
+
+BUSINESS MODEL
+Sterling provides enterprise payment infrastructure to banks and large corporates:
+ - SEPA and SWIFT payment processing
+ - Multi-currency treasury management
+ - Regulatory reporting automation
+ - Open banking API gateway (PSD2 compliant)
+
+FINANCIAL PROJECTIONS
+Year 1 (2024): Revenue $42M, Operating Profit $8.1M, Cash reserves $28M
+Year 2 (2025): Revenue $51M, Operating Profit $11.2M, Cash reserves $35M
+Year 3 (2027): Revenue $68M, Operating Profit $16.5M, Cash reserves $45M
+
+CAPITAL BASE
+Current shareholder equity: $45M
+Safeguarded client funds: $180M (held across 3 Tier 1 banks in segregated accounts)
+Capital adequacy ratio: 22.4% (against 8% minimum requirement)
+Investment grade credit rating: BBB+ (Fitch, 2024)
+No outstanding debt instruments. Clean balance sheet.
+
+LIQUIDITY
+Sterling maintains a minimum liquidity buffer of 12 months operating expenses ($38M)
+in highly liquid, investment-grade assets. Daily liquidity monitoring by dedicated
+Treasury team (5 staff). Monthly stress testing conducted.
+Liquidity Contingency Funding Plan approved by Board annually.
+
+RISK MANAGEMENT
+Chief Risk Officer: Dr. Sarah Chen (20 years experience, FRM, PRM certified)
+Dedicated Risk team of 8 FTE.
+Enterprise Risk Management framework aligned with ISO 31000.
+Risk appetite statement approved annually by Board.
+Three lines of defence model fully implemented.
+Monthly risk reports to Board. Quarterly ICAAP reviews.
+Comprehensive insurance coverage including cyber liability ($10M).
+
+TECHNOLOGY INFRASTRUCTURE
+Core processing: Private cloud (IBM Cloud) with dual-region active-active setup
+Disaster recovery: RPO < 15 minutes, RTO < 1 hour (tested quarterly)
+Uptime achieved (2024 YTD): 99.99%
+Penetration testing: Quarterly by NCC Group (CHECK accredited)
+ISO 27001 certified since 2019 (last audit: June 2024 — zero non-conformities)
+SOC 2 Type II certified since 2020.
+PCI DSS Level 1 compliant.
+Full SDLC with automated security testing in CI/CD pipeline.
+
+GROWTH STRATEGY
+Sterling plans measured expansion into RegZone Alpha to serve existing clients
+who operate in that jurisdiction. No M&A planned. Conservative growth targets
+aligned with capital planning framework.
+
+CUSTOMER COMPLAINT PROCESS
+Dedicated Customer Relations team (4 FTE) handles all complaints.
+Complaints logged in Salesforce Service Cloud with SLA tracking.
+Target resolution: 80% within 5 business days, 100% within 30 days.
+2024 performance: 94% resolved within 5 days, average satisfaction 4.6/5.
+Quarterly complaint trend analysis reported to Board.
+FCA complaints return filed on schedule.

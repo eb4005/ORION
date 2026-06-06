@@ -1,0 +1,135 @@
+{
+  "assessment_id": "a7694820-36af-4d26-ac7c-4348498173be",
+  "submission_id": "ORION-2024-02001",
+  "applicant_name": "GlobalTrade Infrastructure Holdings PLC",
+  "assessed_at": "2026-06-06T10:40:06.641954+00:00",
+  "pipeline_version": "1.0.0",
+  "dimension_ratings": [
+    {
+      "dimension": "financial_stability",
+      "score": 6.0,
+      "confidence": 0.4,
+      "rationale": "The applicant has a significant revenue and a large number of employees, but there is no information provided about their capital adequacy, which raises concerns. The presence of existing licenses from reputable regulatory bodies such as the UK FCA and MAS is a positive factor. However, without more detailed financial information, it is difficult to assess their financial stability accurately.",
+      "evidence_refs": [
+        "applicant summary"
+      ]
+    },
+    {
+      "dimension": "aml_cft_compliance",
+      "score": 8.0,
+      "confidence": 0.2,
+      "rationale": "There is no information provided about the applicant's AML/CFT controls, which is a significant gap. The fact that they have obtained licenses from regulatory bodies that have AML/CFT requirements is a positive factor, but without more detailed information, it is difficult to assess their compliance accurately.",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "governance_integrity",
+      "score": 7.0,
+      "confidence": 0.3,
+      "rationale": "There is no information provided about the applicant's governance structure or beneficial owners, which raises concerns. The presence of existing licenses from reputable regulatory bodies is a positive factor, but without more detailed information, it is difficult to assess their governance integrity accurately.",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "operational_resilience",
+      "score": 5.0,
+      "confidence": 0.5,
+      "rationale": "The applicant has obtained certifications such as ISO 27001 and SOC 2 Type II, which suggests that they have some level of operational resilience. However, without more detailed information about their IT security measures and business continuity plans, it is difficult to assess their operational resilience accurately.",
+      "evidence_refs": [
+        "existing_licenses"
+      ]
+    },
+    {
+      "dimension": "regulatory_track_record",
+      "score": 4.0,
+      "confidence": 0.6,
+      "rationale": "The applicant has a long history of holding licenses from reputable regulatory bodies, which suggests that they have a good regulatory track record. However, without more detailed information about any prior regulatory actions, it is difficult to assess their regulatory track record accurately.",
+      "evidence_refs": [
+        "existing_licenses"
+      ]
+    },
+    {
+      "dimension": "data_privacy",
+      "score": 8.0,
+      "confidence": 0.2,
+      "rationale": "There is no information provided about the applicant's data handling practices, which is a significant gap. The fact that they have obtained certifications such as ISO 27001 and SOC 2 Type II is a positive factor, but without more detailed information, it is difficult to assess their data privacy practices accurately.",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "market_conduct",
+      "score": 6.0,
+      "confidence": 0.4,
+      "rationale": "There is no information provided about the applicant's customer complaint process or key risks, which raises concerns. The presence of existing licenses from reputable regulatory bodies is a positive factor, but without more detailed information, it is difficult to assess their market conduct accurately.",
+      "evidence_refs": []
+    }
+  ],
+  "composite_score": 6.45,
+  "composite_method": "weighted_mean",
+  "recommended_authorization": "PROVISIONAL",
+  "authorization_rationale": "Blocking clarifications required before full assessment: Can you provide detailed financial information, including capital adequacy ratio...; Can you provide information about your AML/CFT controls, including policies, pro...; Can you provide information about your governance structure, including organizat...",
+  "clarification_questions": [
+    {
+      "question_id": "87a65108",
+      "dimension": "financial_stability",
+      "question": "Can you provide detailed financial information, including capital adequacy ratios and profit/loss statements, to support your application?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "46795edc",
+      "dimension": "aml_cft_compliance",
+      "question": "Can you provide information about your AML/CFT controls, including policies, procedures, and training programs, to support your application?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "c7cce4fb",
+      "dimension": "governance_integrity",
+      "question": "Can you provide information about your governance structure, including organizational charts and details of beneficial owners, to support your application?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "33bab5d0",
+      "dimension": "data_privacy",
+      "question": "Can you provide information about your data handling practices, including data protection policies and procedures, to support your application?",
+      "priority": "MEDIUM",
+      "blocking": false
+    },
+    {
+      "question_id": "23f70a66",
+      "dimension": "market_conduct",
+      "question": "Can you provide information about your customer complaint process and key risks, including details of any prior regulatory actions, to support your application?",
+      "priority": "MEDIUM",
+      "blocking": false
+    }
+  ],
+  "blocking_questions_count": 3,
+  "extracted_facts": {
+    "capital_adequacy_notes": null,
+    "aml_controls_described": null,
+    "governance_structure": null,
+    "beneficial_owners": null,
+    "it_security_measures": null,
+    "prior_regulatory_actions": null,
+    "data_handling_practices": null,
+    "customer_complaint_process": null,
+    "key_risks_self_declared": null,
+    "missing_information": [
+      "EXTRACTION FAILED \u2014 manual review required"
+    ],
+    "raw_llm_response": "LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  "input_hash": "3964f16d4a66898bd090fe5ccd24157097fecaa778957bfa07aa4708aa4ea686",
+  "documents_processed": [
+    "DOC-001",
+    "DOC-002",
+    "DOC-003"
+  ],
+  "llm_calls_made": 1,
+  "warnings": [
+    "Document globaltrade_aml_policy.pdf truncated"
+  ],
+  "reviewer_id": null,
+  "reviewer_override_level": null,
+  "reviewer_notes": null,
+  "reviewed_at": null
+}

@@ -1,0 +1,52 @@
+VORTEX DIGITAL ASSETS LTD
+BUSINESS PLAN AND FINANCIAL PROJECTIONS 2024–2027
+Confidential – Submitted to ORION for Authorization Review
+
+EXECUTIVE SUMMARY
+Vortex Digital Assets Ltd ("Vortex") is a BVI-incorporated fintech company seeking
+authorization to operate as a crypto-asset exchange, token issuance platform, and
+cross-border remittance provider in RegZone Alpha. The company was founded in 2022
+by a group of cryptocurrency enthusiasts and has been operating without any license.
+
+BUSINESS MODEL
+Vortex targets retail users and high-net-worth individuals, offering:
+ - Peer-to-peer cryptocurrency exchange with 200+ token pairs
+ - Initial Token Offering (ITO) launchpad services
+ - Cross-border remittance using stablecoins (USDT, BUSD)
+ - Privacy coin support (Monero, Zcash, Dash)
+ - Anonymized wallet services for premium clients
+
+FINANCIAL PROJECTIONS
+Year 1 (2024): Revenue $1.8M, Operating Loss $(2.4M), Cash reserves $0.3M
+Year 2 (2025): Revenue $15M, Operating Profit $3.2M, Cash reserves $1.1M
+Year 3 (2027): Revenue $85M, Operating Profit $22M, Cash reserves $12M
+
+CAPITAL BASE
+Current shareholder equity: $0.4M
+Client funds held in company operating account (not segregated): $2.8M
+Capital adequacy ratio: 3.1% (below 8% minimum requirement)
+Outstanding convertible notes: $1.5M to undisclosed investors.
+
+LIQUIDITY
+Vortex maintains approximately 2 weeks of operating expenses ($120,000) in cash.
+Liquidity management is handled ad hoc by the CEO.
+No formal liquidity policy exists.
+
+RISK MANAGEMENT
+Risk management is handled informally by the CEO.
+No dedicated risk committee or risk register.
+Material risks identified: regulatory uncertainty, market volatility, key-person dependency.
+No hedging strategy in place for crypto asset holdings.
+The company holds approximately $4.2M in various cryptocurrencies on its own balance sheet.
+
+TECHNOLOGY INFRASTRUCTURE
+Core processing: Single VPS server hosted in Seychelles
+No disaster recovery site
+Uptime SLA: None (estimated 95%)
+Last penetration test: Never conducted
+No ISO certifications planned.
+Source code stored on personal GitHub repositories of the CTO.
+
+GROWTH STRATEGY
+Vortex plans to aggressively expand to jurisdictions with minimal regulatory oversight.
+The company is exploring acquisition of a shell company with existing financial licenses.

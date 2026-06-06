@@ -1,0 +1,138 @@
+{
+  "assessment_id": "464d1091-e7fc-4038-91bc-bc981bd278ed",
+  "submission_id": "ORION-2024-01567",
+  "applicant_name": "ArcFinance Solutions GmbH",
+  "assessed_at": "2026-06-05T10:04:10.668689+00:00",
+  "pipeline_version": "1.0.0",
+  "dimension_ratings": [
+    {
+      "dimension": "financial_stability",
+      "score": 2.0,
+      "confidence": 0.9,
+      "rationale": "The applicant has a strong capital adequacy ratio of 18.7%, exceeding the minimum requirement of 8%, and has a significant amount of safeguarded client funds. The presence of subordinated debt from the European Investment Fund (EIF) also adds to the stability. Evidence from the capital adequacy notes supports this assessment.",
+      "evidence_refs": [
+        "capital_adequacy_notes"
+      ]
+    },
+    {
+      "dimension": "aml_cft_compliance",
+      "score": 4.0,
+      "confidence": 0.8,
+      "rationale": "The applicant has described AML/CFT controls compliant with German GwG and EU AMLD6, including customer due diligence and transaction monitoring. However, the lack of detailed information on the effectiveness of these controls and the experience of the MLRO, Maria Hoffmann, introduces some uncertainty. The AML controls described and the presence of a Compliance Committee provide a foundation for compliance.",
+      "evidence_refs": [
+        "aml_controls_described",
+        "governance_structure"
+      ]
+    },
+    {
+      "dimension": "governance_integrity",
+      "score": 3.0,
+      "confidence": 0.7,
+      "rationale": "The applicant has a well-structured governance framework with a balanced board composition, including independent non-executive directors, and a Compliance Committee that meets bi-monthly. However, the beneficial ownership structure, with significant ownership by executive directors, could pose a risk to independence. The governance structure described supports the integrity of the applicant.",
+      "evidence_refs": [
+        "governance_structure",
+        "beneficial_owners"
+      ]
+    },
+    {
+      "dimension": "operational_resilience",
+      "score": 5.0,
+      "confidence": 0.6,
+      "rationale": "The applicant has described IT security measures, including ISO 27001 certification and SOC 2 Type II in progress, which are positive. However, the lack of detailed information on business continuity planning, disaster recovery testing, and the reliance on third-party providers (e.g., Azure Germany) introduces some risk. The IT security measures and the target recovery time objectives (RTO < 2 hours) provide a foundation for operational resilience.",
+      "evidence_refs": [
+        "it_security_measures"
+      ]
+    },
+    {
+      "dimension": "regulatory_track_record",
+      "score": 1.0,
+      "confidence": 0.9,
+      "rationale": "The applicant has a clean supervisory record with BaFin since 2020 and no prior enforcement actions, demonstrating a strong regulatory track record. The absence of any regulatory issues supports this assessment.",
+      "evidence_refs": [
+        "prior_regulatory_actions"
+      ]
+    },
+    {
+      "dimension": "data_privacy",
+      "score": 6.0,
+      "confidence": 0.5,
+      "rationale": "The applicant has described data handling practices that include encrypted storage in German-domiciled data centres (ISO 27001 certified) and retention of records for a minimum of 10 years. However, the lack of detailed information on data storage and processing for non-client data and specifics on third-party sharing of client data introduces significant uncertainty and risk. The data handling practices described provide some assurance, but material gaps remain.",
+      "evidence_refs": [
+        "data_handling_practices",
+        "missing_information"
+      ]
+    },
+    {
+      "dimension": "market_conduct",
+      "score": 5.0,
+      "confidence": 0.6,
+      "rationale": "The applicant has described a customer complaint process with a clear target for resolution (90% within 7 business days) and quarterly complaint analysis reported to Compliance. However, the lack of detailed information on market conduct practices, such as sales and marketing procedures, and the experience of the Customer Service team introduces some uncertainty. The customer complaint process described provides a foundation for market conduct, but additional information is needed to fully assess this dimension.",
+      "evidence_refs": [
+        "customer_complaint_process"
+      ]
+    }
+  ],
+  "composite_score": 3.4,
+  "composite_method": "weighted_mean",
+  "recommended_authorization": "PROVISIONAL",
+  "authorization_rationale": "Blocking clarifications required before full assessment: Can you provide detailed information on data storage and processing for non-clie...",
+  "clarification_questions": [
+    {
+      "question_id": "de31af27",
+      "dimension": "data_privacy",
+      "question": "Can you provide detailed information on data storage and processing for non-client data, including any third-party arrangements?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "1900b3b7",
+      "dimension": "operational_resilience",
+      "question": "Can you provide more information on your business continuity planning, including disaster recovery testing and the role of third-party providers in your operations?",
+      "priority": "MEDIUM",
+      "blocking": false
+    },
+    {
+      "question_id": "57d970c5",
+      "dimension": "market_conduct",
+      "question": "Can you provide more information on your sales and marketing procedures to ensure they are fair, transparent, and compliant with regulatory requirements?",
+      "priority": "MEDIUM",
+      "blocking": false
+    }
+  ],
+  "blocking_questions_count": 1,
+  "extracted_facts": {
+    "capital_adequacy_notes": "Current shareholder equity: EUR 12.4M, Safeguarded client funds: EUR 45M, Capital adequacy ratio: 18.7% (against 8% minimum requirement), Subordinated debt: EUR 3M from EIF",
+    "aml_controls_described": "AML/CFT policy compliant with German GwG and EU AMLD6, MLRO: Maria Hoffmann, Customer due diligence, Transaction monitoring with SAS Anti-Money Laundering, Record keeping, Annual mandatory AML training",
+    "governance_structure": "Board composition: 3 executive directors (Stefan Gruber, Lisa Baumann, Dr. Klaus Weber), 3 independent non-executive directors (Dr. Anna Richter, Prof. Hans Mueller, Sarah O'Brien), Compliance Committee meets bi-monthly",
+    "beneficial_owners": [
+      "Stefan Gruber (via Gruber & Baumann GmbH, 22%)",
+      "Lisa Baumann (via Gruber & Baumann GmbH, 22%)"
+    ],
+    "it_security_measures": "ISO 27001 certified, SOC 2 Type II in progress, Core processing: Azure Germany, Disaster recovery: RPO < 30 minutes, RTO < 2 hours, Penetration testing: Semi-annual by T\u00dcV Rheinland",
+    "prior_regulatory_actions": "No enforcement actions, BaFin supervised since 2020, Clean supervisory record",
+    "data_handling_practices": "All records retained for minimum 10 years per GwG requirements, Encrypted storage in German-domiciled data centres (ISO 27001 certified)",
+    "customer_complaint_process": "Customer Service team handles all complaints, Complaints tracked in Zendesk with SLA monitoring, Target: 90% resolution within 7 business days, Quarterly complaint analysis reported to Compliance",
+    "key_risks_self_declared": [
+      "Credit risk",
+      "Market risk",
+      "Operational risk"
+    ],
+    "missing_information": [
+      "Detailed information on data storage and processing for non-client data",
+      "Specifics on third-party sharing of client data"
+    ],
+    "raw_llm_response": "{\"capital_adequacy_notes\": \"Current shareholder equity: EUR 12.4M, Safeguarded client funds: EUR 45M, Capital adequacy ratio: 18.7% (against 8% minimum requirement), Subordinated debt: EUR 3M from EIF\", \"aml_controls_described\": \"AML/CFT policy compliant with German GwG and EU AMLD6, MLRO: Maria Hoffmann, Customer due diligence, Transaction monitoring with SAS Anti-Money Laundering, Record keeping, Annual mandatory AML training\", \"governance_structure\": \"Board composition: 3 executive directors (Stefan Gruber, Lisa Baumann, Dr. Klaus Weber), 3 independent non-executive directors (Dr. Anna Richter, Prof. Hans Mueller, Sarah O'Brien), Compliance Committee meets bi-monthly\", \"beneficial_owners\": [\"Stefan Gruber (via Gruber & Baumann GmbH, 22%)\", \"Lisa Baumann (via Gruber & Baumann GmbH, 22%)\"], \"it_security_measures\": \"ISO 27001 certified, SOC 2 Type II in progress, Core processing: Azure Germany, Disaster recovery: RPO < 30 minutes, RTO < 2 hours, Penetration testing: Semi-annual by T\\u00dcV Rheinland\", \"prior_regulatory_actions\": \"No enforcement actions, BaFin supervised since 2020, Clean supervisory record\", \"data_handling_practices\": \"All records retained for minimum 10 years per GwG requirements, Encrypted storage in German-domiciled data centres (ISO 27001 certified)\", \"customer_complaint_process\": \"Customer Service team handles all complaints, Complaints tracked in Zendesk with SLA monitoring, Target: 90% resolution within 7 business days, Quarterly complaint analysis reported to Compliance\", \"key_risks_self_declared\": [\"Credit risk\", \"Market risk\", \"Operational risk\"], \"missing_information\": [\"Detailed information on data storage and processing for non-client data\", \"Specifics on third-party sharing of client data\"]}"
+  },
+  "input_hash": "1d8f9660e79d7564a48af85257f17db2786d2fed31ac6aa711b0e0c6d6c40ec8",
+  "documents_processed": [
+    "DOC-001",
+    "DOC-002",
+    "DOC-003"
+  ],
+  "llm_calls_made": 2,
+  "warnings": [],
+  "reviewer_id": null,
+  "reviewer_override_level": null,
+  "reviewer_notes": null,
+  "reviewed_at": null
+}

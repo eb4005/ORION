@@ -1,0 +1,155 @@
+{
+  "assessment_id": "189c4558-450b-4ecf-a845-9c0c201d57b0",
+  "submission_id": "ORION-2024-02001",
+  "applicant_name": "GlobalTrade Infrastructure Holdings PLC",
+  "assessed_at": "2026-06-05T10:16:00.641986+00:00",
+  "pipeline_version": "1.0.0",
+  "dimension_ratings": [
+    {
+      "dimension": "financial_stability",
+      "score": 6.0,
+      "confidence": 0.6,
+      "rationale": "While the applicant has a significant revenue and a large number of employees, the lack of capital adequacy information raises concerns about its financial stability. The presence of existing licenses from reputable regulatory bodies is a positive factor, but the absence of detailed financial information limits the confidence in this assessment. The applicant's diverse range of activities and existing licenses suggest a certain level of financial stability, but the missing information prevents a more accurate evaluation.",
+      "evidence_refs": [
+        "applicant_summary.json",
+        "extracted_facts.json"
+      ]
+    },
+    {
+      "dimension": "aml_cft_compliance",
+      "score": 4.0,
+      "confidence": 0.8,
+      "rationale": "The applicant has a comprehensive AML/CFT policy and procedures manual, which includes a risk assessment methodology and various controls such as customer due diligence, transaction monitoring, and suspicious activity reporting. This suggests a strong commitment to AML/CFT compliance, but the lack of information on the effectiveness of these controls in practice limits the confidence in this assessment. The presence of existing licenses from reputable regulatory bodies also supports the applicant's AML/CFT compliance.",
+      "evidence_refs": [
+        "extracted_facts.json"
+      ]
+    },
+    {
+      "dimension": "governance_integrity",
+      "score": 3.0,
+      "confidence": 0.9,
+      "rationale": "The applicant has a clear governance structure, with a board of directors that includes independent directors and a diverse range of skills and experience. The presence of an audit committee, risk committee, and nomination committee also suggests a strong commitment to governance integrity. The lack of any material findings from supervisory reviews further supports this assessment.",
+      "evidence_refs": [
+        "extracted_facts.json"
+      ]
+    },
+    {
+      "dimension": "operational_resilience",
+      "score": 7.0,
+      "confidence": 0.4,
+      "rationale": "The lack of information on IT security measures and data handling practices raises significant concerns about the applicant's operational resilience. While the applicant has existing licenses from reputable regulatory bodies, the absence of detailed information on its operational capabilities and risk management practices limits the confidence in this assessment. The applicant's diverse range of activities and existing licenses suggest a certain level of operational resilience, but the missing information prevents a more accurate evaluation.",
+      "evidence_refs": [
+        "extracted_facts.json"
+      ]
+    },
+    {
+      "dimension": "regulatory_track_record",
+      "score": 2.0,
+      "confidence": 0.9,
+      "rationale": "The applicant has a strong regulatory track record, with existing licenses from reputable regulatory bodies and no material findings from supervisory reviews. The presence of minor documentation recommendations that have been remediated suggests a commitment to regulatory compliance. The applicant's long history of operation and existing licenses further support this assessment.",
+      "evidence_refs": [
+        "applicant_summary.json",
+        "extracted_facts.json"
+      ]
+    },
+    {
+      "dimension": "data_privacy",
+      "score": 8.0,
+      "confidence": 0.3,
+      "rationale": "The lack of information on data handling practices raises significant concerns about the applicant's ability to protect customer data. While the applicant has existing licenses from reputable regulatory bodies, the absence of detailed information on its data protection policies and procedures limits the confidence in this assessment. The applicant's diverse range of activities and existing licenses suggest a certain level of data privacy, but the missing information prevents a more accurate evaluation.",
+      "evidence_refs": [
+        "extracted_facts.json"
+      ]
+    },
+    {
+      "dimension": "market_conduct",
+      "score": 5.0,
+      "confidence": 0.5,
+      "rationale": "The applicant has a diverse range of activities and existing licenses from reputable regulatory bodies, which suggests a certain level of market conduct. However, the lack of information on customer complaint processes and key risks self-declared raises some concerns about the applicant's market conduct. The presence of existing licenses from reputable regulatory bodies supports the applicant's market conduct, but the missing information limits the confidence in this assessment.",
+      "evidence_refs": [
+        "applicant_summary.json",
+        "extracted_facts.json"
+      ]
+    }
+  ],
+  "composite_score": 4.7,
+  "composite_method": "weighted_mean",
+  "recommended_authorization": "PROVISIONAL",
+  "authorization_rationale": "Blocking clarifications required before full assessment: Can you provide detailed information on your capital adequacy, including your ca...; Can you provide information on your IT security measures, including your cyberse...; Can you provide information on your data handling practices, including your data...",
+  "clarification_questions": [
+    {
+      "question_id": "48b56383",
+      "dimension": "financial_stability",
+      "question": "Can you provide detailed information on your capital adequacy, including your capital structure and liquidity position?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "1ecffa2f",
+      "dimension": "operational_resilience",
+      "question": "Can you provide information on your IT security measures, including your cybersecurity policies and procedures?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "a495b344",
+      "dimension": "data_privacy",
+      "question": "Can you provide information on your data handling practices, including your data protection policies and procedures?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "b6b46163",
+      "dimension": "market_conduct",
+      "question": "Can you provide information on your customer complaint process, including how you handle and resolve customer complaints?",
+      "priority": "MEDIUM",
+      "blocking": false
+    }
+  ],
+  "blocking_questions_count": 3,
+  "extracted_facts": {
+    "capital_adequacy_notes": null,
+    "aml_controls_described": "GlobalTrade has a comprehensive AML/CFT policy and procedures manual, which includes a risk assessment methodology that evaluates each customer relationship across 12 risk dimensions, customer due diligence (CDD), enhanced due diligence (EDD), transaction monitoring, suspicious activity reporting, sanctions compliance, record keeping, training and awareness, and independent testing.",
+    "governance_structure": "GlobalTrade Infrastructure Holdings PLC has a board of 9 directors, with 6 independent directors, and a clear committee structure, including an audit committee, risk committee, and nomination committee. The board has a diverse range of skills and experience, including former regulators, industry experts, and academics.",
+    "beneficial_owners": [
+      "BlackRock Inc (8.7%)",
+      "Vanguard Group (6.2%)",
+      "Capital Group (5.1%)",
+      "Fidelity International (4.8%)",
+      "Wellington Management (4.3%)",
+      "Norges Bank Investment Management (3.9%)",
+      "Founder shareholders (3.1%)"
+    ],
+    "it_security_measures": null,
+    "prior_regulatory_actions": "No material findings from supervisory reviews, with some minor documentation recommendations that have been remediated.",
+    "data_handling_practices": null,
+    "customer_complaint_process": null,
+    "key_risks_self_declared": [
+      "Country/geographic risk",
+      "Customer risk"
+    ],
+    "missing_information": [
+      "Capital adequacy information",
+      "IT security measures",
+      "Data handling practices",
+      "Customer complaint process"
+    ],
+    "raw_llm_response": "{\"capital_adequacy_notes\": null, \"aml_controls_described\": \"GlobalTrade has a comprehensive AML/CFT policy and procedures manual, which includes a risk assessment methodology that evaluates each customer relationship across 12 risk dimensions, customer due diligence (CDD), enhanced due diligence (EDD), transaction monitoring, suspicious activity reporting, sanctions compliance, record keeping, training and awareness, and independent testing.\", \"governance_structure\": \"GlobalTrade Infrastructure Holdings PLC has a board of 9 directors, with 6 independent directors, and a clear committee structure, including an audit committee, risk committee, and nomination committee. The board has a diverse range of skills and experience, including former regulators, industry experts, and academics.\", \"beneficial_owners\": [\"BlackRock Inc (8.7%)\", \"Vanguard Group (6.2%)\", \"Capital Group (5.1%)\", \"Fidelity International (4.8%)\", \"Wellington Management (4.3%)\", \"Norges Bank Investment Management (3.9%)\", \"Founder shareholders (3.1%)\"], \"it_security_measures\": null, \"prior_regulatory_actions\": \"No material findings from supervisory reviews, with some minor documentation recommendations that have been remediated.\", \"data_handling_practices\": null, \"customer_complaint_process\": null, \"key_risks_self_declared\": [\"Country/geographic risk\", \"Customer risk\"], \"missing_information\": [\"Capital adequacy information\", \"IT security measures\", \"Data handling practices\", \"Customer complaint process\"]}"
+  },
+  "input_hash": "ea8db926564e71afe14df9b414ebc7805aa40ede6950a7ae94bbbdad0b9970ba",
+  "documents_processed": [
+    "DOC-001",
+    "DOC-002",
+    "DOC-003"
+  ],
+  "llm_calls_made": 2,
+  "warnings": [
+    "Document globaltrade_business_plan.txt truncated",
+    "Document globaltrade_aml_policy.txt truncated",
+    "Document globaltrade_governance.txt truncated"
+  ],
+  "reviewer_id": null,
+  "reviewer_override_level": null,
+  "reviewer_notes": null,
+  "reviewed_at": null
+}

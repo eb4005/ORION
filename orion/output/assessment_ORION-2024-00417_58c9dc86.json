@@ -1,0 +1,136 @@
+{
+  "assessment_id": "58c9dc86-82ba-4564-bf26-dfd82e37a30a",
+  "submission_id": "ORION-2024-00417",
+  "applicant_name": "NovaPay Financial Technologies Ltd",
+  "assessed_at": "2026-06-03T20:38:25.524120+00:00",
+  "pipeline_version": "1.0.0",
+  "dimension_ratings": [
+    {
+      "dimension": "financial_stability",
+      "score": 2.0,
+      "confidence": 0.8,
+      "rationale": "The applicant has a capital adequacy ratio of 14.2%, exceeding the minimum requirement of 8%, and maintains a minimum liquidity buffer of 3 months operating expenses. However, the revenue and shareholder equity could be considered relatively low given the scope of activities. Evidence from capital_adequacy_notes supports this assessment.",
+      "evidence_refs": [
+        "capital_adequacy_notes"
+      ]
+    },
+    {
+      "dimension": "aml_cft_compliance",
+      "score": 4.0,
+      "confidence": 0.7,
+      "rationale": "The applicant has an AML/CFT policy in place, a designated MLRO, and implements standard CDD and enhanced due diligence for high-risk customers. However, the effectiveness of these controls in practice is not explicitly demonstrated. Evidence from aml_controls_described supports this assessment.",
+      "evidence_refs": [
+        "aml_controls_described"
+      ]
+    },
+    {
+      "dimension": "governance_integrity",
+      "score": 5.0,
+      "confidence": 0.6,
+      "rationale": "The board composition includes independent non-executive directors, but there is a vacant position for a second independent NED, which may impact the balance of the board. The presence of beneficial owners who are also executive directors could pose a conflict of interest. Evidence from governance_structure and beneficial_owners supports this assessment.",
+      "evidence_refs": [
+        "governance_structure",
+        "beneficial_owners"
+      ]
+    },
+    {
+      "dimension": "operational_resilience",
+      "score": 6.0,
+      "confidence": 0.5,
+      "rationale": "The applicant has a core processing system with a disaster recovery site, an uptime SLA of 99.95%, and is pursuing ISO 27001 certification. However, the last penetration test was several months ago, and there is no explicit description of business continuity planning or a customer complaint process. Evidence from it_security_measures supports this assessment.",
+      "evidence_refs": [
+        "it_security_measures"
+      ]
+    },
+    {
+      "dimension": "regulatory_track_record",
+      "score": 1.0,
+      "confidence": 0.9,
+      "rationale": "The applicant has no prior regulatory actions against it and has self-reported a minor operational incident that was resolved satisfactorily. This demonstrates a proactive and compliant approach to regulatory matters. Evidence from prior_regulatory_actions supports this assessment.",
+      "evidence_refs": [
+        "prior_regulatory_actions"
+      ]
+    },
+    {
+      "dimension": "data_privacy",
+      "score": 3.0,
+      "confidence": 0.8,
+      "rationale": "The applicant retains all CDD and transaction records for a minimum of 7 years, stores them in encrypted form, and uses a RegZone Alpha-domiciled data centre. However, the overall data handling practices could be more comprehensively described. Evidence from data_handling_practices supports this assessment.",
+      "evidence_refs": [
+        "data_handling_practices"
+      ]
+    },
+    {
+      "dimension": "market_conduct",
+      "score": 6.0,
+      "confidence": 0.4,
+      "rationale": "There is limited information provided about the applicant's market conduct practices, such as how it ensures fair treatment of customers or handles customer complaints. The absence of explicit descriptions of these practices raises concerns. Evidence from customer_complaint_process supports this assessment.",
+      "evidence_refs": [
+        "customer_complaint_process"
+      ]
+    }
+  ],
+  "composite_score": 3.85,
+  "composite_method": "weighted_mean",
+  "recommended_authorization": "PROVISIONAL",
+  "authorization_rationale": "Blocking clarifications required before full assessment: Could you provide a detailed description of your business continuity plan, inclu...; Please provide a comprehensive overview of your customer complaint process, incl...",
+  "clarification_questions": [
+    {
+      "question_id": "445a0de9",
+      "dimension": "governance_integrity",
+      "question": "Can you provide an update on the status of filling the vacant independent non-executive director position and how this vacancy is currently being managed?",
+      "priority": "MEDIUM",
+      "blocking": false
+    },
+    {
+      "question_id": "8e398b9e",
+      "dimension": "operational_resilience",
+      "question": "Could you provide a detailed description of your business continuity plan, including how you would manage a significant operational disruption and ensure continuity of services to your customers?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "d04d4bbd",
+      "dimension": "market_conduct",
+      "question": "Please provide a comprehensive overview of your customer complaint process, including how complaints are handled, resolved, and recorded, to ensure fair treatment of customers.",
+      "priority": "HIGH",
+      "blocking": true
+    }
+  ],
+  "blocking_questions_count": 2,
+  "extracted_facts": {
+    "capital_adequacy_notes": "Current shareholder equity: $2.1M, Safeguarded client funds: $3.4M, Capital adequacy ratio: 14.2% (against 8% minimum requirement), Minimum liquidity buffer: 3 months operating expenses (~$850,000)",
+    "aml_controls_described": "AML/CFT policy in place, MLRO: Sunita Patel, Standard CDD for all customers, Enhanced Due Diligence for high-risk customers, Automated transaction monitoring system, Sanctions screening on all payment instructions",
+    "governance_structure": "Board composition: 5 directors (3 executive, 2 independent non-executive), CEO: Alexandra Mercer, CTO: Dmitri Volkov, Independent Non-Executive Directors: Helena Brandt, James Okonkwo, Vacant second Independent NED position",
+    "beneficial_owners": [
+      "Apex Ventures II LP (42%)",
+      "Mercer Family Holdings Ltd (19%) - Alexandra Mercer beneficial owner (100%)",
+      "Volkov Digital Solutions O\u00dc (15%) - Dmitri Volkov beneficial owner (100%)"
+    ],
+    "it_security_measures": "Core processing: AWS eu-west-1 (primary) and eu-central-1 (DR), Uptime SLA: 99.95%, Last penetration test: September 2024, ISO 27001 certification in progress",
+    "prior_regulatory_actions": "None, self-reported minor operational incident (payment processing delay) to RegZone Alpha Supervisor in March 2024, resolved satisfactorily",
+    "data_handling_practices": "All CDD and transaction records retained for minimum 7 years, Records stored in encrypted form in RegZone Alpha-domiciled data centre",
+    "customer_complaint_process": "Not explicitly described in the provided documents",
+    "key_risks_self_declared": [
+      "FX volatility",
+      "crypto price risk",
+      "operational downtime"
+    ],
+    "missing_information": [
+      "Customer complaint process"
+    ],
+    "raw_llm_response": "{\"capital_adequacy_notes\": \"Current shareholder equity: $2.1M, Safeguarded client funds: $3.4M, Capital adequacy ratio: 14.2% (against 8% minimum requirement), Minimum liquidity buffer: 3 months operating expenses (~$850,000)\", \"aml_controls_described\": \"AML/CFT policy in place, MLRO: Sunita Patel, Standard CDD for all customers, Enhanced Due Diligence for high-risk customers, Automated transaction monitoring system, Sanctions screening on all payment instructions\", \"governance_structure\": \"Board composition: 5 directors (3 executive, 2 independent non-executive), CEO: Alexandra Mercer, CTO: Dmitri Volkov, Independent Non-Executive Directors: Helena Brandt, James Okonkwo, Vacant second Independent NED position\", \"beneficial_owners\": [\"Apex Ventures II LP (42%)\", \"Mercer Family Holdings Ltd (19%) - Alexandra Mercer beneficial owner (100%)\", \"Volkov Digital Solutions O\\u00dc (15%) - Dmitri Volkov beneficial owner (100%)\"], \"it_security_measures\": \"Core processing: AWS eu-west-1 (primary) and eu-central-1 (DR), Uptime SLA: 99.95%, Last penetration test: September 2024, ISO 27001 certification in progress\", \"prior_regulatory_actions\": \"None, self-reported minor operational incident (payment processing delay) to RegZone Alpha Supervisor in March 2024, resolved satisfactorily\", \"data_handling_practices\": \"All CDD and transaction records retained for minimum 7 years, Records stored in encrypted form in RegZone Alpha-domiciled data centre\", \"customer_complaint_process\": \"Not explicitly described in the provided documents\", \"key_risks_self_declared\": [\"FX volatility\", \"crypto price risk\", \"operational downtime\"], \"missing_information\": [\"Customer complaint process\"]}"
+  },
+  "input_hash": "154ee9054a08581e135525da4eab26a55e32fe358f9eb1df376e9bd3e3c325b7",
+  "documents_processed": [
+    "DOC-001",
+    "DOC-002",
+    "DOC-003"
+  ],
+  "llm_calls_made": 2,
+  "warnings": [],
+  "reviewer_id": null,
+  "reviewer_override_level": null,
+  "reviewer_notes": null,
+  "reviewed_at": null
+}

@@ -1,0 +1,62 @@
+NOVAPAY FINANCIAL TECHNOLOGIES LTD
+CORPORATE GOVERNANCE FRAMEWORK AND OWNERSHIP STRUCTURE
+October 2024
+
+1. CORPORATE STRUCTURE
+NovaPay Financial Technologies Ltd is incorporated in RegZone Alpha.
+Company registration number: RZA-2021-04417
+
+Ultimate Beneficial Owners (>10% shareholding):
+ - Apex Ventures II LP (registered Cayman Islands): 42% — represented by Alexandra Mercer
+ - Mercer Family Holdings Ltd (UK): 19% — Alexandra Mercer beneficial owner (100%)
+ - Volkov Digital Solutions OÜ (Estonia): 15% — Dmitri Volkov beneficial owner (100%)
+ - Employee option pool (unvested): 12%
+ - Other institutional investors: 12%
+
+NOTE: Apex Ventures II LP is a regulated venture capital fund. LP investors include
+institutional pension funds. NovaPay has provided ORION with the Apex Ventures II
+fund prospectus and LP registry on a confidential basis (separate secure submission).
+
+2. BOARD COMPOSITION
+ - Alexandra Mercer — Executive Director & CEO
+ - Dmitri Volkov — Executive Director & CTO
+ - Helena Brandt — Independent Non-Executive Director (Chair, Audit & Risk Committee)
+ - James Okonkwo — Independent Non-Executive Director (remuneration experience)
+ - Vacant — Second Independent NED position (recruitment underway, expected Q1 2025)
+
+Board quorum: 3 directors including at least 1 NED.
+Board meetings: 6 scheduled per year; additional extraordinary meetings as required.
+Last board meeting minutes available upon request.
+
+3. FIT AND PROPER
+All directors and senior managers have completed fit-and-proper declarations.
+No criminal convictions, bankruptcy proceedings, or prior regulatory sanctions
+have been disclosed for any board member or senior manager.
+Background checks conducted by Kroll Associates (September 2024).
+
+4. CONFLICTS OF INTEREST
+A Conflicts of Interest Register is maintained by the Company Secretary.
+Alexandra Mercer has disclosed a directorship at Mercer Family Holdings Ltd.
+No other material conflicts identified.
+Conflict management procedure: recusal from relevant board decisions.
+
+5. REMUNERATION
+Remuneration policy aligned with risk management objectives.
+Variable pay capped at 100% of fixed pay for material risk takers.
+Deferred compensation: 40% of variable pay deferred 3 years for senior management.
+No guaranteed bonuses in year 1 of engagement.
+
+6. REGULATORY HISTORY
+NovaPay has not been subject to any enforcement action, fine, censure, or
+license revocation in any jurisdiction.
+The company self-reported a minor operational incident (payment processing delay)
+to the RegZone Alpha Supervisor in March 2024; resolved satisfactorily.
+
+7. OUTSOURCING
+Critical outsourced functions:
+ - Core banking ledger: Modulr Finance (FCA regulated, UK)
+ - Cloud infrastructure: Amazon Web Services (AWS)
+ - Sanctions screening data: LexisNexis Risk Solutions
+ - Penetration testing: CyberShield Ltd (annual)
+All material outsourcing arrangements have written contracts reviewed by legal counsel.
+Business Continuity Plans cover failure of each critical vendor.

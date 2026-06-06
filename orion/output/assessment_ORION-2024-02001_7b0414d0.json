@@ -1,0 +1,145 @@
+{
+  "assessment_id": "7b0414d0-ddaa-4ab0-8cef-d50ad88f2aba",
+  "submission_id": "ORION-2024-02001",
+  "applicant_name": "GlobalTrade Infrastructure Holdings PLC",
+  "assessed_at": "2026-06-05T10:19:38.209675+00:00",
+  "pipeline_version": "1.0.0",
+  "dimension_ratings": [
+    {
+      "dimension": "financial_stability",
+      "score": 6.0,
+      "confidence": 0.4,
+      "rationale": "The applicant has a significant revenue and a large number of employees, but there is no information provided about its capital adequacy, which raises concerns about its financial stability. The existing licenses and certifications suggest a level of financial stability, but the lack of specific information about capital adequacy is a significant gap. The applicant's long history of operation and listing on the LSE Main Market also suggest a level of financial stability.",
+      "evidence_refs": [
+        "applicant summary"
+      ]
+    },
+    {
+      "dimension": "aml_cft_compliance",
+      "score": 8.0,
+      "confidence": 0.2,
+      "rationale": "There is no information provided about the applicant's AML/CFT controls, which is a significant gap. The existing licenses and certifications suggest some level of compliance, but the lack of specific information about AML/CFT controls is a concern. The applicant's operation in multiple jurisdictions also increases the risk of non-compliance.",
+      "evidence_refs": [
+        "extracted facts"
+      ]
+    },
+    {
+      "dimension": "governance_integrity",
+      "score": 7.0,
+      "confidence": 0.3,
+      "rationale": "There is no information provided about the applicant's governance structure or beneficial owners, which raises concerns about its governance integrity. The existing licenses and certifications suggest some level of governance integrity, but the lack of specific information about governance structure and beneficial owners is a significant gap. The applicant's listing on the LSE Main Market also suggests a level of governance integrity.",
+      "evidence_refs": [
+        "extracted facts"
+      ]
+    },
+    {
+      "dimension": "operational_resilience",
+      "score": 5.0,
+      "confidence": 0.5,
+      "rationale": "The applicant has existing certifications such as ISO 27001 and SOC 2 Type II, which suggest some level of operational resilience. However, there is no information provided about its IT security measures or business continuity plans, which is a gap. The applicant's long history of operation also suggests a level of operational resilience.",
+      "evidence_refs": [
+        "applicant summary"
+      ]
+    },
+    {
+      "dimension": "regulatory_track_record",
+      "score": 4.0,
+      "confidence": 0.6,
+      "rationale": "The applicant has a long history of existing licenses and certifications, which suggests a good regulatory track record. However, there is no information provided about prior regulatory actions, which is a gap. The applicant's operation in multiple jurisdictions also increases the risk of regulatory non-compliance.",
+      "evidence_refs": [
+        "applicant summary"
+      ]
+    },
+    {
+      "dimension": "data_privacy",
+      "score": 8.0,
+      "confidence": 0.2,
+      "rationale": "There is no information provided about the applicant's data handling practices, which is a significant gap. The existing certifications such as ISO 27001 and SOC 2 Type II suggest some level of data privacy, but the lack of specific information about data handling practices is a concern. The applicant's operation in multiple jurisdictions also increases the risk of non-compliance.",
+      "evidence_refs": [
+        "extracted facts"
+      ]
+    },
+    {
+      "dimension": "market_conduct",
+      "score": 6.0,
+      "confidence": 0.4,
+      "rationale": "There is no information provided about the applicant's customer complaint process, which is a gap. The existing licenses and certifications suggest some level of market conduct, but the lack of specific information about customer complaint process is a concern. The applicant's long history of operation and listing on the LSE Main Market also suggest a level of market conduct.",
+      "evidence_refs": [
+        "extracted facts"
+      ]
+    }
+  ],
+  "composite_score": 6.45,
+  "composite_method": "weighted_mean",
+  "recommended_authorization": "PROVISIONAL",
+  "authorization_rationale": "Blocking clarifications required before full assessment: Can you provide information about your capital adequacy, including your capital ...; Can you provide details about your AML/CFT controls, including your risk assessm...; Can you provide information about your governance structure, including your boar...",
+  "clarification_questions": [
+    {
+      "question_id": "e61aef95",
+      "dimension": "financial_stability",
+      "question": "Can you provide information about your capital adequacy, including your capital structure and any relevant ratios?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "71b49cd3",
+      "dimension": "aml_cft_compliance",
+      "question": "Can you provide details about your AML/CFT controls, including your risk assessment, customer due diligence, and suspicious transaction reporting processes?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "9de19d63",
+      "dimension": "governance_integrity",
+      "question": "Can you provide information about your governance structure, including your board composition, executive management, and beneficial owners?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "08333857",
+      "dimension": "data_privacy",
+      "question": "Can you provide details about your data handling practices, including your data collection, storage, and protection policies?",
+      "priority": "MEDIUM",
+      "blocking": false
+    },
+    {
+      "question_id": "06bc7e90",
+      "dimension": "operational_resilience",
+      "question": "Can you provide information about your IT security measures and business continuity plans, including your disaster recovery and incident response procedures?",
+      "priority": "MEDIUM",
+      "blocking": false
+    }
+  ],
+  "blocking_questions_count": 3,
+  "extracted_facts": {
+    "capital_adequacy_notes": null,
+    "aml_controls_described": null,
+    "governance_structure": null,
+    "beneficial_owners": null,
+    "it_security_measures": null,
+    "prior_regulatory_actions": null,
+    "data_handling_practices": null,
+    "customer_complaint_process": null,
+    "key_risks_self_declared": null,
+    "missing_information": [
+      "EXTRACTION FAILED \u2014 manual review required"
+    ],
+    "raw_llm_response": "LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  "input_hash": "ea8db926564e71afe14df9b414ebc7805aa40ede6950a7ae94bbbdad0b9970ba",
+  "documents_processed": [
+    "DOC-001",
+    "DOC-002",
+    "DOC-003"
+  ],
+  "llm_calls_made": 1,
+  "warnings": [
+    "Document globaltrade_business_plan.txt truncated",
+    "Document globaltrade_aml_policy.txt truncated",
+    "Document globaltrade_governance.txt truncated"
+  ],
+  "reviewer_id": null,
+  "reviewer_override_level": null,
+  "reviewer_notes": null,
+  "reviewed_at": null
+}

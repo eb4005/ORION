@@ -1,0 +1,79 @@
+{
+  "submission_id": "ORION-2024-01205",
+  "applicant_name": "Sterling Trust Payments PLC",
+  "applicant_legal_entity_type": "Public Limited Company",
+  "jurisdiction": "RegZone Alpha",
+  "declared_activities": [
+    "payment_processing",
+    "treasury_management",
+    "regulatory_reporting",
+    "open_banking_gateway"
+  ],
+  "estimated_annual_revenue_usd": 42000000,
+  "num_employees": 285,
+  "existing_licenses": [
+    "UK FCA Authorized Payment Institution (since 2016)",
+    "AIM Listed (London Stock Exchange, since 2020)",
+    "PCI DSS Level 1 Compliant",
+    "ISO 27001 Certified (since 2019)"
+  ],
+  "principal_officers": [
+    {
+      "name": "Catherine Wu",
+      "role": "CEO",
+      "nationality": "British",
+      "years_in_fintech": 15
+    },
+    {
+      "name": "Robert Okafor",
+      "role": "CFO",
+      "nationality": "British-Nigerian",
+      "years_in_fintech": 20,
+      "certifications": ["ACA", "CFA"]
+    },
+    {
+      "name": "Dr. Sarah Chen",
+      "role": "CRO",
+      "nationality": "British",
+      "years_in_fintech": 20,
+      "certifications": ["FRM", "PRM"]
+    },
+    {
+      "name": "Jonathan Clarke",
+      "role": "MLRO",
+      "nationality": "British",
+      "years_in_fintech": 18,
+      "certifications": ["CAMS", "ICA Advanced Certificate"]
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "DOC-001",
+      "filename": "sterling_business_plan.txt",
+      "storage_path": "test_lowrisk/sterling_business_plan.txt",
+      "doc_type": "txt",
+      "description": "Business plan and financial projections"
+    },
+    {
+      "doc_id": "DOC-002",
+      "filename": "sterling_aml_policy.txt",
+      "storage_path": "test_lowrisk/sterling_aml_policy.txt",
+      "doc_type": "txt",
+      "description": "AML/CFT Policy and Procedures Manual v8.1"
+    },
+    {
+      "doc_id": "DOC-003",
+      "filename": "sterling_governance.txt",
+      "storage_path": "test_lowrisk/sterling_governance.txt",
+      "doc_type": "txt",
+      "description": "Corporate governance framework and ownership structure"
+    }
+  ],
+  "submitted_at": "2024-11-10T10:00:00Z",
+  "additional_metadata": {
+    "submission_channel": "ORION_PORTAL",
+    "application_type": "NEW_AUTHORIZATION",
+    "application_fee_paid": true,
+    "preferred_review_timeline": "standard"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "assessment_id": "189bdce7-946b-4774-8085-9ec67e2f6ad7",
+  "submission_id": "ORION-2024-01567",
+  "applicant_name": "ArcFinance Solutions GmbH",
+  "assessed_at": "2026-06-06T10:39:55.384538+00:00",
+  "pipeline_version": "1.0.0",
+  "dimension_ratings": [
+    {
+      "dimension": "financial_stability",
+      "score": 8.0,
+      "confidence": 0.2,
+      "rationale": "The applicant's revenue and employee count suggest a certain level of financial stability, but the lack of information on capital adequacy and key risks is concerning. Without explicit details on financial health, it's challenging to assess stability accurately.",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "aml_cft_compliance",
+      "score": 9.0,
+      "confidence": 0.1,
+      "rationale": "There is no information provided on AML/CFT controls, which raises significant concerns about the applicant's ability to comply with anti-money laundering and combating the financing of terrorism regulations.",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "governance_integrity",
+      "score": 8.0,
+      "confidence": 0.1,
+      "rationale": "The absence of details on governance structure and beneficial owners makes it difficult to assess the integrity of the applicant's governance. This lack of transparency is a significant risk factor.",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "operational_resilience",
+      "score": 7.0,
+      "confidence": 0.2,
+      "rationale": "While the applicant holds an ISO 27001 certification, which suggests some level of operational resilience, the lack of information on IT security measures and business continuity plans is a concern.",
+      "evidence_refs": [
+        "ISO 27001 Certified (since 2022)"
+      ]
+    },
+    {
+      "dimension": "regulatory_track_record",
+      "score": 4.0,
+      "confidence": 0.5,
+      "rationale": "The applicant has a BaFin Payment Institution License since 2020, which indicates a relatively good regulatory track record. However, the absence of information on prior regulatory actions prevents a more comprehensive assessment.",
+      "evidence_refs": [
+        "BaFin Payment Institution License (since 2020)"
+      ]
+    },
+    {
+      "dimension": "data_privacy",
+      "score": 8.0,
+      "confidence": 0.1,
+      "rationale": "The lack of information on data handling practices and customer complaint processes raises concerns about the applicant's commitment to data privacy and customer protection.",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "market_conduct",
+      "score": 6.0,
+      "confidence": 0.2,
+      "rationale": "While there is no direct evidence of poor market conduct, the absence of information on customer complaint processes and key risks suggests potential gaps in the applicant's market conduct practices.",
+      "evidence_refs": []
+    }
+  ],
+  "composite_score": 7.6,
+  "composite_method": "weighted_mean",
+  "recommended_authorization": "PROVISIONAL",
+  "authorization_rationale": "Blocking clarifications required before full assessment: Can you provide detailed financial statements, including capital adequacy ratios...; What AML/CFT controls and procedures are in place, and how are they implemented ...; Can you provide a detailed governance structure, including information on benefi...",
+  "clarification_questions": [
+    {
+      "question_id": "d0d247a0",
+      "dimension": "financial_stability",
+      "question": "Can you provide detailed financial statements, including capital adequacy ratios, to demonstrate financial stability?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "89e119a7",
+      "dimension": "aml_cft_compliance",
+      "question": "What AML/CFT controls and procedures are in place, and how are they implemented and monitored?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "76eb3c6e",
+      "dimension": "governance_integrity",
+      "question": "Can you provide a detailed governance structure, including information on beneficial owners and their roles?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "47a3c356",
+      "dimension": "operational_resilience",
+      "question": "What IT security measures and business continuity plans are in place to ensure operational resilience?",
+      "priority": "MEDIUM",
+      "blocking": false
+    },
+    {
+      "question_id": "92017776",
+      "dimension": "regulatory_track_record",
+      "question": "Have there been any prior regulatory actions or compliance issues, and if so, how were they addressed?",
+      "priority": "MEDIUM",
+      "blocking": false
+    },
+    {
+      "question_id": "529d9d69",
+      "dimension": "data_privacy",
+      "question": "What data handling practices and customer complaint processes are in place to protect customer data and ensure privacy?",
+      "priority": "HIGH",
+      "blocking": true
+    }
+  ],
+  "blocking_questions_count": 4,
+  "extracted_facts": {
+    "capital_adequacy_notes": null,
+    "aml_controls_described": null,
+    "governance_structure": null,
+    "beneficial_owners": null,
+    "it_security_measures": null,
+    "prior_regulatory_actions": null,
+    "data_handling_practices": null,
+    "customer_complaint_process": null,
+    "key_risks_self_declared": null,
+    "missing_information": [
+      "EXTRACTION FAILED \u2014 manual review required"
+    ],
+    "raw_llm_response": "LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  "input_hash": "1d8f9660e79d7564a48af85257f17db2786d2fed31ac6aa711b0e0c6d6c40ec8",
+  "documents_processed": [
+    "DOC-001",
+    "DOC-002",
+    "DOC-003"
+  ],
+  "llm_calls_made": 1,
+  "warnings": [],
+  "reviewer_id": null,
+  "reviewer_override_level": null,
+  "reviewer_notes": null,
+  "reviewed_at": null
+}

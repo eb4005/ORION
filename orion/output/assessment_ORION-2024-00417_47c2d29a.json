@@ -1,0 +1,146 @@
+{
+  "assessment_id": "47c2d29a-842c-4697-a14d-1c7f51cd14b1",
+  "submission_id": "ORION-2024-00417",
+  "applicant_name": "NovaPay Financial Technologies Ltd",
+  "assessed_at": "2026-06-05T09:23:42.622325+00:00",
+  "pipeline_version": "1.0.0",
+  "dimension_ratings": [
+    {
+      "dimension": "financial_stability",
+      "score": 2.0,
+      "confidence": 0.8,
+      "rationale": "The applicant has a capital adequacy ratio of 14.2%, exceeding the minimum requirement of 8%, and maintains a minimum liquidity buffer of 3 months operating expenses. However, the revenue and shareholder equity could be considered relatively low given the scope of activities. Evidence from capital adequacy notes and revenue information supports this assessment.",
+      "evidence_refs": [
+        "capital_adequacy_notes",
+        "applicant summary"
+      ]
+    },
+    {
+      "dimension": "aml_cft_compliance",
+      "score": 4.0,
+      "confidence": 0.7,
+      "rationale": "The applicant has an AML/CFT policy in place, including standard CDD for all customers and enhanced due diligence for high-risk customers. However, the effectiveness of these controls and the automated transaction monitoring system is not fully evidenced. The presence of an MLRO and SAR filing process is a positive indicator. Evidence from AML controls description supports this assessment.",
+      "evidence_refs": [
+        "aml_controls_described"
+      ]
+    },
+    {
+      "dimension": "governance_integrity",
+      "score": 5.0,
+      "confidence": 0.6,
+      "rationale": "The board composition includes independent non-executive directors, which is a positive governance practice. However, the vacant second Independent NED position raises concerns about the balance and independence of the board. The beneficial ownership structure, with key executives also being significant shareholders, may pose potential conflicts of interest. Evidence from governance structure and beneficial owners supports this assessment.",
+      "evidence_refs": [
+        "governance_structure",
+        "beneficial_owners"
+      ]
+    },
+    {
+      "dimension": "operational_resilience",
+      "score": 6.0,
+      "confidence": 0.7,
+      "rationale": "The applicant has a core processing system with a disaster recovery site, an uptime SLA of 99.95%, and is pursuing ISO 27001 certification. However, the last penetration test was in September 2024, and there was a self-reported minor operational incident. The IT security measures are generally robust but could be improved with more frequent testing and a completed ISO certification. Evidence from IT security measures and prior regulatory actions supports this assessment.",
+      "evidence_refs": [
+        "it_security_measures",
+        "prior_regulatory_actions"
+      ]
+    },
+    {
+      "dimension": "regulatory_track_record",
+      "score": 1.0,
+      "confidence": 0.9,
+      "rationale": "The applicant has no prior regulatory actions against it and has self-reported a minor operational incident to the RegZone Alpha Supervisor, which was resolved satisfactorily. This indicates a proactive and compliant approach to regulatory matters. Evidence from prior regulatory actions supports this assessment.",
+      "evidence_refs": [
+        "prior_regulatory_actions"
+      ]
+    },
+    {
+      "dimension": "data_privacy",
+      "score": 3.0,
+      "confidence": 0.8,
+      "rationale": "The applicant retains all CDD and transaction records for a minimum of 7 years, stores them in encrypted form, and uses a RegZone Alpha-domiciled data centre. However, the data handling practices could be more detailed, especially regarding customer consent and data subject rights. Evidence from data handling practices supports this assessment.",
+      "evidence_refs": [
+        "data_handling_practices"
+      ]
+    },
+    {
+      "dimension": "market_conduct",
+      "score": 6.0,
+      "confidence": 0.5,
+      "rationale": "The applicant's market conduct is not extensively detailed in the provided documents. The absence of a described customer complaint process raises concerns about how the applicant handles customer grievances and potential misconduct. The self-declared key risks include FX volatility and crypto price risk, which are relevant to market conduct, but more information on risk management strategies is needed. Evidence from customer complaint process and key risks self-declared supports this assessment.",
+      "evidence_refs": [
+        "customer_complaint_process",
+        "key_risks_self_declared"
+      ]
+    }
+  ],
+  "composite_score": 3.85,
+  "composite_method": "weighted_mean",
+  "recommended_authorization": "PROVISIONAL",
+  "authorization_rationale": "Blocking clarifications required before full assessment: Please provide a detailed description of the customer complaint process, includi...",
+  "clarification_questions": [
+    {
+      "question_id": "021a9180",
+      "dimension": "governance_integrity",
+      "question": "Can you provide an update on the status of filling the vacant Independent Non-Executive Director position and how the board ensures independence in decision-making?",
+      "priority": "MEDIUM",
+      "blocking": false
+    },
+    {
+      "question_id": "5874cad9",
+      "dimension": "operational_resilience",
+      "question": "What measures are in place to ensure the continuity of operations in the event of an extended outage of the primary or disaster recovery site, and how often are business continuity plans reviewed and updated?",
+      "priority": "MEDIUM",
+      "blocking": false
+    },
+    {
+      "question_id": "04eb75f8",
+      "dimension": "market_conduct",
+      "question": "Please provide a detailed description of the customer complaint process, including how complaints are handled, resolved, and recorded, and what provisions are in place for customer redress?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "846716ff",
+      "dimension": "aml_cft_compliance",
+      "question": "Can you provide more information on the effectiveness of the automated transaction monitoring system, including any false positive rates, and how the MLRO oversees and reports on AML/CFT compliance?",
+      "priority": "MEDIUM",
+      "blocking": false
+    }
+  ],
+  "blocking_questions_count": 1,
+  "extracted_facts": {
+    "capital_adequacy_notes": "Current shareholder equity: $2.1M, Safeguarded client funds: $3.4M, Capital adequacy ratio: 14.2% (against 8% minimum requirement), Minimum liquidity buffer: 3 months operating expenses (~$850,000)",
+    "aml_controls_described": "AML/CFT policy in place, MLRO: Sunita Patel, Standard CDD for all customers, Enhanced Due Diligence for high-risk customers, Automated transaction monitoring system, SAR filing within required timeframes",
+    "governance_structure": "Board composition: 5 members (3 executive, 2 independent non-executive), CEO: Alexandra Mercer, CTO: Dmitri Volkov, Independent Non-Executive Directors: Helena Brandt, James Okonkwo, Vacant second Independent NED position",
+    "beneficial_owners": [
+      "Apex Ventures II LP (42%)",
+      "Mercer Family Holdings Ltd (19%) - Alexandra Mercer beneficial owner (100%)",
+      "Volkov Digital Solutions O\u00dc (15%) - Dmitri Volkov beneficial owner (100%)"
+    ],
+    "it_security_measures": "Core processing: AWS eu-west-1 (primary) and eu-central-1 (DR), Uptime SLA: 99.95%, Last penetration test: September 2024, ISO 27001 certification in progress",
+    "prior_regulatory_actions": "None, self-reported minor operational incident (payment processing delay) to RegZone Alpha Supervisor in March 2024; resolved satisfactorily",
+    "data_handling_practices": "All CDD and transaction records retained for minimum 7 years, Records stored in encrypted form in RegZone Alpha-domiciled data centre",
+    "customer_complaint_process": "Not explicitly described in the provided documents",
+    "key_risks_self_declared": [
+      "FX volatility",
+      "crypto price risk",
+      "operational downtime"
+    ],
+    "missing_information": [
+      "Customer complaint process"
+    ],
+    "raw_llm_response": "{\"capital_adequacy_notes\": \"Current shareholder equity: $2.1M, Safeguarded client funds: $3.4M, Capital adequacy ratio: 14.2% (against 8% minimum requirement), Minimum liquidity buffer: 3 months operating expenses (~$850,000)\", \"aml_controls_described\": \"AML/CFT policy in place, MLRO: Sunita Patel, Standard CDD for all customers, Enhanced Due Diligence for high-risk customers, Automated transaction monitoring system, SAR filing within required timeframes\", \"governance_structure\": \"Board composition: 5 members (3 executive, 2 independent non-executive), CEO: Alexandra Mercer, CTO: Dmitri Volkov, Independent Non-Executive Directors: Helena Brandt, James Okonkwo, Vacant second Independent NED position\", \"beneficial_owners\": [\"Apex Ventures II LP (42%)\", \"Mercer Family Holdings Ltd (19%) - Alexandra Mercer beneficial owner (100%)\", \"Volkov Digital Solutions O\\u00dc (15%) - Dmitri Volkov beneficial owner (100%)\"], \"it_security_measures\": \"Core processing: AWS eu-west-1 (primary) and eu-central-1 (DR), Uptime SLA: 99.95%, Last penetration test: September 2024, ISO 27001 certification in progress\", \"prior_regulatory_actions\": \"None, self-reported minor operational incident (payment processing delay) to RegZone Alpha Supervisor in March 2024; resolved satisfactorily\", \"data_handling_practices\": \"All CDD and transaction records retained for minimum 7 years, Records stored in encrypted form in RegZone Alpha-domiciled data centre\", \"customer_complaint_process\": \"Not explicitly described in the provided documents\", \"key_risks_self_declared\": [\"FX volatility\", \"crypto price risk\", \"operational downtime\"], \"missing_information\": [\"Customer complaint process\"]}"
+  },
+  "input_hash": "154ee9054a08581e135525da4eab26a55e32fe358f9eb1df376e9bd3e3c325b7",
+  "documents_processed": [
+    "DOC-001",
+    "DOC-002",
+    "DOC-003"
+  ],
+  "llm_calls_made": 2,
+  "warnings": [],
+  "reviewer_id": null,
+  "reviewer_override_level": null,
+  "reviewer_notes": null,
+  "reviewed_at": null
+}

@@ -1,0 +1,91 @@
+{
+  "submission_id": "ORION-2024-02001",
+  "applicant_name": "GlobalTrade Infrastructure Holdings PLC",
+  "applicant_legal_entity_type": "Public Limited Company",
+  "jurisdiction": "RegZone Alpha",
+  "declared_activities": [
+    "cross_border_payment_processing",
+    "trade_finance_facilitation",
+    "digital_asset_custody",
+    "multi_currency_treasury_management"
+  ],
+  "estimated_annual_revenue_usd": 180000000,
+  "num_employees": 1200,
+  "existing_licenses": [
+    "UK FCA Authorized Payment Institution (since 2008)",
+    "BaFin Payment Institution (since 2020)",
+    "MAS Major Payment Institution (since 2019)",
+    "LSE Main Market Listed (since 2018)",
+    "ISO 27001 Certified (since 2015)",
+    "SOC 2 Type II (since 2017)",
+    "PCI DSS Level 1 (since 2016)"
+  ],
+  "principal_officers": [
+    {
+      "name": "Catherine Zhang",
+      "role": "CEO",
+      "nationality": "British-Chinese",
+      "years_in_fintech": 25
+    },
+    {
+      "name": "David Okafor",
+      "role": "CFO",
+      "nationality": "British-Nigerian",
+      "years_in_fintech": 22,
+      "certifications": [
+        "ACA",
+        "CFA"
+      ]
+    },
+    {
+      "name": "Dr. Maria Santos",
+      "role": "CRO",
+      "nationality": "Portuguese",
+      "years_in_fintech": 18,
+      "certifications": [
+        "FRM",
+        "PRM"
+      ]
+    },
+    {
+      "name": "Robert Hughes",
+      "role": "MLRO",
+      "nationality": "British",
+      "years_in_fintech": 20,
+      "certifications": [
+        "CAMS",
+        "ICA Advanced Certificate"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "DOC-001",
+      "filename": "globaltrade_business_plan.pdf",
+      "storage_path": "test_longdoc/globaltrade_business_plan.pdf",
+      "doc_type": "pdf",
+      "description": "Comprehensive business plan and financial projections (40+ pages PDF)"
+    },
+    {
+      "doc_id": "DOC-002",
+      "filename": "globaltrade_aml_policy.pdf",
+      "storage_path": "test_longdoc/globaltrade_aml_policy.pdf",
+      "doc_type": "pdf",
+      "description": "Group AML/CFT Policy and Procedures Manual (40+ pages PDF)"
+    },
+    {
+      "doc_id": "DOC-003",
+      "filename": "globaltrade_governance.pdf",
+      "storage_path": "test_longdoc/globaltrade_governance.pdf",
+      "doc_type": "pdf",
+      "description": "Corporate governance framework (30+ pages PDF)"
+    }
+  ],
+  "submitted_at": "2024-12-01T09:00:00Z",
+  "additional_metadata": {
+    "submission_channel": "ORION_PORTAL",
+    "application_type": "NEW_AUTHORIZATION",
+    "application_fee_paid": true,
+    "preferred_review_timeline": "standard"
+  }
+}

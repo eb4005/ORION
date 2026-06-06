@@ -1,0 +1,133 @@
+{
+  "assessment_id": "7a98600d-a351-4e5b-ab7e-52c92f547a51",
+  "submission_id": "ORION-2024-01205",
+  "applicant_name": "Sterling Trust Payments PLC",
+  "assessed_at": "2026-06-05T09:56:28.549011+00:00",
+  "pipeline_version": "1.0.0",
+  "dimension_ratings": [
+    {
+      "dimension": "financial_stability",
+      "score": 2.0,
+      "confidence": 0.9,
+      "rationale": "The applicant has a strong capital adequacy ratio of 22.4%, exceeding the minimum requirement of 8%, and maintains a minimum liquidity buffer of 12 months operating expenses. The investment grade credit rating of BBB+ from Fitch also supports financial stability. Evidence from capital_adequacy_notes and existing_licenses supports this assessment.",
+      "evidence_refs": [
+        "capital_adequacy_notes",
+        "existing_licenses"
+      ]
+    },
+    {
+      "dimension": "aml_cft_compliance",
+      "score": 3.0,
+      "confidence": 0.8,
+      "rationale": "The applicant has a zero-tolerance approach to money laundering and terrorist financing, with Customer Due Diligence and Enhanced Due Diligence procedures in place. The use of a transaction monitoring system and annual independent AML audit by Deloitte also supports AML/CFT compliance. However, the lack of detailed information on specific AML/CFT metrics and outcomes reduces confidence. Evidence from aml_controls_described supports this assessment.",
+      "evidence_refs": [
+        "aml_controls_described"
+      ]
+    },
+    {
+      "dimension": "governance_integrity",
+      "score": 2.0,
+      "confidence": 0.9,
+      "rationale": "The applicant has a well-structured board composition with a majority of independent directors, and all directors and senior managers are assessed under the FCA SM&CR. The presence of a Comprehensive Conflicts of Interest Policy and a Remuneration Committee chaired by an Independent NED also supports governance integrity. Evidence from governance_structure supports this assessment.",
+      "evidence_refs": [
+        "governance_structure"
+      ]
+    },
+    {
+      "dimension": "operational_resilience",
+      "score": 5.0,
+      "confidence": 0.7,
+      "rationale": "The applicant has implemented various IT security measures, including a private cloud setup, disaster recovery, penetration testing, and certifications such as ISO 27001 and SOC 2 Type II. However, the lack of detailed information on business continuity planning and disaster recovery testing reduces confidence. Evidence from it_security_measures supports this assessment.",
+      "evidence_refs": [
+        "it_security_measures"
+      ]
+    },
+    {
+      "dimension": "regulatory_track_record",
+      "score": 1.0,
+      "confidence": 0.9,
+      "rationale": "The applicant has no enforcement actions, fines, or censures in any jurisdiction, and no material regulatory findings in any supervisory review. The annual ICAAP submission with no capital add-ons imposed also supports a strong regulatory track record. Evidence from prior_regulatory_actions supports this assessment.",
+      "evidence_refs": [
+        "prior_regulatory_actions"
+      ]
+    },
+    {
+      "dimension": "data_privacy",
+      "score": 4.0,
+      "confidence": 0.6,
+      "rationale": "The applicant has implemented various data handling practices, including encrypted and immutable storage, audit trails, and retention of records for a minimum of 10 years. However, the lack of detailed information on data storage and processing practices reduces confidence. Evidence from data_handling_practices supports this assessment.",
+      "evidence_refs": [
+        "data_handling_practices"
+      ]
+    },
+    {
+      "dimension": "market_conduct",
+      "score": 3.0,
+      "confidence": 0.7,
+      "rationale": "The applicant has a dedicated Customer Relations team to handle complaints, with a target resolution of 80% within 5 business days and 100% within 30 days. Quarterly complaint trend analysis reported to the Board also supports market conduct. However, the lack of detailed information on market conduct metrics and outcomes reduces confidence. Evidence from customer_complaint_process supports this assessment.",
+      "evidence_refs": [
+        "customer_complaint_process"
+      ]
+    }
+  ],
+  "composite_score": 2.75,
+  "composite_method": "weighted_mean",
+  "recommended_authorization": "PROVISIONAL",
+  "authorization_rationale": "Blocking clarifications required before full assessment: Can you provide detailed information on business continuity planning and disaste...",
+  "clarification_questions": [
+    {
+      "question_id": "d1a0f580",
+      "dimension": "operational_resilience",
+      "question": "Can you provide detailed information on business continuity planning and disaster recovery testing, including frequency and outcomes of tests?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "fe4615f8",
+      "dimension": "data_privacy",
+      "question": "Can you provide specifics on data storage and processing practices, including locations, security measures, and access controls?",
+      "priority": "MEDIUM",
+      "blocking": false
+    }
+  ],
+  "blocking_questions_count": 1,
+  "extracted_facts": {
+    "capital_adequacy_notes": "Current shareholder equity: $45M, Safeguarded client funds: $180M, Capital adequacy ratio: 22.4% (against 8% minimum requirement), Investment grade credit rating: BBB+ (Fitch, 2024), Minimum liquidity buffer of 12 months operating expenses ($38M) in highly liquid, investment-grade assets",
+    "aml_controls_described": "Zero-tolerance approach to money laundering, terrorist financing, and financial crime, Customer Due Diligence (CDD) and Enhanced Due Diligence (EDD) procedures, Transaction monitoring system (NICE Actimize), Sanctions compliance with real-time screening, Annual independent AML audit by Deloitte",
+    "governance_structure": "Board composition: 7 directors (4 independent, 57% independence), Board committees: Audit, Risk, Remuneration, Nomination, Financial Crime, All directors and senior managers assessed under FCA SM&CR, Comprehensive Conflicts of Interest Policy, Remuneration Committee chaired by Independent NED",
+    "beneficial_owners": [
+      "Fidelity International (8.2%)",
+      "BlackRock (6.1%)",
+      "Baillie Gifford (5.4%)",
+      "Sterling Management Holdings Trust (18%)",
+      "Founding shareholders (20%)"
+    ],
+    "it_security_measures": "Private cloud (IBM Cloud) with dual-region active-active setup, Disaster recovery: RPO < 15 minutes, RTO < 1 hour, Penetration testing: Quarterly by NCC Group, ISO 27001 certified since 2019, SOC 2 Type II certified since 2020, PCI DSS Level 1 compliant",
+    "prior_regulatory_actions": "No enforcement actions, fines, or censures in any jurisdiction, No material regulatory findings in any supervisory review, Annual ICAAP submission: no capital add-ons imposed",
+    "data_handling_practices": "All CDD, transaction, and investigation records retained for minimum 10 years, Records stored in encrypted, immutable format in SOC 2 certified data centres, Full audit trail maintained for all compliance decisions",
+    "customer_complaint_process": "Dedicated Customer Relations team (4 FTE) handles all complaints, Complaints logged in Salesforce Service Cloud with SLA tracking, Target resolution: 80% within 5 business days, 100% within 30 days, Quarterly complaint trend analysis reported to Board",
+    "key_risks_self_declared": [
+      "Money laundering and terrorist financing risk",
+      "Regulatory risk",
+      "Operational risk",
+      "Cybersecurity risk"
+    ],
+    "missing_information": [
+      "Detailed information on data storage and processing practices",
+      "Specifics on business continuity planning and disaster recovery testing"
+    ],
+    "raw_llm_response": "{\"capital_adequacy_notes\": \"Current shareholder equity: $45M, Safeguarded client funds: $180M, Capital adequacy ratio: 22.4% (against 8% minimum requirement), Investment grade credit rating: BBB+ (Fitch, 2024), Minimum liquidity buffer of 12 months operating expenses ($38M) in highly liquid, investment-grade assets\", \"aml_controls_described\": \"Zero-tolerance approach to money laundering, terrorist financing, and financial crime, Customer Due Diligence (CDD) and Enhanced Due Diligence (EDD) procedures, Transaction monitoring system (NICE Actimize), Sanctions compliance with real-time screening, Annual independent AML audit by Deloitte\", \"governance_structure\": \"Board composition: 7 directors (4 independent, 57% independence), Board committees: Audit, Risk, Remuneration, Nomination, Financial Crime, All directors and senior managers assessed under FCA SM&CR, Comprehensive Conflicts of Interest Policy, Remuneration Committee chaired by Independent NED\", \"beneficial_owners\": [\"Fidelity International (8.2%)\", \"BlackRock (6.1%)\", \"Baillie Gifford (5.4%)\", \"Sterling Management Holdings Trust (18%)\", \"Founding shareholders (20%)\"], \"it_security_measures\": \"Private cloud (IBM Cloud) with dual-region active-active setup, Disaster recovery: RPO < 15 minutes, RTO < 1 hour, Penetration testing: Quarterly by NCC Group, ISO 27001 certified since 2019, SOC 2 Type II certified since 2020, PCI DSS Level 1 compliant\", \"prior_regulatory_actions\": \"No enforcement actions, fines, or censures in any jurisdiction, No material regulatory findings in any supervisory review, Annual ICAAP submission: no capital add-ons imposed\", \"data_handling_practices\": \"All CDD, transaction, and investigation records retained for minimum 10 years, Records stored in encrypted, immutable format in SOC 2 certified data centres, Full audit trail maintained for all compliance decisions\", \"customer_complaint_process\": \"Dedicated Customer Relations team (4 FTE) handles all complaints, Complaints logged in Salesforce Service Cloud with SLA tracking, Target resolution: 80% within 5 business days, 100% within 30 days, Quarterly complaint trend analysis reported to Board\", \"key_risks_self_declared\": [\"Money laundering and terrorist financing risk\", \"Regulatory risk\", \"Operational risk\", \"Cybersecurity risk\"], \"missing_information\": [\"Detailed information on data storage and processing practices\", \"Specifics on business continuity planning and disaster recovery testing\"]}"
+  },
+  "input_hash": "26b3d618144bf9999a7dcf88c1b6ba554217b18893b804bf27066d2c3cbe2830",
+  "documents_processed": [
+    "DOC-001",
+    "DOC-002",
+    "DOC-003"
+  ],
+  "llm_calls_made": 2,
+  "warnings": [],
+  "reviewer_id": null,
+  "reviewer_override_level": null,
+  "reviewer_notes": null,
+  "reviewed_at": null
+}

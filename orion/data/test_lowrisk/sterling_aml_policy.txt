@@ -1,0 +1,67 @@
+STERLING TRUST PAYMENTS PLC
+AML/CFT POLICY AND PROCEDURES MANUAL v8.1
+Approved by Board: September 2024 | Next review: March 2025
+
+1. POLICY STATEMENT
+Sterling Trust Payments PLC maintains a zero-tolerance approach to money laundering,
+terrorist financing, and financial crime. This policy is binding on all employees,
+contractors, and agents globally.
+
+2. GOVERNANCE
+Group MLRO: Jonathan Clarke (CAMS, ICA Advanced Certificate, 18 years experience)
+Deputy MLRO: Dr. Amara Williams (CAMS, solicitor)
+Financial Crime team: 12 FTE including 3 qualified investigators
+Board AML Oversight: Financial Crime Committee (meets monthly)
+Independent AML audit: Conducted annually by Deloitte
+
+3. CUSTOMER DUE DILIGENCE (CDD)
+Standard CDD: Required for all customers at onboarding
+ - Electronic identity verification (Onfido integration)
+ - Real-time document verification with liveness checks
+ - Automated sanctions screening (Dow Jones, Refinitiv World-Check) — continuous monitoring
+ - PEP screening at onboarding, on trigger events, and quarterly refresh
+ - Adverse media screening via Factiva integration
+ - Corporate structure verification to UBO level (Companies House, OpenCorporates)
+
+Enhanced Due Diligence (EDD): Triggered for:
+ - High-risk countries (per FATF grey/black list, plus Sterling's internal list)
+ - PEPs, their family members, and close associates
+ - Transactions > $5,000 single or $15,000 cumulative in 30 days
+ - Complex corporate structures with 3+ layers
+ - Any cryptocurrency-related activity
+ - Correspondent banking relationships
+
+EDD measures: Source of wealth and source of funds verification, senior management
+sign-off, monthly transaction review, real-time alerting, annual full re-review.
+
+4. TRANSACTION MONITORING
+System: NICE Actimize (enterprise license) — rule-based, ML scoring, and network analytics
+Model validation: Independently validated by KPMG annually
+Alert volumes (Q3 2024): 2,847 alerts generated, 312 escalated for investigation, 89 SARs filed
+SAR filing (12-month total): 312 SARs filed with relevant FIUs within required timeframes
+False positive optimization program: reduced false positives by 35% since 2023
+Typology library maintained and updated quarterly based on industry intelligence.
+
+5. RECORD KEEPING
+All CDD, transaction, and investigation records retained for minimum 10 years.
+Records stored in encrypted, immutable format in SOC 2 certified data centres.
+Full audit trail maintained for all compliance decisions.
+
+6. TRAINING
+Mandatory AML training for all staff at onboarding and annually (via Skillcast LMS).
+Role-specific advanced training for customer-facing and compliance staff (quarterly).
+Board-level financial crime awareness session: annually.
+Training completion: 100% in 2024. Average assessment score: 92%.
+
+7. INDEPENDENT REVIEWS
+Annual independent AML audit by Deloitte (most recent: July 2024).
+Finding: "Sterling maintains a mature and effective AML/CFT framework. Minor
+recommendations relate to documentation of crypto-related risk assessments."
+All prior findings remediated within agreed timelines.
+
+8. SANCTIONS COMPLIANCE
+Real-time sanctions screening on all payment instructions (inbound and outbound).
+Dual-system screening: Dow Jones and Refinitiv for redundancy.
+Confirmed match escalation to MLRO within 30 minutes (SLA).
+Annual sanctions audit. No sanctions breaches identified in company history.
+OFAC, EU, UN, and HMT lists updated within 24 hours of publication.

@@ -1,0 +1,56 @@
+NOVAPAY FINANCIAL TECHNOLOGIES LTD
+AML/CFT POLICY AND PROCEDURES MANUAL v2.3
+Approved by Board: October 2024 | Next review: October 2025
+
+1. POLICY STATEMENT
+NovaPay is committed to full compliance with applicable Anti-Money Laundering (AML) and
+Counter-Terrorism Financing (CFT) regulations. This policy applies to all employees,
+contractors, and third-party agents.
+
+2. GOVERNANCE
+Money Laundering Reporting Officer (MLRO): Sunita Patel (CAMS, ICA Diploma)
+Deputy MLRO: Marcus Chan
+Board AML Oversight: Audit & Risk Committee (meets quarterly)
+
+3. CUSTOMER DUE DILIGENCE (CDD)
+Standard CDD: Required for all customers at onboarding
+ - Identity verification via certified document (passport, national ID)
+ - Address verification (utility bill < 3 months)
+ - Automated sanction screening (UN, OFAC, EU, HMT lists) at onboarding and daily refresh
+ - PEP screening at onboarding and on material change
+
+Enhanced Due Diligence (EDD): Triggered for:
+ - High-risk countries (per FATF grey/black list)
+ - PEPs and their associates
+ - Transactions > $10,000 single or $25,000 cumulative in 30 days
+ - Corporate customers with complex ownership structures
+ - Crypto-related activities exceeding defined thresholds
+
+EDD measures include: source of funds declaration, senior management approval,
+enhanced transaction monitoring frequency, annual review minimum.
+
+4. TRANSACTION MONITORING
+System: Automated TM system (Featurespace ARIC Risk Hub) — rule-based + ML scoring
+Alert volumes (Q3 2024): 847 alerts generated, 23 escalated to SARs
+SAR filing: 23 SARs filed in Q3 2024 (12-month total: 71)
+All SARs filed with Financial Intelligence Unit within required timeframes.
+
+5. RECORD KEEPING
+All CDD and transaction records retained for minimum 7 years.
+Records stored in encrypted form in RegZone Alpha-domiciled data centre.
+
+6. TRAINING
+All staff complete AML/CFT training at onboarding (mandatory) and annually.
+MLRO and compliance staff complete specialist training bi-annually.
+Training completion tracked via LMS; 97% completion rate in 2024.
+
+7. WEAKNESSES ACKNOWLEDGED
+ - EDD procedures for crypto-asset clients are being updated to reflect FATF Travel Rule
+   requirements; expected completion Q1 2025.
+ - Correspondent banking relationships: NovaPay does not operate correspondent accounts.
+ - No shell bank relationships maintained.
+
+8. SANCTIONS COMPLIANCE
+Real-time sanctions screening on all payment instructions.
+Freeze procedures: confirmed matches escalated to MLRO within 1 hour.
+Two potential matches investigated in 2024; both confirmed false positives.

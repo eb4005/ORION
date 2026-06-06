@@ -1,0 +1,91 @@
+{
+  "assessment_id": "658804c0-8031-4c98-a8cb-6eb3195741f2",
+  "submission_id": "ORION-2024-01567",
+  "applicant_name": "ArcFinance Solutions GmbH",
+  "assessed_at": "2026-06-05T10:48:10.468709+00:00",
+  "pipeline_version": "1.0.0",
+  "dimension_ratings": [
+    {
+      "dimension": "financial_stability",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "aml_cft_compliance",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "governance_integrity",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "operational_resilience",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "regulatory_track_record",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "data_privacy",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    },
+    {
+      "dimension": "market_conduct",
+      "score": 7.5,
+      "confidence": 0.1,
+      "rationale": "Scoring failed due to LLM error: LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "evidence_refs": []
+    }
+  ],
+  "composite_score": 7.5,
+  "composite_method": "weighted_mean",
+  "recommended_authorization": "REFUSED",
+  "authorization_rationale": "Composite risk score 7.5/10 exceeds refusal threshold (7.0). Significant concerns across multiple dimensions.",
+  "clarification_questions": [],
+  "blocking_questions_count": 0,
+  "extracted_facts": {
+    "capital_adequacy_notes": null,
+    "aml_controls_described": null,
+    "governance_structure": null,
+    "beneficial_owners": null,
+    "it_security_measures": null,
+    "prior_regulatory_actions": null,
+    "data_handling_practices": null,
+    "customer_complaint_process": null,
+    "key_risks_self_declared": null,
+    "missing_information": [
+      "EXTRACTION FAILED \u2014 manual review required"
+    ],
+    "raw_llm_response": "LLM call failed after 3 attempts: Client error '429 Too Many Requests' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  },
+  "input_hash": "1d8f9660e79d7564a48af85257f17db2786d2fed31ac6aa711b0e0c6d6c40ec8",
+  "documents_processed": [
+    "DOC-001",
+    "DOC-002",
+    "DOC-003"
+  ],
+  "llm_calls_made": 0,
+  "warnings": [],
+  "reviewer_id": null,
+  "reviewer_override_level": null,
+  "reviewer_notes": null,
+  "reviewed_at": null
+}

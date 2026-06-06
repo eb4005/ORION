@@ -1,0 +1,49 @@
+NOVAPAY FINANCIAL TECHNOLOGIES LTD
+BUSINESS PLAN AND FINANCIAL PROJECTIONS 2024–2027
+Confidential – Submitted to ORION for Authorization Review
+
+EXECUTIVE SUMMARY
+NovaPay Financial Technologies Ltd ("NovaPay") is a RegZone Alpha-based payment institution
+seeking full authorization to operate as a payment processor, e-money issuer, and crypto-asset
+exchange facilitator. The company was founded in 2021 and has operated under a provisional
+EMI license since Q1 2023.
+
+BUSINESS MODEL
+NovaPay targets SME merchants and gig-economy platforms, offering:
+ - Real-time payment processing via open banking rails
+ - Multi-currency e-wallets with IBAN provisioning
+ - Crypto-to-fiat conversion (BTC, ETH, USDC only)
+ - White-label wallet infrastructure for B2B clients
+
+FINANCIAL PROJECTIONS
+Year 1 (2024): Revenue $4.2M, Operating Loss $(0.6M), Cash reserves $1.8M
+Year 2 (2025): Revenue $7.1M, Operating Profit $0.4M, Cash reserves $2.3M
+Year 3 (2027): Revenue $12.5M, Operating Profit $2.1M, Cash reserves $4.7M
+
+CAPITAL BASE
+Current shareholder equity: $2.1M
+Safeguarded client funds (held in segregated account at Tier 1 bank): $3.4M
+Capital adequacy ratio: 14.2% (against 8% minimum requirement)
+No outstanding debt instruments or leveraged positions.
+
+LIQUIDITY
+NovaPay maintains a minimum liquidity buffer of 3 months operating expenses (~$850,000)
+held in a ring-fenced account. Daily liquidity monitoring is performed by the Finance Director.
+
+RISK MANAGEMENT
+The company has appointed an independent Risk Committee meeting quarterly.
+A Risk Register is maintained and reviewed at each board meeting.
+Material risks identified: FX volatility, crypto price risk, operational downtime.
+FX exposure hedged via forward contracts with a regulated FX broker.
+Crypto price risk managed via near-instant conversion policy (< 60 second hold time).
+
+TECHNOLOGY INFRASTRUCTURE
+Core processing: AWS eu-west-1 (primary) and eu-central-1 (DR)
+Uptime SLA: 99.95%
+Last penetration test: September 2024 (conducted by CyberShield Ltd, CREST accredited)
+No material vulnerabilities found; two medium-severity findings remediated within 30 days.
+ISO 27001 certification in progress; expected Q2 2025.
+
+GROWTH STRATEGY
+NovaPay intends to expand to two additional regulatory zones by 2026 subject to local
+authorization requirements. No M&A activity planned.

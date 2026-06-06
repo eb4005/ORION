@@ -1,0 +1,150 @@
+{
+  "assessment_id": "d141da1a-29a1-4130-8c4a-7b5085247b1f",
+  "submission_id": "ORION-2024-00892",
+  "applicant_name": "Vortex Digital Assets Ltd",
+  "assessed_at": "2026-06-05T10:03:47.612236+00:00",
+  "pipeline_version": "1.0.0",
+  "dimension_ratings": [
+    {
+      "dimension": "financial_stability",
+      "score": 8.0,
+      "confidence": 0.8,
+      "rationale": "The applicant's capital adequacy ratio is below the minimum requirement, and client funds are held in the company's operating account, posing a significant risk to financial stability. The presence of outstanding convertible notes also increases the risk. Evidence from the capital adequacy notes and the applicant summary supports this assessment.",
+      "evidence_refs": [
+        "capital_adequacy_notes",
+        "applicant_summary"
+      ]
+    },
+    {
+      "dimension": "aml_cft_compliance",
+      "score": 9.0,
+      "confidence": 0.9,
+      "rationale": "The applicant's AML/CFT controls are inadequate, with only a draft policy, email verification, and manual transaction monitoring. The lack of automated sanctions screening and formal AML training program increases the risk of non-compliance. Prior regulatory actions against a related party also raise concerns.",
+      "evidence_refs": [
+        "aml_controls_described",
+        "prior_regulatory_actions"
+      ]
+    },
+    {
+      "dimension": "governance_integrity",
+      "score": 7.0,
+      "confidence": 0.7,
+      "rationale": "The applicant's governance structure is weak, with a sole director, CEO, and compliance officer, and no independent or non-executive directors. This concentration of power increases the risk of poor governance and decision-making.",
+      "evidence_refs": [
+        "governance_structure"
+      ]
+    },
+    {
+      "dimension": "operational_resilience",
+      "score": 8.0,
+      "confidence": 0.8,
+      "rationale": "The applicant's IT security measures are inadequate, with a single VPS server, no disaster recovery site, and no formal liquidity policy. The lack of ISO certifications and the storage of source code on personal GitHub repositories also increases the risk of operational disruption.",
+      "evidence_refs": [
+        "it_security_measures"
+      ]
+    },
+    {
+      "dimension": "regulatory_track_record",
+      "score": 9.0,
+      "confidence": 0.9,
+      "rationale": "The applicant's prior regulatory actions, including the shutdown of a related party and fines for operating without authorization and AML deficiencies, raise significant concerns about the applicant's ability to comply with regulatory requirements.",
+      "evidence_refs": [
+        "prior_regulatory_actions"
+      ]
+    },
+    {
+      "dimension": "data_privacy",
+      "score": 6.0,
+      "confidence": 0.6,
+      "rationale": "The applicant's data handling practices are inadequate, with customer records retained on the CEO's personal laptop and no formal retention policy. However, the risk is mitigated by the lack of evidence suggesting intentional data breaches or misuse.",
+      "evidence_refs": [
+        "data_handling_practices"
+      ]
+    },
+    {
+      "dimension": "market_conduct",
+      "score": 5.0,
+      "confidence": 0.5,
+      "rationale": "There is limited information available to assess the applicant's market conduct. However, the lack of a customer complaint process and the presence of anonymized wallet services and privacy coin services raise some concerns about the applicant's potential impact on market integrity.",
+      "evidence_refs": [
+        "customer_complaint_process",
+        "activities"
+      ]
+    }
+  ],
+  "composite_score": 7.9,
+  "composite_method": "weighted_mean",
+  "recommended_authorization": "PROVISIONAL",
+  "authorization_rationale": "Blocking clarifications required before full assessment: Can you provide a detailed plan to address the capital adequacy ratio shortfall ...; How do you intend to enhance your AML/CFT controls, including the implementation...",
+  "clarification_questions": [
+    {
+      "question_id": "040beb90",
+      "dimension": "financial_stability",
+      "question": "Can you provide a detailed plan to address the capital adequacy ratio shortfall and ensure the segregation of client funds?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "fc16cf20",
+      "dimension": "aml_cft_compliance",
+      "question": "How do you intend to enhance your AML/CFT controls, including the implementation of automated sanctions screening and a formal AML training program?",
+      "priority": "HIGH",
+      "blocking": true
+    },
+    {
+      "question_id": "3274cead",
+      "dimension": "operational_resilience",
+      "question": "Can you provide a comprehensive plan to enhance your IT security measures, including the implementation of disaster recovery and business continuity plans?",
+      "priority": "MEDIUM",
+      "blocking": false
+    },
+    {
+      "question_id": "ec5e8e21",
+      "dimension": "governance_integrity",
+      "question": "How do you intend to address the concentration of power and ensure a more robust governance structure, including the appointment of independent directors?",
+      "priority": "MEDIUM",
+      "blocking": false
+    }
+  ],
+  "blocking_questions_count": 2,
+  "extracted_facts": {
+    "capital_adequacy_notes": "Current shareholder equity: $0.4M, Client funds held in company operating account: $2.8M, Capital adequacy ratio: 3.1% (below 8% minimum requirement), Outstanding convertible notes: $1.5M",
+    "aml_controls_described": "Draft AML/CFT policy, Email verification and self-declared identity for CDD, Manual transaction monitoring by CEO, No automated sanctions screening, No formal AML training program",
+    "governance_structure": "Viktor Petrov as Sole Director, CEO, and Compliance Officer, No independent directors, No non-executive directors, No board committees",
+    "beneficial_owners": [
+      "CryptoVentures Holdings Ltd (55%)",
+      "Viktor Petrov (25%)",
+      "Undisclosed investors via convertible notes (20%)"
+    ],
+    "it_security_measures": "Single VPS server hosted in Seychelles, No disaster recovery site, No formal liquidity policy, No ISO certifications planned, Source code stored on personal GitHub repositories of the CTO",
+    "prior_regulatory_actions": "QuickCoin Exchange (related party \u2014 Viktor Petrov advisory role): Shut down by Malta Financial Services Authority (2021), Fined \u20ac250,000 for operating without authorization, Fined \u20ac150,000 for AML deficiencies, Customer fund shortfall of \u20ac1.2M identified during wind-down",
+    "data_handling_practices": "Customer records retained on CEO's personal laptop, No formal retention policy, Weekly manual backup to external USB drive",
+    "customer_complaint_process": null,
+    "key_risks_self_declared": [
+      "Regulatory uncertainty",
+      "Market volatility",
+      "Key-person dependency"
+    ],
+    "missing_information": [
+      "Formal liquidity policy",
+      "Disaster recovery plan",
+      "ISO certifications",
+      "Customer complaint process",
+      "Formal outsourcing arrangements",
+      "Business continuity plans"
+    ],
+    "raw_llm_response": "{\"capital_adequacy_notes\": \"Current shareholder equity: $0.4M, Client funds held in company operating account: $2.8M, Capital adequacy ratio: 3.1% (below 8% minimum requirement), Outstanding convertible notes: $1.5M\", \"aml_controls_described\": \"Draft AML/CFT policy, Email verification and self-declared identity for CDD, Manual transaction monitoring by CEO, No automated sanctions screening, No formal AML training program\", \"governance_structure\": \"Viktor Petrov as Sole Director, CEO, and Compliance Officer, No independent directors, No non-executive directors, No board committees\", \"beneficial_owners\": [\"CryptoVentures Holdings Ltd (55%)\", \"Viktor Petrov (25%)\", \"Undisclosed investors via convertible notes (20%)\"], \"it_security_measures\": \"Single VPS server hosted in Seychelles, No disaster recovery site, No formal liquidity policy, No ISO certifications planned, Source code stored on personal GitHub repositories of the CTO\", \"prior_regulatory_actions\": \"QuickCoin Exchange (related party \\u2014 Viktor Petrov advisory role): Shut down by Malta Financial Services Authority (2021), Fined \\u20ac250,000 for operating without authorization, Fined \\u20ac150,000 for AML deficiencies, Customer fund shortfall of \\u20ac1.2M identified during wind-down\", \"data_handling_practices\": \"Customer records retained on CEO's personal laptop, No formal retention policy, Weekly manual backup to external USB drive\", \"customer_complaint_process\": null, \"key_risks_self_declared\": [\"Regulatory uncertainty\", \"Market volatility\", \"Key-person dependency\"], \"missing_information\": [\"Formal liquidity policy\", \"Disaster recovery plan\", \"ISO certifications\", \"Customer complaint process\", \"Formal outsourcing arrangements\", \"Business continuity plans\"]}"
+  },
+  "input_hash": "568009d16563cb4ed247d97e7544c101c3afbc536c9f5202b0d18e55f8d0ff56",
+  "documents_processed": [
+    "DOC-001",
+    "DOC-002",
+    "DOC-003"
+  ],
+  "llm_calls_made": 2,
+  "warnings": [],
+  "reviewer_id": null,
+  "reviewer_override_level": null,
+  "reviewer_notes": null,
+  "reviewed_at": null
+}

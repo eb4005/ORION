@@ -1,0 +1,75 @@
+{
+  "submission_id": "ORION-2024-01567",
+  "applicant_name": "ArcFinance Solutions GmbH",
+  "applicant_legal_entity_type": "GmbH (German Limited Liability Company)",
+  "jurisdiction": "RegZone Alpha",
+  "declared_activities": [
+    "digital_lending",
+    "payment_processing",
+    "working_capital_management",
+    "invoice_factoring"
+  ],
+  "estimated_annual_revenue_usd": 9350000,
+  "num_employees": 72,
+  "existing_licenses": [
+    "BaFin Payment Institution License (since 2020)",
+    "ISO 27001 Certified (since 2022)"
+  ],
+  "principal_officers": [
+    {
+      "name": "Stefan Gruber",
+      "role": "CEO",
+      "nationality": "German",
+      "years_in_fintech": 20
+    },
+    {
+      "name": "Lisa Baumann",
+      "role": "CFO",
+      "nationality": "German",
+      "years_in_fintech": 16,
+      "certifications": [
+        "CPA",
+        "CFA"
+      ]
+    },
+    {
+      "name": "Maria Hoffmann",
+      "role": "MLRO",
+      "nationality": "German",
+      "years_in_fintech": 12,
+      "certifications": [
+        "CAMS"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "DOC-001",
+      "filename": "arcfinance_business_plan.pdf",
+      "storage_path": "test_multiformat/arcfinance_business_plan.pdf",
+      "doc_type": "pdf",
+      "description": "Business plan and financial projections (PDF)"
+    },
+    {
+      "doc_id": "DOC-002",
+      "filename": "arcfinance_aml_policy.docx",
+      "storage_path": "test_multiformat/arcfinance_aml_policy.docx",
+      "doc_type": "docx",
+      "description": "AML/CFT Policy and Procedures Manual (Word)"
+    },
+    {
+      "doc_id": "DOC-003",
+      "filename": "arcfinance_governance.xlsx",
+      "storage_path": "test_multiformat/arcfinance_governance.xlsx",
+      "doc_type": "xlsx",
+      "description": "Corporate governance data (Excel)"
+    }
+  ],
+  "submitted_at": "2024-11-20T08:30:00Z",
+  "additional_metadata": {
+    "submission_channel": "ORION_PORTAL",
+    "application_type": "NEW_AUTHORIZATION",
+    "application_fee_paid": true,
+    "preferred_review_timeline": "standard"
+  }
+}
